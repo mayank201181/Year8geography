@@ -583,16 +583,16 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "coral-reefs-m2-q13",
-        question: "The Great Barrier Reef had mass bleaching events in 2016, 2017, 2020, 2022 and 2024. A badly damaged reef often needs around ten years or more to regrow its coral. Which statement **best** explains why the *timing* of these events is a problem?",
+        question: "The Great Barrier Reef had mass bleaching events in 2016, 2017, 2020, 2022, 2024 and 2025. A badly damaged reef often needs around ten years or more to regrow its coral. Which statement **best** explains why the *timing* of these events is a problem?",
         options: [
           "It is not really a problem: corals that survived 2016 had adapted to the heat, so each later event did less harm",
           "Gaps of only 1–3 years are far shorter than the recovery time, so each event hits coral that has not regrown and the damage builds up",
-          "Only the number of events matters: five events spread over 50 years would do as much damage as five in eight years",
+          "Only the number of events matters: six events spread over 50 years would do as much damage as six in ten years",
           "Bleached coral stays white for ever, so each event simply adds more white coral to the reef",
         ],
         answerIndex: 1,
         explanation:
-          "The gaps were 1, 3, 2 and 2 years, much shorter than the decade or so a damaged reef needs, so each heatwave struck before the coral had recovered and the losses built up. The same five events spread over 50 years would leave time to recover in between, so timing matters, not just the number. Some corals may become slightly more heat-tolerant, but nowhere near fast enough to cancel out repeated heatwaves, and bleached coral does not stay white for ever: it either regains its algae or dies.",
+          "The gaps were 1, 3, 2, 2 and 1 years, much shorter than the decade or so a damaged reef needs, so each heatwave struck before the coral had recovered and the losses built up. The same six events spread over 50 years would leave time to recover in between, so timing matters, not just the number. Some corals may become slightly more heat-tolerant, but nowhere near fast enough to cancel out repeated heatwaves, and bleached coral does not stay white for ever: it either regains its algae or dies.",
         difficulty: "challenge",
         guideRef: "coral-bleaching",
         hints: ["Work out the gaps between the years.", "Compare the gaps with the recovery time given in the question.", "Would the same five events do the same damage if they were ten years apart?"],
@@ -1648,7 +1648,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "In 2016 — the worst GBR mass bleaching recorded at that time — roughly 30% of shallow-water corals died, mainly in the northern section, and 2017 struck back-to-back, leaving almost no time to recover. Earlier GBR mass bleaching happened in 1998 and 2002 (four years apart, not back-to-back), and later events were in 2020, 2022 and 2024.",
+          "In 2016 — the worst GBR mass bleaching recorded at that time — roughly 30% of shallow-water corals died, mainly in the northern section, and 2017 struck back-to-back, leaving almost no time to recover. Earlier GBR mass bleaching happened in 1998 and 2002 (four years apart, not back-to-back), and later events were in 2020, 2022, 2024 and 2025 (2024 and 2025 were also back-to-back).",
         difficulty: "core",
         guideRef: "coral-bleaching",
         hints: ["Recall the Great Barrier Reef mass bleaching timeline: 1998, 2002, 2016, 2017, 2020, 2022, 2024.", "Which two years on that list happened back-to-back?"],
@@ -1858,7 +1858,7 @@ export const mcqPapers: Paper[] = [
         options: ["1998 and 2002", "1842 and 1950", "2014 and 2015", "2022 and 2024"],
         answerIndex: 0,
         explanation:
-          "The first mass bleaching events recorded on the Great Barrier Reef took place in 1998 and 2002, before the far more frequent wave of events in 2016, 2017, 2020, 2022 and 2024. Choosing 1842 and 1950 confuses bleaching history with Darwin's theory and the Enewetak drilling.",
+          "The first mass bleaching events recorded on the Great Barrier Reef took place in 1998 and 2002, before the far more frequent wave of events in 2016, 2017, 2020, 2022, 2024 and 2025. Choosing 1842 and 1950 confuses bleaching history with Darwin's theory and the Enewetak drilling.",
         difficulty: "warmup",
         guideRef: "coral-bleaching",
         hints: ["They happened around the turn of the 21st century, well before the 2016–2024 cluster."],

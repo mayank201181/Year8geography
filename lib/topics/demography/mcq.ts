@@ -1396,7 +1396,7 @@ export const mcqPapers: Paper[] = [
         options: ["About 1.50 million", "About 2.10 million", "About 4.04 million", "About 15.0 million"],
         answerIndex: 2,
         explanation:
-          "Singapore's Census 2020 recorded about 4.04 million residents (citizens and permanent residents), alongside a median resident age of about 41.5. Answering 1.50 million confuses the number of residents with the approximate number of resident households, while 2.10 million mixes up population size with the replacement fertility rate of 2.1.",
+          "Singapore's Census 2020 recorded about 4.04 million residents (citizens and permanent residents), alongside a median resident age of about 41.5. Answering 1.50 million confuses residents with households (Census 2020 recorded about 1.37 million resident households), while 2.10 million mixes up population size with the replacement fertility rate of 2.1.",
         difficulty: "warmup",
         guideRef: "what-is-demography",
         hints: ["Think of Singapore's resident count (citizens plus permanent residents) in Census 2020 — just over 4 million."],
@@ -1519,7 +1519,7 @@ export const mcqPapers: Paper[] = [
         options: ["About 15,000", "About 1.5 million", "About 4.04 million", "About 15 million"],
         answerIndex: 1,
         explanation:
-          "If 150,000 households represent 1 in 10 (10%), multiplying by 10 gives roughly 1,500,000 (1.5 million) resident households in total. Answering 4.04 million confuses the number of individual residents with the number of households, while 15,000 divides by 10 instead of multiplying.",
+          "If 150,000 households represent 1 in 10 (10%), multiplying by 10 gives roughly 1,500,000 (1.5 million) resident households in total. (The census itself recorded about 1.37 million, so the survey was really nearer 1 in 9.) Answering 4.04 million confuses the number of individual residents with the number of households, while 15,000 divides by 10 instead of multiplying.",
         difficulty: "core",
         guideRef: "what-is-demography",
         hints: ["If 150,000 is one-tenth of all households, multiply by 10 to find the whole.", "Check the difference between households and individual people."],
@@ -1908,7 +1908,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Add both sexes for each group: aged 0–19 = (5.5 + 5.5) + (5.5 + 5.5) = 11% + 11% = 22%. Aged 60+ = (5.5 + 5.5) + (5 + 5.5) + (3.5 + 5) = 11% + 10.5% + 8.5% = 30%. So older adults aged 60+ exceed young people aged 0–19 by 8 percentage points. Answering 'equal at 11%' reads only a single bar (0–9 or 60–69) or counts only one sex.",
+          "Add both sexes for each group: aged 0–19 = (5.5 + 5.5) + (5.5 + 5.5) = 11% + 11% = 22%. Aged 60+ = (5.5 + 5.5) + (5 + 5.5) + (3.5 + 5) = 11% + 10.5% + 8.5% = 30%. So older adults aged 60+ exceed young people aged 0–19 by 8 percentage points. Answering 'equal at 11%' compares only single age bands (0–9 = 5.5 + 5.5 and 60–69 = 5.5 + 5.5) instead of adding up all the bands in each group.",
         difficulty: "core",
         guideRef: "population-pyramids",
         hints: ["Add both males and females for 0–9 and 10–19 to get the 0–19 total.", "Now add both sexes across 60–69, 70–79 and 80+ to compare with 0–19."],

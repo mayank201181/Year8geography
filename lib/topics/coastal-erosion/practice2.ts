@@ -433,10 +433,10 @@ export const morePapers: Paper[] = [
           "Using the **June 1993 Holbeck Hall Hotel** collapse in Scarborough, explain the complete cycle by which soft clay cliffs keep retreating after a slump. [4 marks]",
         marks: 4,
         modelAnswer:
-          "At Holbeck Hall, prolonged heavy rain soaked into boulder clay cracks, saturating the slope so it became heavier and lost internal friction. Waves had also eroded the cliff toe, removing support, so gravity pulled a huge mass down a curved slip plane, rotating the seaward ground and collapsing part of the hotel while leaving a bare scarp. Afterwards, waves gradually wash away the slumped clay debris at the base, re-steepening the cliff until the next wet period triggers another slump.",
+          "At Holbeck Hall, prolonged heavy rain soaked into boulder clay cracks, saturating the slope so it became heavier and lost internal friction. Poor slope drainage let water pressure build up inside the clay, which rests on older Jurassic rocks, so gravity pulled a huge mass down a curved slip plane, rotating the seaward ground and collapsing part of the hotel while leaving a bare scarp. Afterwards, waves gradually wash away the slumped clay debris at the base, re-steepening the cliff until the next wet period triggers another slump.",
         markScheme: [
           { point: "Heavy rain saturates boulder clay, adding weight and reducing friction", keywords: ["rain", "saturat", "heavier", "friction"] },
-          { point: "Waves erode the cliff toe, removing support", keywords: ["toe", "support", "waves", "erod"] },
+          { point: "Poor slope drainage lets water (pore) pressure build up in the clay, with the geology (till on older rock) adding weakness", keywords: ["drainage", "water pressure", "pore", "pressure", "geology", "till"] },
           { point: "Curved rotational slip collapses seaward ground / leaves a scarp", keywords: ["curved", "rotat", "scarp", "seaward"] },
           { point: "Waves clear fallen debris from the base so the cliff steepens and the cycle repeats", keywords: ["debris", "wash away", "re-steepen", "repeats", "cycle"] },
         ],

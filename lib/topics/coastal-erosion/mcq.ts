@@ -645,11 +645,11 @@ export const mcqPapers: Paper[] = [
           "An offshore earthquake creating a tsunami",
           "Salt crystals growing in granite joints",
           "Plant roots lifting the hotel foundations upwards",
-          "Heavy rain saturating the clay (adding weight and reducing friction) combined with wave erosion at the cliff toe",
+          "Heavy rain (about 140 mm in two months) and poor slope drainage saturating the boulder clay, building up water pressure that added weight and reduced friction",
         ],
         answerIndex: 3,
         explanation:
-          "Heavy rain saturated the boulder clay — making it **heavier** and **reducing friction** — while waves undermined the toe, causing a rotational slip (slump). Common trap: blaming a tsunami or attributing mass movement to wave impact alone without gravity and water.",
+          "About 140 mm of rain in the two months before, combined with poor drainage of the slope, saturated the boulder clay and built up water pressure inside it — making it **heavier** and **reducing friction** — so the till (resting on older Jurassic rocks) failed in a rotational slip (slump). The British Geological Survey stresses it was not caused simply by sea erosion. Common trap: blaming a tsunami or wave impact alone instead of water in the slope and gravity.",
         difficulty: "challenge",
         guideRef: "mass-movement",
         hints: ["Recall the Holbeck Hall case study from the guide.", "What two effects does soaking rainwater have on a clay slope?"],
@@ -1882,7 +1882,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "coastal-erosion-m6-q13",
         question: "A coastal road was 46 m from the cliff edge in 2010 and 22 m from the edge in 2022. If this average retreat rate continues, roughly when will the cliff edge reach the road?",
-        options: ["Around 2033", "Around 2026", "Around 2044", "Around 2050"],
+        options: ["Around 2033", "Around 2026", "Around 2045", "Around 2050"],
         answerIndex: 0,
         explanation:
           "Lost = 46 − 22 = 24 m in 12 years → rate = 24 ÷ 12 = 2 m/year. Remaining 22 m ÷ 2 m/year = 11 years → 2022 + 11 = **around 2033** (rough estimate only). Common trap: dividing 46 m instead of the *remaining* 22 m by 2 (giving 2045).",

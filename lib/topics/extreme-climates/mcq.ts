@@ -684,7 +684,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Summer monsoon air from the Indian Ocean is forced up the southern (windward) slopes and hills, cooling and condensing into massive relief rainfall; once over the Himalayas, the depleted air sinks, warms and dries, placing Ladakh and the Tibetan Plateau in a rain shadow. Saying the mountains stop all air from crossing is a common misconception — the air does cross, just dry.",
+          "Both places show the same process, but on different ranges. Bay of Bengal monsoon air is forced up the windward Khasi Hills, cooling and condensing into massive relief rainfall at Mawsynram and Cherrapunji. Further north-west, monsoon air rising over the main Himalayan ranges drops its moisture on the southern slopes, then sinks, warms and dries, placing Ladakh and the Tibetan Plateau in a rain shadow. Saying the mountains stop all air from crossing is a common misconception — the air does cross, just dry.",
         difficulty: "challenge",
         guideRef: "mountain-climate",
         hints: ["Which ocean supplies the moist summer monsoon winds to India?", "Identify which place is windward and which is on the leeward side."],

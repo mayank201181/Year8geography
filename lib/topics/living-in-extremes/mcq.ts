@@ -1839,11 +1839,11 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "living-in-extremes-m6-q10",
-        question: "Antarctica covers about **14,000,000 km²**, and roughly **98%** of it is covered by ice — meaning wildlife colonies and tourist landings compete for the small **ice-free** portion. Roughly what area of Antarctica is **ice-free**?",
-        options: ["2,800,000 km²", "13,720,000 km²", "28,000 km²", "280,000 km²"],
-        answerIndex: 3,
+        question: "Antarctica covers about **14,000,000 km²**, and only about **0.2%** of it is **ice-free** rock — meaning wildlife colonies and tourist landings compete for this tiny ice-free portion. Roughly what area of Antarctica is **ice-free**?",
+        options: ["2,800,000 km²", "280,000 km²", "28,000 km²", "13,972,000 km²"],
+        answerIndex: 2,
         explanation:
-          "If 98% is ice-covered, then 100% − 98% = **2%** is ice-free. 2% of 14,000,000 km² = 0.02 × 14,000,000 = **280,000 km²** — showing how concentrated wildlife breeding and tourist landings are on a tiny coastal strip. Getting 13,720,000 km² finds the 98% *ice-covered* area instead of the 2% ice-free area, and 2,800,000 km² mistakenly calculates 20% rather than 2%.",
+          "0.2% of 14,000,000 km² = 0.002 × 14,000,000 = **28,000 km²** — showing how concentrated wildlife breeding and tourist landings are on tiny patches of bare ground. 280,000 km² calculates 2% instead of 0.2% (0.02 × 14,000,000), 2,800,000 km² calculates 20% (0.2 × 14,000,000), and 13,972,000 km² finds the 99.8% ice-covered area (0.998 × 14,000,000) instead of the ice-free area.",
         difficulty: "core",
         guideRef: AT,
         hints: ["First find the percentage of Antarctica that is NOT covered by ice: 100% − 98%.", "Find 1% of 14,000,000 (divide by 100), then double it for 2%."],

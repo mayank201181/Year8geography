@@ -956,10 +956,10 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "protecting-reefs-m3-q16",
         question: "The Great Barrier Reef Marine Park covers about **344,000 km²**. Which country is closest in land area to the Marine Park?",
-        options: ["Singapore", "Australia", "Japan", "Italy"],
+        options: ["Singapore", "Australia", "New Zealand", "Italy"],
         answerIndex: 3,
         explanation:
-          "At about 344,000 km², the Marine Park is **a bit bigger than Italy** (about 301,000 km²), showing why managing it is like managing a whole country. Guessing Singapore severely underestimates the park's scale (Singapore is less than 1,000 km²), while Australia is vastly larger than the Marine Park.",
+          "At about 344,000 km², the Marine Park is **a bit bigger than Italy** (about 301,000 km²), showing why managing it is like managing a whole country. Guessing Singapore severely underestimates the park's scale (Singapore is less than 1,000 km²), New Zealand (about 268,000 km²) is much smaller, and Australia is vastly larger than the Marine Park.",
         difficulty: "warmup",
         guideRef: "gbr-facts",
         hints: ["Think of a medium-sized European country — far larger than Singapore, but much smaller than Australia."],
@@ -1208,7 +1208,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "Big Sister's Island is an industrial shipping port while Little Sister's Island is a resort",
           "Both islands are completely off-limits to visitors and scientists alike",
-          "Visitors can join guided intertidal walks and dive trails, while Little Sister's Island is kept mainly for conservation and research",
+          "Visitors can join guided intertidal walks and dive trails on Big Sister's Island, while Little Sister's Island is kept mainly for conservation and research",
           "Collecting shells and reef fish is allowed on Big Sister's Island but banned on Little Sister's Island",
         ],
         answerIndex: 2,

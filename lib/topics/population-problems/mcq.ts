@@ -1616,7 +1616,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Niger has only **about 20 people per km²** (compared with Singapore's ~8,000 per km²), proving the misconception that a huge, sparsely populated country cannot experience resource strain. Students often assume any country facing food shortages must have a very high density like 1,000 or 8,000 per km².",
+          "Niger has only **about 20 people per km²** (compared with Singapore's ~8,000 per km²), disproving the misconception that a huge, sparsely populated country cannot experience resource strain. Students often assume any country facing food shortages must have a very high density like 1,000 or 8,000 per km².",
         difficulty: "warmup",
         guideRef: "over-under-population",
         hints: ["Compare Niger's vast dry territory with Singapore's ~8,000 people per km²."],
@@ -2215,7 +2215,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "population-problems-m6-q14",
         question:
-          "Look at the top bar (ages **65+**) on the population pyramid for Country B: women make up **17%** of the total population, whereas men make up **13%**. What is the main geographical explanation for this difference?",
+          "Look at the top bar (ages **65+**) on the population pyramid for Country B: women aged 65+ make up **17%** of the total population, whereas men aged 65+ make up **13%**. What is the main geographical explanation for this difference?",
         diagram: PYRAMID_B,
         options: [
           "More girls than boys are naturally born in Country B",

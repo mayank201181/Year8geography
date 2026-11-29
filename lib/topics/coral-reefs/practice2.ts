@@ -465,18 +465,18 @@ export const morePapers: Paper[] = [
         kind: "written",
         id: "coral-reefs-p4-q06",
         question:
-          "Explain why scientists were especially alarmed when the Great Barrier Reef suffered mass bleaching in **2016**, **2017**, **2020**, **2022** and **2024** — including during a **La Niña** year in 2022. [3 marks]",
+          "Explain why scientists were especially alarmed when the Great Barrier Reef suffered mass bleaching in **2016**, **2017**, **2020**, **2022**, **2024** and **2025** — including during a **La Niña** year in 2022. [3 marks]",
         marks: 3,
         modelAnswer:
-          "First, the gaps between these five events were only 1 to 3 years, which is far shorter than the decade or more a badly damaged reef needs to regrow, so losses kept piling up before corals could recover. For instance, roughly 30% of shallow-water corals died in 2016 (mostly in the north), and 2017 struck back-to-back with almost no recovery time. Second, 2022 was the first mass bleaching during a normally cooler La Niña year, proving that long-term global warming has raised baseline sea temperatures so close to the bleaching limit that reefs no longer need an El Niño to suffer severe heat stress.",
+          "First, the gaps between these six events were only 1 to 3 years, which is far shorter than the decade or more a badly damaged reef needs to regrow, so losses kept piling up before corals could recover. For instance, roughly 30% of shallow-water corals died in 2016 (mostly in the north), and 2017 struck back-to-back with almost no recovery time. Second, 2022 was the first mass bleaching during a normally cooler La Niña year, proving that long-term global warming has raised baseline sea temperatures so close to the bleaching limit that reefs no longer need an El Niño to suffer severe heat stress.",
         markScheme: [
           {
             point: "Short gaps (1–3 years) are much shorter than ~10-year recovery time, so damage accumulates",
             keywords: ["1 to 3", "1–3", "decade", "ten years", "10 years", "recover", "piling up"],
           },
           {
-            point: "Uses specific GBR evidence (e.g. ~30% shallow corals died in 2016 / back-to-back 2016–2017 / fifth in eight years)",
-            keywords: ["30%", "back-to-back", "back to back", "north", "eight years"],
+            point: "Uses specific GBR evidence (e.g. ~30% shallow corals died in 2016 / back-to-back 2016–2017 / sixth in ten years)",
+            keywords: ["30%", "back-to-back", "back to back", "north", "ten years"],
           },
           {
             point: "Explains significance of 2022: La Niña is usually cooler, showing baseline warming has pushed oceans near the bleaching limit",
@@ -589,7 +589,7 @@ export const morePapers: Paper[] = [
           "‘Strict local marine parks and fishing bans are enough to save the world's coral reefs.’ To what extent do you agree? Use named examples in your answer. [6 marks]",
         marks: 6,
         modelAnswer:
-          "Local marine parks and fishing bans certainly achieve a great deal. Stopping illegal blast fishing (for example in parts of Indonesia, the Philippines and Sabah in Malaysia), cyanide fishing, careless boat anchoring and overfishing of grazing parrotfish protects coral skeletons directly and keeps seaweed under control. For example, Singapore's Sisters' Islands Marine Park (set up in 2014, about 40 hectares) safeguards reefs, runs guided trails and supports coral nurseries, while the six-nation Coral Triangle Initiative (since 2009) improves regional fisheries management. By cutting local stress such as sewage and farm run-off, protected reefs stay healthier and recover much faster after disturbances.\n\nHowever, local management on its own is NOT enough. Mass coral bleaching and ocean acidification are global threats caused by rising greenhouse gas (CO₂) emissions worldwide, and no park boundary can cool an overheated ocean or raise sea-water pH. Even strictly managed parts of Australia's Great Barrier Reef suffered five mass bleaching events in eight years (2016, 2017, 2020, 2022 and 2024), and after NOAA and ICRI declared the fourth global bleaching event in April 2024, bleaching-level heat reached more than 80% of the world's reef area by 2025.\n\nOverall, I disagree with the statement: local marine parks and fishing bans are essential to boost reef resilience and recovery, but saving reefs in the long run requires *both* strong local protection and rapid global cuts in carbon dioxide emissions.",
+          "Local marine parks and fishing bans certainly achieve a great deal. Stopping illegal blast fishing (for example in parts of Indonesia, the Philippines and Sabah in Malaysia), cyanide fishing, careless boat anchoring and overfishing of grazing parrotfish protects coral skeletons directly and keeps seaweed under control. For example, Singapore's Sisters' Islands Marine Park (set up in 2014, about 40 hectares) safeguards reefs, runs guided trails and supports coral nurseries, while the six-nation Coral Triangle Initiative (since 2009) improves regional fisheries management. By cutting local stress such as sewage and farm run-off, protected reefs stay healthier and recover much faster after disturbances.\n\nHowever, local management on its own is NOT enough. Mass coral bleaching and ocean acidification are global threats caused by rising greenhouse gas (CO₂) emissions worldwide, and no park boundary can cool an overheated ocean or raise sea-water pH. Even strictly managed parts of Australia's Great Barrier Reef suffered six mass bleaching events in ten years (2016, 2017, 2020, 2022, 2024 and 2025), and after NOAA and ICRI declared the fourth global bleaching event in April 2024, bleaching-level heat reached more than 80% of the world's reef area by 2025.\n\nOverall, I disagree with the statement: local marine parks and fishing bans are essential to boost reef resilience and recovery, but saving reefs in the long run requires *both* strong local protection and rapid global cuts in carbon dioxide emissions.",
         markScheme: [
           {
             point: "Explains what local protection achieves (stops blast/cyanide fishing, anchoring, or protects parrotfish grazers to control seaweed)",
@@ -608,7 +608,7 @@ export const morePapers: Paper[] = [
             keywords: ["global", "emissions", "carbon dioxide", "co2", "acidification", "cannot cool", "boundary"],
           },
           {
-            point: "Uses global bleaching evidence (GBR 2016/2017/2020/2022/2024 or April 2024 fourth global event / >80% reef area)",
+            point: "Uses global bleaching evidence (GBR 2016/2017/2020/2022/2024/2025 or April 2024 fourth global event / >80% reef area)",
             keywords: ["great barrier reef", "2016", "2024", "fourth global", "80%", "noaa"],
           },
           {

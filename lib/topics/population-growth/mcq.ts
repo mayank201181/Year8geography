@@ -1713,7 +1713,7 @@ export const mcqPapers: Paper[] = [
         options: ["About 7 years", "About 36 years", "About 19 years", "About 252 years"],
         answerIndex: 2,
         explanation:
-          "Doubling time ≈ 70 ÷ growth rate (%) = 70 ÷ 3.6 ≈ 19.4, so **about 19 years**. 252 years comes from multiplying (70 × 3.6) instead of dividing, while 36 years mixes up 3.6% with 36 or divides by 2 instead of 3.6.",
+          "Doubling time ≈ 70 ÷ growth rate (%) = 70 ÷ 3.6 ≈ 19.4, so **about 19 years**. 252 years comes from multiplying (70 × 3.6) instead of dividing, while 36 years mixes up the 3.6% growth rate with a number of years.",
         difficulty: "core",
         guideRef: "birth-death-rates",
         hints: [
