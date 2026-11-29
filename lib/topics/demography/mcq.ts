@@ -3,6 +3,8 @@ import type { Paper } from "../../types.ts";
 // Pyramid and chart data in this file are ILLUSTRATIVE (made up for practice) and
 // are stated on each diagram so every reading is exact.
 
+const PYRAMID_D_SVG = `<svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Population pyramid D with nearly vertical column-like sides from 0–9 (5.5% each sex) through 20–59 (6% each sex per band), narrowing gently at 70–79 and 80+ (3.5% males, 5% females)"><rect x="0" y="0" width="460" height="300" fill="#ffffff"/><text x="230" y="15" font-size="13" font-weight="bold" text-anchor="middle" font-family="sans-serif" fill="#1f2937">Pyramid D — Country D (illustrative data)</text><text x="115" y="33" font-size="12" text-anchor="middle" font-family="sans-serif" fill="#1f2937">Males</text><text x="345" y="33" font-size="12" text-anchor="middle" font-family="sans-serif" fill="#1f2937">Females</text><text x="230" y="33" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#1f2937">Age</text><line x1="182.5" y1="40" x2="182.5" y2="256" stroke="#e2e8f0" stroke-width="1"/><line x1="277.5" y1="40" x2="277.5" y2="256" stroke="#e2e8f0" stroke-width="1"/><line x1="160" y1="40" x2="160" y2="256" stroke="#94a3b8" stroke-width="1"/><line x1="300" y1="40" x2="300" y2="256" stroke="#94a3b8" stroke-width="1"/><line x1="137.5" y1="40" x2="137.5" y2="256" stroke="#e2e8f0" stroke-width="1"/><line x1="322.5" y1="40" x2="322.5" y2="256" stroke="#e2e8f0" stroke-width="1"/><line x1="115" y1="40" x2="115" y2="256" stroke="#94a3b8" stroke-width="1"/><line x1="345" y1="40" x2="345" y2="256" stroke="#94a3b8" stroke-width="1"/><line x1="92.5" y1="40" x2="92.5" y2="256" stroke="#e2e8f0" stroke-width="1"/><line x1="367.5" y1="40" x2="367.5" y2="256" stroke="#e2e8f0" stroke-width="1"/><line x1="70" y1="40" x2="70" y2="256" stroke="#94a3b8" stroke-width="1"/><line x1="390" y1="40" x2="390" y2="256" stroke="#94a3b8" stroke-width="1"/><line x1="47.5" y1="40" x2="47.5" y2="256" stroke="#e2e8f0" stroke-width="1"/><line x1="412.5" y1="40" x2="412.5" y2="256" stroke="#e2e8f0" stroke-width="1"/><line x1="25" y1="40" x2="25" y2="256" stroke="#94a3b8" stroke-width="1"/><line x1="435" y1="40" x2="435" y2="256" stroke="#94a3b8" stroke-width="1"/><rect x="126.25" y="42" width="78.75" height="20" fill="#bae6fd" stroke="#334155"/><rect x="255" y="42" width="112.5" height="20" fill="#fecaca" stroke="#334155"/><text x="123.25" y="56" font-size="10" text-anchor="end" font-family="sans-serif" fill="#1f2937">3.5</text><text x="370.5" y="56" font-size="10" text-anchor="start" font-family="sans-serif" fill="#1f2937">5</text><text x="230" y="56" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#1f2937">80+</text><rect x="92.5" y="66" width="112.5" height="20" fill="#bae6fd" stroke="#334155"/><rect x="255" y="66" width="123.75" height="20" fill="#fecaca" stroke="#334155"/><text x="89.5" y="80" font-size="10" text-anchor="end" font-family="sans-serif" fill="#1f2937">5</text><text x="381.75" y="80" font-size="10" text-anchor="start" font-family="sans-serif" fill="#1f2937">5.5</text><text x="230" y="80" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#1f2937">70–79</text><rect x="81.25" y="90" width="123.75" height="20" fill="#bae6fd" stroke="#334155"/><rect x="255" y="90" width="123.75" height="20" fill="#fecaca" stroke="#334155"/><text x="78.25" y="104" font-size="10" text-anchor="end" font-family="sans-serif" fill="#1f2937">5.5</text><text x="381.75" y="104" font-size="10" text-anchor="start" font-family="sans-serif" fill="#1f2937">5.5</text><text x="230" y="104" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#1f2937">60–69</text><rect x="70" y="114" width="135" height="20" fill="#bae6fd" stroke="#334155"/><rect x="255" y="114" width="135" height="20" fill="#fecaca" stroke="#334155"/><text x="67" y="128" font-size="10" text-anchor="end" font-family="sans-serif" fill="#1f2937">6</text><text x="393" y="128" font-size="10" text-anchor="start" font-family="sans-serif" fill="#1f2937">6</text><text x="230" y="128" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#1f2937">50–59</text><rect x="70" y="138" width="135" height="20" fill="#bae6fd" stroke="#334155"/><rect x="255" y="138" width="135" height="20" fill="#fecaca" stroke="#334155"/><text x="67" y="152" font-size="10" text-anchor="end" font-family="sans-serif" fill="#1f2937">6</text><text x="393" y="152" font-size="10" text-anchor="start" font-family="sans-serif" fill="#1f2937">6</text><text x="230" y="152" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#1f2937">40–49</text><rect x="70" y="162" width="135" height="20" fill="#bae6fd" stroke="#334155"/><rect x="255" y="162" width="135" height="20" fill="#fecaca" stroke="#334155"/><text x="67" y="176" font-size="10" text-anchor="end" font-family="sans-serif" fill="#1f2937">6</text><text x="393" y="176" font-size="10" text-anchor="start" font-family="sans-serif" fill="#1f2937">6</text><text x="230" y="176" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#1f2937">30–39</text><rect x="70" y="186" width="135" height="20" fill="#bae6fd" stroke="#334155"/><rect x="255" y="186" width="135" height="20" fill="#fecaca" stroke="#334155"/><text x="67" y="200" font-size="10" text-anchor="end" font-family="sans-serif" fill="#1f2937">6</text><text x="393" y="200" font-size="10" text-anchor="start" font-family="sans-serif" fill="#1f2937">6</text><text x="230" y="200" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#1f2937">20–29</text><rect x="81.25" y="210" width="123.75" height="20" fill="#bae6fd" stroke="#334155"/><rect x="255" y="210" width="123.75" height="20" fill="#fecaca" stroke="#334155"/><text x="78.25" y="224" font-size="10" text-anchor="end" font-family="sans-serif" fill="#1f2937">5.5</text><text x="381.75" y="224" font-size="10" text-anchor="start" font-family="sans-serif" fill="#1f2937">5.5</text><text x="230" y="224" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#1f2937">10–19</text><rect x="81.25" y="234" width="123.75" height="20" fill="#bae6fd" stroke="#334155"/><rect x="255" y="234" width="123.75" height="20" fill="#fecaca" stroke="#334155"/><text x="78.25" y="248" font-size="10" text-anchor="end" font-family="sans-serif" fill="#1f2937">5.5</text><text x="381.75" y="248" font-size="10" text-anchor="start" font-family="sans-serif" fill="#1f2937">5.5</text><text x="230" y="248" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#1f2937">0–9</text><line x1="205" y1="40" x2="205" y2="256" stroke="#1f2937"/><line x1="255" y1="40" x2="255" y2="256" stroke="#1f2937"/><line x1="25" y1="256" x2="205" y2="256" stroke="#1f2937"/><line x1="255" y1="256" x2="435" y2="256" stroke="#1f2937"/><text x="205" y="270" font-size="10" text-anchor="middle" font-family="sans-serif" fill="#1f2937">0</text><text x="255" y="270" font-size="10" text-anchor="middle" font-family="sans-serif" fill="#1f2937">0</text><text x="160" y="270" font-size="10" text-anchor="middle" font-family="sans-serif" fill="#1f2937">2</text><text x="300" y="270" font-size="10" text-anchor="middle" font-family="sans-serif" fill="#1f2937">2</text><text x="115" y="270" font-size="10" text-anchor="middle" font-family="sans-serif" fill="#1f2937">4</text><text x="345" y="270" font-size="10" text-anchor="middle" font-family="sans-serif" fill="#1f2937">4</text><text x="70" y="270" font-size="10" text-anchor="middle" font-family="sans-serif" fill="#1f2937">6</text><text x="390" y="270" font-size="10" text-anchor="middle" font-family="sans-serif" fill="#1f2937">6</text><text x="25" y="270" font-size="10" text-anchor="middle" font-family="sans-serif" fill="#1f2937">8</text><text x="435" y="270" font-size="10" text-anchor="middle" font-family="sans-serif" fill="#1f2937">8</text><text x="115" y="288" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#1f2937">% of total population</text><text x="345" y="288" font-size="11" text-anchor="middle" font-family="sans-serif" fill="#1f2937">% of total population</text></svg>`;
+
 export const mcqPapers: Paper[] = [
   // ======================================================================
   {
@@ -260,6 +262,81 @@ export const mcqPapers: Paper[] = [
         hints: ["Who is in the class? Who is missing?", "Would every school and age group give the same answer?", "Think about how representative the sample is."],
         strategy: "Spot the misconception",
       },
+      {
+        kind: "mcq",
+        id: "demography-m1-q16",
+        question:
+          "In one year, Country K records 24,000 births, 18,000 deaths, 9,000 immigrants and 5,000 emigrants. What is Country K's total population change for that year?",
+        options: ["+6,000", "+2,000", "+10,000", "+15,000"],
+        answerIndex: 2,
+        explanation:
+          "Population change = (births − deaths) + (immigrants − emigrants) = (24,000 − 18,000) + (9,000 − 5,000) = 6,000 + 4,000 = +10,000. Answering +6,000 finds only the natural change and forgets migration; +15,000 adds immigrants but forgets to subtract emigrants, while +2,000 subtracts net migration instead of adding it.",
+        difficulty: "core",
+        guideRef: "what-is-demography",
+        hints: ["Find natural change first: births minus deaths.", "Now find net migration: immigrants minus emigrants, then add the two results."],
+        strategy: "Use figures from the source",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m1-q17",
+        question:
+          "Class 8D measured every student's height in centimetres to group into continuous bands (140–149 cm, 150–159 cm, 160–169 cm). Which chart should they draw?",
+        options: [
+          "A histogram with no gaps between the bars",
+          "A bar chart with equal gaps between the bars",
+          "A pie chart showing angles in degrees",
+          "A line graph with time along the bottom axis",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Height is continuous numerical data, so a histogram (with no gaps between bars) is the correct choice. A bar chart with gaps is used for discrete categories such as transport methods — a common slip is drawing gaps for continuous measurements. A line graph requires change over time, and a pie chart focuses on proportions of categories rather than continuous measurement bands.",
+        difficulty: "core",
+        guideRef: "class-census",
+        hints: ["Is height a set of separate categories or a continuous measurement?", "Recall which graph has touching bars with no gaps."],
+        strategy: "Compare and contrast",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m1-q18",
+        question:
+          "A town council lists every home address in order and sends a population survey to every 10th household on the list. Which sampling method is this?",
+        options: ["Random sampling", "Stratified sampling", "Quota sampling", "Systematic sampling"],
+        answerIndex: 3,
+        explanation:
+          "Picking every nth person or household (here, every 10th) at regular intervals is systematic sampling. A common trap is confusing it with random sampling, where every household is picked purely by chance with no fixed interval, or stratified sampling, where households are chosen in proportion to subgroups such as age bands or regions.",
+        difficulty: "core",
+        guideRef: "what-is-demography",
+        hints: ["Look for the regular rule: picking every 10th item on a list.", "Think of the word that describes following a fixed system or interval."],
+        strategy: "Compare and contrast",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m1-q19",
+        question:
+          "A class census of 25 students recorded how many languages each student speaks.\n\n| Languages spoken | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|\n| Students | 5 | 9 | 8 | 3 |\n\nWhat is the **median** number of languages spoken?",
+        options: ["2.5", "9", "2", "3"],
+        answerIndex: 2,
+        explanation:
+          "Line all 25 values up in order: the middle value is the 13th student ((25 + 1) ÷ 2 = 13). Students 1–5 speak 1 language, and students 6–14 speak 2 languages, so the 13th student speaks 2 languages. A frequent mistake is taking 2.5 (the middle of the column headings 1, 2, 3, 4 while ignoring the frequencies) or giving 9 (the largest frequency rather than the value itself).",
+        difficulty: "core",
+        guideRef: "class-census",
+        hints: ["With 25 students in order, which position is right in the middle?", "Add up the frequencies from the left until you pass the 13th student."],
+        strategy: "Use figures from the source",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m1-q20",
+        question:
+          "Country Z (illustrative data) has 36% of its population aged 0–14, 60% aged 15–64 and 4% aged 65+. What is Country Z's **young dependency ratio**?",
+        options: ["36", "60", "66.7", "166.7"],
+        answerIndex: 1,
+        explanation:
+          "Young dependency ratio = (0–14) ÷ (15–64) × 100 = 36 ÷ 60 × 100 = 60, meaning 60 young dependants for every 100 people of working age. Answering 66.7 calculates the TOTAL dependency ratio by adding the 4% elderly as well, while 36 simply repeats the percentage of the whole population instead of dividing by the working-age group.",
+        difficulty: "challenge",
+        guideRef: "dependency-ratio",
+        hints: ["Read the wording carefully: you want the YOUNG dependency ratio only.", "Use (0–14) ÷ (15–64) × 100, leaving out the 65+ group."],
+        strategy: "Use figures from the source",
+      },
     ],
   },
   // ======================================================================
@@ -511,6 +588,101 @@ export const mcqPapers: Paper[] = [
         hints: ["What does a government already know from its records?", "If it already knows those facts, what does it save?"],
         strategy: "Weigh both sides then judge",
       },
+      {
+        kind: "mcq",
+        id: "demography-m2-q16",
+        question:
+          "Which statement accurately pairs a **strength** and a **weakness** of using **administrative records** (such as birth, death and address registers) for population data?",
+        options: [
+          "Strength: they ask every household detailed opinion questions; weakness: they are only updated every 10 years",
+          "Strength: they never miss any group of people; weakness: they are far more expensive than a full household census",
+          "Strength: they are always collected face-to-face; weakness: they can only study small samples of the country",
+          "Strength: they are cheap and kept up to date continuously; weakness: they only hold information that official forms already recorded",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Administrative records come from registrations governments already run (births, deaths, identity cards, addresses), so nobody has to be interviewed — making them cheap and continuously up to date. Their main weakness is that they only contain what was written on those forms, not extra details like language spoken at home or travel habits. Claiming they are updated only every 10 years confuses administrative records with a traditional full census.",
+        difficulty: "core",
+        guideRef: "what-is-demography",
+        hints: ["Nobody is handed a new questionnaire for administrative records — where does the data come from?", "Think about what official registration forms do and do not ask."],
+        strategy: "Compare and contrast",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m2-q17",
+        question:
+          "When tallying answers from a class census, why do geographers draw a **five-bar gate** (four vertical strokes crossed by a fifth)?",
+        options: [
+          "Because a tally chart can only hold up to five students per category",
+          "Because grouping marks in fives makes counting faster and reduces the risk of miscounting",
+          "Because every five students represent 10% of the class",
+          "Because five-bar gates automatically turn raw answers into pie-chart angles",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Grouping tallies into neat bundles of five (four vertical lines with a fifth across them) lets you count in fives instead of scanning a long row of single strokes, making miscounting much less likely. Thinking five marks equal 10% is a trap — five students is only 10% if the total class size happens to be 50.",
+        difficulty: "core",
+        guideRef: "class-census",
+        hints: ["Imagine counting 19 single vertical lines versus three crossed bundles plus four.", "How does grouping in fives help accuracy?"],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m2-q18",
+        question:
+          "Singapore's **old-age support ratio** (citizens aged 20–64 for each citizen aged 65+) fell from well over 10 around 1970 to about 4 in the early 2020s. What does this trend show?",
+        options: [
+          "There are far fewer working-age citizens available to support each elderly citizen than in 1970",
+          "Singapore's elderly population has shrunk by more than half since 1970",
+          "Four out of every ten Singaporeans are now aged 65 and over",
+          "The share of working-age citizens has grown faster than the share of elderly citizens",
+        ],
+        answerIndex: 0,
+        explanation:
+          "An old-age support ratio falling from well over 10 to about 4 means that whereas over 10 working-age citizens (20–64) supported each citizen aged 65+ in 1970, only about 4 do so in the early 2020s. A common mistake is thinking a falling number means fewer elderly people — in fact, the old-age support ratio drops BECAUSE the elderly group is growing faster relative to the working-age group.",
+        difficulty: "core",
+        guideRef: "dependency-ratio",
+        hints: ["Read the definition in the question carefully: working-age citizens PER elderly citizen.", "If that number drops from over 10 down to 4, are there more or fewer workers supporting each older person?"],
+        strategy: "Spot the misconception",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m2-q19",
+        question:
+          "Ben puts the tick-box options **MRT**, **Bus**, **Public transport** and **Car** in his class census question on travelling to school. Why will this create errors in his frequency table?",
+        options: [
+          "Tick-box questions are open questions and cannot be tallied at all",
+          "The categories are sensitive personal data banned under ethics rules",
+          "Every bar on his bar chart will end up the exact same height",
+          "The categories overlap, so students could be counted twice or split inconsistently and totals will not match the class size",
+        ],
+        answerIndex: 3,
+        explanation:
+          "MRT and Bus are both types of Public transport, so the categories overlap. Each respondent must land in exactly one box; overlapping boxes cause double-counting or inconsistent choices, meaning the frequencies no longer match the number of students asked and every percentage becomes wrong. Calling tick-box choices 'open questions' mixes up open and closed question types.",
+        difficulty: "core",
+        guideRef: "class-census",
+        hints: ["Can an MRT rider tick both 'MRT' and 'Public transport'?", "What happens to your total and percentages if categories overlap?"],
+        strategy: "Spot the misconception",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m2-q20",
+        question:
+          "Niger's dependency ratio (about 2023) is roughly **108**. Why is a dependency ratio above 100 mathematically possible?",
+        options: [
+          "Because some children are counted twice in both the 0–14 and 15–64 groups",
+          "Because Niger's population was miscounted due to a missing census",
+          "Because the ratio compares dependants to every 100 working-age people, so above 100 simply means there are more dependants than working-age people",
+          "Because Niger has over 100 million elderly dependants aged 65 and over",
+        ],
+        answerIndex: 2,
+        explanation:
+          "The dependency ratio is NOT a percentage of the total population; it is dependants per 100 people of working age. In Niger, about 52% of people are dependants (49% aged 0–14 plus 3% aged 65+) and only 48% are aged 15–64, so (52 ÷ 48) × 100 ≈ 108. Thinking a number over 100 must be a counting error comes from the common misconception that the dependency ratio is a percentage of everyone.",
+        difficulty: "challenge",
+        guideRef: "dependency-ratio",
+        hints: ["Remember what goes on the bottom of the dependency ratio formula.", "If dependants make up 52% and working-age people make up 48%, is 52 ÷ 48 bigger or smaller than 1?"],
+        strategy: "Spot the misconception",
+      },
     ],
   },
   // ======================================================================
@@ -752,6 +924,1145 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "dependency-ratio",
         hints: ["The ratio uses age, not employment.", "Are all 15–19-year-olds in Singapore working? Do all over-65s stop working?"],
+        strategy: "Spot the misconception",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m3-q16",
+        question:
+          "What makes a **stratified sample** different from a simple random sample?",
+        options: [
+          "People are chosen in proportion to the size of subgroups in the population, such as age groups or regions",
+          "Every person in the entire country is asked to fill in a form",
+          "Interviewers stand in one busy street and ask whoever walks past first",
+          "Every 10th name is picked mechanically from an alphabetical list",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Stratified sampling splits the population into key subgroups (strata) — such as age bands, year groups or regions — and selects people in proportion to each subgroup's share, guaranteeing fair representation. Picking every 10th name from a list is systematic sampling, asking everyone is a census, and interviewing passers-by in one street produces a biased convenience sample.",
+        difficulty: "core",
+        guideRef: "what-is-demography",
+        hints: ["Think of the word 'strata' (layers or groups).", "How can you make sure every age group or region is fairly represented in exact proportion?"],
+        strategy: "Compare and contrast",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m3-q17",
+        question:
+          "In Singapore, what is the purpose of the **Personal Data Protection Act (2012)** in relation to surveys and population data?",
+        options: [
+          "It requires every household to publish its census answers publicly online",
+          "It bans schools from carrying out anonymous class censuses",
+          "It sets legal rules on how organisations collect, store and use people's personal data safely",
+          "It replaces the 10-yearly national census with weekly opinion polls",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Singapore's Personal Data Protection Act (2012) sets rules governing how organisations collect, store and use personal data so individuals' privacy is protected. It does not ban anonymous classroom surveys or force answers to be published — in fact, publishing personal answers without consent would breach data-protection principles.",
+        difficulty: "core",
+        guideRef: "class-census",
+        hints: ["Read the key words in the law's name: Personal Data Protection.", "Who does it protect, and what rules does it set for organisations?"],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m3-q18",
+        question:
+          "Which description matches a **stationary** (column-like) population pyramid, such as those roughly seen in some northern European countries?",
+        options: [
+          "A very wide base that tapers steeply to a sharp point at the top",
+          "A narrow base with a massive male-only bulge between ages 20 and 49",
+          "A tiny base with bars widening steadily all the way to the oldest age group",
+          "Similar bar widths from childhood up to old age, showing low birth and death rates and little overall change",
+        ],
+        answerIndex: 3,
+        explanation:
+          "A stationary pyramid has column-like, roughly equal bar widths from the base up to older ages, reflecting low birth rates, low death rates and a fairly stable population size. A wide base tapering sharply to a point is an expansive (youthful) pyramid, while a narrow base that widens towards middle and older ages is a constrictive (ageing) pyramid.",
+        difficulty: "core",
+        guideRef: "population-pyramids",
+        hints: ["'Stationary' means staying nearly still — neither expanding rapidly nor shrinking fast.", "What shape do the sides make when each age cohort is roughly the same size?"],
+        strategy: "Compare and contrast",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m3-q19",
+        question:
+          "Nigeria has not held a full national census since **2006**, leaving estimates of its population (roughly 220–230 million in 2023) uncertain. Why is this a serious issue for the country?",
+        options: [
+          "Without reliable, up-to-date figures, planning schools, clinics and fair regional budgets becomes guesswork",
+          "It means Nigeria's population has stopped growing since 2006",
+          "It prevents demographers from knowing what the word 'census' means",
+          "It proves that sample surveys are completely impossible in large countries",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Because cost and politics have prevented a full census since 2006, planners lack an accurate baseline of how many people live in each region and their ages, making it much harder to allocate funding fairly or build the right number of schools and hospitals. A missing census means data is uncertain — not that the population stopped growing.",
+        difficulty: "core",
+        guideRef: "what-is-demography",
+        hints: ["Recall the main reasons governments run a census.", "What happens to public services and regional funding if figures are nearly 20 years old?"],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m3-q20",
+        question:
+          "When a country's birth rate falls, a large generation enters working age with relatively few children or elderly to support — a **demographic dividend**. What is required for this to deliver fast economic growth?",
+        options: [
+          "The birth rate must immediately jump back above 6 children per woman",
+          "That large working-age generation must be educated and able to find jobs",
+          "All citizens over 65 must emigrate to neighbouring countries",
+          "The government must stop collecting census and survey data to save money",
+        ],
+        answerIndex: 1,
+        explanation:
+          "A falling dependency ratio only turns into a demographic dividend — as economists link to East Asia's and Singapore's rapid growth — if the large working-age cohort is educated and employed so they can earn, save and pay taxes. A common misconception is that a lower ratio guarantees growth automatically; without education and jobs, unemployment rises instead.",
+        difficulty: "challenge",
+        guideRef: "dependency-ratio",
+        hints: ["Having lots of people aged 15–64 is an opportunity, not a guarantee.", "What do working-age people actually need in order to boost the economy?"],
+        strategy: "Cause → process → effect",
+      },
+    ],
+  },
+  // ======================================================================
+  {
+    id: "demography-m4",
+    title: "MCQ Paper 4",
+    questions: [
+      {
+        kind: "mcq",
+        id: "demography-m4-q01",
+        question: "Which three processes change the size and make-up of a country's human population?",
+        options: [
+          "Weathering, erosion and deposition",
+          "Births, deaths and migration",
+          "Rainfall, temperature and altitude",
+          "Imports, exports and taxation",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Demography studies how human populations change through births, deaths and migration — combining natural change (births minus deaths) with net migration (immigrants minus emigrants). Trade figures (imports and exports) measure economics, while weathering, erosion and deposition are physical geography processes.",
+        difficulty: "warmup",
+        guideRef: "what-is-demography",
+        hints: ["Think about the ways people enter or leave a country's population."],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m4-q02",
+        question: "When analysing the results of a class census, what does the acronym **TEA** stand for?",
+        options: [
+          "Tally, Estimate, Average",
+          "Table, Ethics, Accuracy",
+          "Total, Equation, Axis",
+          "Trend, Evidence, Anomaly",
+        ],
+        answerIndex: 3,
+        explanation:
+          "TEA stands for Trend (the main pattern), Evidence (quoting specific figures from the table or graph) and Anomaly (any unusual value that stands out from the pattern). Students sometimes confuse it with 'Tally, Estimate, Average', which are data-handling steps rather than the structured way to describe patterns.",
+        difficulty: "warmup",
+        guideRef: "class-census",
+        hints: ["You use TEA when writing up what a graph or table shows — main pattern, numbers, and odd ones out."],
+      },
+      {
+        kind: "mcq",
+        id: "demography-m4-q03",
+        question: "A **total fertility rate (TFR)** of about **2.1 children per woman** is known as replacement level. What does this mean?",
+        options: [
+          "On average, each generation replaces itself in size without relying on migration",
+          "The population will double in size every 21 years",
+          "Exactly 21% of the population is aged 0–14",
+          "Every family is legally limited to two children",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Replacement level (about 2.1 children per woman) means each pair of parents has just enough children on average to replace themselves (the extra 0.1 accounts for children who do not reach childbearing age), keeping population size steady without migration. Singapore's resident TFR of about 0.97 in 2023 is well below replacement level. Confusing 2.1 with '21% aged 0–14' mixes up two completely different measures.",
+        difficulty: "warmup",
+        guideRef: "population-pyramids",
+        hints: ["Two parents need roughly two children to 'replace' themselves."],
+      },
+      {
+        kind: "mcq",
+        id: "demography-m4-q04",
+        question: "In the standard dependency ratio, what does a value of **exactly 100** mean?",
+        options: [
+          "100% of the country's population are dependants",
+          "No one aged 15–64 is currently employed",
+          "There are equal numbers of dependants (0–14 and 65+) and working-age people (15–64)",
+          "Every worker supports 100 elderly people",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Because the dependency ratio equals dependants per 100 people of working age, a ratio of 100 means 100 dependants for every 100 working-age people — equal numbers of each (50% dependants and 50% working age). Treating 100 as '100% of the population' is the classic misconception that confuses the ratio with a percentage of everyone.",
+        difficulty: "warmup",
+        guideRef: "dependency-ratio",
+        hints: ["Substitute equal values for dependants and working age into (0–14 + 65+) ÷ (15–64) × 100."],
+        strategy: "Spot the misconception",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m4-q05",
+        question:
+          "A new town contains **60,000 households**. A research team uses a systematic sample of **1 in 12** households. How many households are surveyed?",
+        options: ["5,000 households", "7,200 households", "6,000 households", "500 households"],
+        answerIndex: 0,
+        explanation:
+          "A 1 in 12 sample means dividing the total by 12: 60,000 ÷ 12 = 5,000 households (about 8.3%). Answering 7,200 is a classic slip — finding 12% of 60,000 instead of dividing by 12! Answering 6,000 uses 1 in 10 instead of 1 in 12.",
+        difficulty: "core",
+        guideRef: "what-is-demography",
+        hints: ["'1 in 12' means one out of every twelve households.", "Divide 60,000 by 12 rather than finding 12%."],
+        strategy: "Use figures from the source",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m4-q06",
+        question:
+          "Why should a student avoid asking a **leading question** such as 'Don't you agree that private cars are bad for the city?' in a class census?",
+        options: [
+          "Because it takes too long to write down on a printed sheet",
+          "Because it reveals the student's home address to the rest of the class",
+          "Because the wording pushes people towards one answer, biasing the results",
+          "Because yes/no questions can never be displayed in a frequency table",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Phrasing a question as 'Don't you agree…?' nudges respondents to agree even if they feel differently, which biases the data and makes the survey unreliable. Yes/no questions CAN easily be tallied into a frequency table, so the problem is biased wording rather than tallying.",
+        difficulty: "core",
+        guideRef: "class-census",
+        hints: ["Read the phrase 'Don't you agree…' — is it neutral?", "How might classmates respond when a question hints at the 'right' answer?"],
+        strategy: "Spot the misconception",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m4-q07",
+        question:
+          "On a youthful (expansive) population pyramid, what do **steeply inward-sloping sides** indicate?",
+        options: [
+          "Very few babies are being born each year",
+          "A fairly high death rate, with many people dying before reaching old age",
+          "Almost everyone survives past the age of 80",
+          "Large numbers of older people have moved into the country",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Remember Base–Sides–Top = Births–Deaths–Lifespan: sides that slope sharply inwards mean each older cohort is much smaller than the one beneath it, showing a fairly high death rate as people die across younger and middle ages. A low birth rate would appear as a narrow base, not steeply sloping sides from a wide base.",
+        difficulty: "core",
+        guideRef: "population-pyramids",
+        hints: ["Recall the three parts of a pyramid: base, sides and top.", "If each bar going upwards shrinks rapidly, what is happening to people as they age?"],
+        strategy: "Read the key first",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m4-q08",
+        question:
+          "How is Singapore responding to its ageing population and falling old-age support ratio?",
+        options: [
+          "Lowering the retirement age to 55 and banning foreign workers",
+          "Ending its 10-yearly census to redirect funds into pensions",
+          "Closing eldercare centres so families look after grandparents alone",
+          "Raising the retirement age (63 in 2022, 64 in 2026, planned 65 by 2030), encouraging older people to keep working and admitting working-age immigrants",
+        ],
+        answerIndex: 3,
+        explanation:
+          "To counter an old-age support ratio that fell from over 10 around 1970 to about 4 in the early 2020s, Singapore is raising its retirement and re-employment ages (to 63 in 2022, 64 in 2026 and planned 65 by 2030), encouraging older workers to stay active, expanding eldercare and admitting working-age immigrants. Lowering the retirement age would shrink the workforce even further and make dependency pressure worse.",
+        difficulty: "core",
+        guideRef: "dependency-ratio",
+        hints: ["To support more elderly citizens, a government needs to keep the working-age pool strong.", "Check the retirement-age timeline for Singapore in the guide."],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m4-q09",
+        question:
+          "Singapore's Census 2020 showed that the **median age** of residents rose from about **37 in 2010** to about **41.5 in 2020**. What does this figure tell planners?",
+        options: [
+          "Half of Singapore's residents are now aged 65 or over",
+          "No residents in Singapore are under the age of 37",
+          "Half of Singapore's residents are now older than about 41.5, giving clear evidence of an ageing population",
+          "The average family in Singapore now has 4.15 children",
+        ],
+        answerIndex: 2,
+        explanation:
+          "The median age divides a population into two equal halves: half older and half younger. A rise from about 37 to about 41.5 in ten years shows the resident population is ageing steadily, warning planners to expand healthcare and eldercare. Saying 'half are aged 65+' confuses the median age (41.5) with the threshold for elderly dependants (65).",
+        difficulty: "core",
+        guideRef: "what-is-demography",
+        hints: ["What does 'median' mean in maths and demography?", "If the midpoint age moves up by 4.5 years in a decade, is the population getting younger or older?"],
+        strategy: "Use figures from the source",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m4-q10",
+        question:
+          "In Class 8C's frequency table (28 students), the percentages for the five transport methods are 32.1%, 25.0%, 21.4%, 14.3% and 7.1%, which add up to **99.9%** rather than 100.0%. Why has this happened?",
+        options: [
+          "Each percentage was rounded to 1 decimal place, leaving a small 0.1% rounding difference",
+          "One student must have been left out of the tally table",
+          "A frequency table can never add up to 100% when the class has fewer than 30 students",
+          "The calculation used 360 instead of 100 for one of the categories",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Check the frequencies first: 9 + 7 + 6 + 4 + 2 = 28 students, so nobody was left out! When several exact decimals (like 32.142…, 21.428…, 14.285…, 7.142…) are rounded down to 1 decimal place, their sum can land at 99.9% (or 100.1%). Assuming a student was missed without checking the frequency total is a common trap.",
+        difficulty: "core",
+        guideRef: "class-census",
+        hints: ["9/28 = 32.142…%, 6/28 = 21.428…%, 2/28 = 7.142…%.", "What happens when several numbers all round slightly downwards?"],
+        strategy: "Spot the misconception",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m4-q11",
+        question:
+          "Japan's population pyramid has a sharp **notch** for people born in **1966** (the 'Fire Horse' year). What caused this sudden dip?",
+        options: [
+          "A major war that killed most children under 5 in 1966",
+          "A one-year government law banning all marriages across Japan",
+          "Mass emigration of 10-year-old children to Europe",
+          "A superstition about girls born in that year, leading to roughly a quarter fewer births",
+        ],
+        answerIndex: 3,
+        explanation:
+          "In 1966 — Japan's 'Fire Horse' year — a traditional superstition about girls born that year caused couples to delay having children, producing about a quarter fewer births and leaving a clear notch that moves up Japan's pyramid every year. Although wars and emigration also cause notches in other countries, Japan was at peace in 1966.",
+        difficulty: "core",
+        guideRef: "population-pyramids",
+        hints: ["Think of the cultural cause of a single-year birth dip in Japan in 1966.", "Was Japan at war in 1966, or did families choose to have fewer babies that year?"],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m4-q12",
+        question:
+          "A coastal district has **15,000** children aged 0–14, **50,000** adults aged 15–64 and **12,000** older residents aged 65+. What is the district's dependency ratio?",
+        options: ["35.1", "54", "30", "185.2"],
+        answerIndex: 1,
+        explanation:
+          "Dependants = 15,000 + 12,000 = 27,000. Dependency ratio = 27,000 ÷ 50,000 × 100 = 54 dependants for every 100 working-age residents. Answering 35.1 divides 27,000 by the TOTAL population (77,000) instead of the 50,000 working-age group; 30 counts only the young dependants (15,000 ÷ 50,000 × 100); and 185.2 flips the fraction upside down.",
+        difficulty: "core",
+        guideRef: "dependency-ratio",
+        hints: ["Add the 0–14 and 65+ groups together first to get total dependants.", "Divide total dependants by the 15–64 group (50,000), then multiply by 100."],
+        strategy: "Use figures from the source",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m4-q13",
+        question:
+          "Why can a well-chosen **random sample** represent an entire city's population even though most residents are not asked?",
+        options: [
+          "Because interviewers only select people who agree with each other",
+          "Because random sampling always interviews at least 90% of the population",
+          "Because official registers automatically correct any bias in a random sample",
+          "Because every person has an equal chance of being chosen, so the mix of ages, jobs and backgrounds mirrors the whole population",
+        ],
+        answerIndex: 3,
+        explanation:
+          "When everyone has an equal chance of selection, no single group is favoured, so the proportions of different ages, jobs and languages in a reasonably large random sample mirror those of the whole population. Thinking you must ask 90% of people misses the point of sampling — even a 1-in-10 or smaller fair sample can represent millions accurately.",
+        difficulty: "core",
+        guideRef: "what-is-demography",
+        hints: ["What does 'random' guarantee about every individual's chance of being picked?", "If no group is favoured, what will the mix inside the sample look like?"],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m4-q14",
+        question:
+          "A class census of 24 students recorded how many countries each student has visited.\n\n| Countries visited | 1 | 2 | 3 | 4 | 5 | 6 |\n|---|---|---|---|---|---|---|\n| Students | 3 | 7 | 6 | 4 | 3 | 1 |\n\nWhat is the **range** of countries visited?",
+        options: ["6", "5", "2", "24"],
+        answerIndex: 1,
+        explanation:
+          "The range is the highest data value minus the lowest data value: 6 − 1 = 5 countries. A very common slip is finding 6 by subtracting the smallest frequency from the largest frequency (7 − 1 = 6), or giving 2 (the mode) or 24 (the total number of students).",
+        difficulty: "core",
+        guideRef: "class-census",
+        hints: ["Range = highest value − lowest value.", "Be sure to use the 'Countries visited' row, NOT the 'Students' frequency row."],
+        strategy: "Spot the misconception",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m4-q15",
+        question:
+          "A student places Country X's pyramid (horizontal axis in **millions of people**) next to Country Y's pyramid (horizontal axis in **% of total population**) and concludes Country X has a higher birth rate because its bottom bar is longer. What mistake has the student made?",
+        options: [
+          "They read the top bar instead of the bottom bar",
+          "They forgot that males are normally drawn on the left",
+          "They compared two pyramids with different horizontal axis units as if they were on the same scale",
+          "They assumed a population pyramid can show both age and sex at once",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Always check the horizontal axis before comparing pyramids! A very populous country drawn in millions can have a huge bottom bar even if children are a small percentage of its population. Comparing millions directly with percentages treats completely different scales as equal.",
+        difficulty: "core",
+        guideRef: "population-pyramids",
+        hints: ["Look closely at the label along the bottom of each pyramid.", "Can you directly compare a length measured in millions with one measured in percentages?"],
+        strategy: "Read the key first",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m4-q16",
+        question:
+          "Singapore already holds administrative records on births, deaths, identity cards and addresses for all residents. Why did SingStat still survey roughly **150,000 households** during Census 2020?",
+        options: [
+          "To collect details not held in basic government registers, such as language spoken at home, education and how people travel to work",
+          "Because administrative records do not include people's ages or addresses",
+          "Because Singapore stopped using a register-based census after 2010",
+          "To check whether the median age is always equal to 50",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Government registers keep basic facts like age, sex and address continuously up to date, but they only record what was on official forms — they do not capture social patterns like language spoken at home or daily commuting methods. The large sample survey (about 1 in 10 households) fills those exact gaps. Claiming registers omit age or address gets the two parts of a register-based census backwards.",
+        difficulty: "challenge",
+        guideRef: "what-is-demography",
+        hints: ["Look back at what government records already know versus what they do NOT record.", "Think of everyday habits such as language spoken at home or transport to work."],
+        strategy: "Compare and contrast",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m4-q17",
+        question:
+          "A class census of **36 students** is displayed as a pie chart. The sector for travelling mainly by **Bus** has an angle of **110°**. How many students travel mainly by bus?",
+        options: ["10 students", "14 students", "11 students", "31 students"],
+        answerIndex: 2,
+        explanation:
+          "With 36 students in a full 360° circle, each student is worth 360° ÷ 36 = 10°. So an angle of 110° represents 110° ÷ 10° = 11 students (equivalently, 110 ÷ 360 × 36 = 11). Answering 31 confuses the percentage of the circle (110 ÷ 360 × 100 ≈ 30.6%) with the number of students, while 10 gives the degrees per student instead of the student count.",
+        difficulty: "challenge",
+        guideRef: "class-census",
+        hints: ["A full circle is 360° for all 36 students — how many degrees is 1 student worth?", "Divide 110° by the degrees per student."],
+        strategy: "Work backwards",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m4-q18",
+        question:
+          "A classmate claims: 'Because Singapore has an ageing population, its total population must already be shrinking.' Why is this claim incorrect?",
+        options: [
+          "Because an ageing population actually means the birth rate is rising rapidly",
+          "Because Singapore's resident total fertility rate is above replacement level at 2.5",
+          "Because nobody in Singapore lives past the age of 65",
+          "Because ageing means the share of older people is rising, while total population can still grow through immigration",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Ageing refers to a rising proportion of older people (for example, Singapore's resident median age rose from about 37 in 2010 to 41.5 in 2020, with resident TFR about 0.97 in 2023). Even with low births, net immigration can still increase total population size — unlike Japan, whose total population has been falling since around 2010. Assuming 'ageing' automatically means 'shrinking' is a classic misconception.",
+        difficulty: "challenge",
+        guideRef: "population-pyramids",
+        hints: ["What does 'ageing' mean — total size falling, or the share of older people rising?", "What third demographic process besides births and deaths can add people to a country?"],
+        strategy: "Spot the misconception",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m4-q19",
+        question:
+          "Country X (a high-income economy) and Country Y (a low-income economy) both have a dependency ratio of **72**. Why might Country X cope with this ratio more easily than Country Y?",
+        options: [
+          "Because a dependency ratio of 72 is counted differently in high-income countries",
+          "Because the dependency ratio ignores national wealth — a richer country earns more per worker and can fund services more easily",
+          "Because Country X has no people aged 0–14 or 65+",
+          "Because Country Y must have more people aged 15–64 than dependants",
+        ],
+        answerIndex: 1,
+        explanation:
+          "One key limitation of the dependency ratio is that it ignores wealth: high-income workers typically generate higher incomes, savings and tax revenue per worker, helping fund schools, hospitals and pensions even when the ratio is high. Thinking the formula changes for rich countries is false — the formula is identical everywhere, which is precisely why wealth differences are hidden.",
+        difficulty: "challenge",
+        guideRef: "dependency-ratio",
+        hints: ["Think about the limitations of the dependency ratio listed in the guide.", "If two countries have the same ratio of workers to dependants, what economic factor still separates them?"],
+        strategy: "Weigh both sides then judge",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m4-q20",
+        question:
+          "When a country's birth rate falls steeply from a high level, its dependency ratio often **drops** for a few decades and then **rises again** later on. What explains this two-stage pattern?",
+        options: [
+          "First the young dependant group shrinks while large cohorts enter working age; decades later those large working cohorts retire and live longer, swelling the 65+ group",
+          "First life expectancy collapses so the elderly disappear; later a sudden baby boom doubles the 0–14 group",
+          "First every citizen aged 15–64 emigrates; later they all return at age 65",
+          "First the formula divides by total population; decades later it switches to dividing by 15–64",
+        ],
+        answerIndex: 0,
+        explanation:
+          "When births drop, the 0–14 share shrinks quickly while earlier large cohorts move into 15–64, lowering the ratio (the demographic dividend window). Decades later, those same large generations pass age 65 and enjoy longer life expectancy while fewer young people replace them at work, pushing the ratio up again — the exact transition seen in Japan and Singapore. Claiming life expectancy collapses reverses what happens as countries develop.",
+        difficulty: "challenge",
+        guideRef: "dependency-ratio",
+        hints: ["Follow the big generation born before birth rates fell as they age over 50 years.", "Which dependent group shrinks first, and which dependent group grows decades later?"],
+        strategy: "Cause → process → effect",
+      },
+    ],
+  },
+  // ======================================================================
+  {
+    id: "demography-m5",
+    title: "MCQ Paper 5",
+    questions: [
+      {
+        kind: "mcq",
+        id: "demography-m5-q01",
+        question: "According to Singapore's Census 2020, roughly how many **residents** (citizens and permanent residents) lived in Singapore?",
+        options: ["About 1.50 million", "About 2.10 million", "About 4.04 million", "About 15.0 million"],
+        answerIndex: 2,
+        explanation:
+          "Singapore's Census 2020 recorded about 4.04 million residents (citizens and permanent residents), alongside a median resident age of about 41.5. Answering 1.50 million confuses the number of residents with the approximate number of resident households, while 2.10 million mixes up population size with the replacement fertility rate of 2.1.",
+        difficulty: "warmup",
+        guideRef: "what-is-demography",
+        hints: ["Think of Singapore's resident count (citizens plus permanent residents) in Census 2020 — just over 4 million."],
+      },
+      {
+        kind: "mcq",
+        id: "demography-m5-q02",
+        question: "After tallying answers from a class census, why do you build a **frequency table**?",
+        options: [
+          "To turn tallies into clear counts for each category so you can check the total and work out percentages or charts",
+          "To hide any unusual anomalies before drawing a bar chart",
+          "To replace anonymous responses with every student's full name",
+          "To prove that one class represents every student in the country",
+        ],
+        answerIndex: 0,
+        explanation:
+          "A frequency table converts five-bar gate tallies into neat numbers per category, letting you verify that all frequencies sum to the class size before calculating percentages, averages or chart angles. Anomalies should be noted (under TEA), never hidden.",
+        difficulty: "warmup",
+        guideRef: "class-census",
+        hints: ["What step comes right after tallying, and what does it prepare you to calculate?"],
+      },
+      {
+        kind: "mcq",
+        id: "demography-m5-q03",
+        question:
+          "Which classic population pyramid shape best describes **Japan**, where about 29% of the population was aged 65+ in 2023 and the population has been falling since around 2010?",
+        options: [
+          "Expansive (wide base, narrow top)",
+          "Migrant-bulge (huge excess of young working-age men)",
+          "Triangular (rapidly expanding youthful base)",
+          "Constrictive (narrow base, wide middle and top)",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Japan has a constrictive (ageing) pyramid: a narrow base from low birth rates and a wide middle and top from low death rates and long life expectancy. An expansive or triangular pyramid describes a youthful country like Niger, while a huge male bulge aged 20–49 fits Gulf states such as Qatar.",
+        difficulty: "warmup",
+        guideRef: "population-pyramids",
+        hints: ["Look at the word that means 'narrowing in' at the base."],
+        strategy: "Compare and contrast",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m5-q04",
+        question:
+          "A country has a **young dependency ratio** of 32 and an **old-age dependency ratio** of 28. What is its **total dependency ratio**?",
+        options: ["30", "60", "4", "100"],
+        answerIndex: 1,
+        explanation:
+          "Both split ratios share the exact same denominator (working age 15–64), so Total DR = Young DR + Old-age DR = 32 + 28 = 60 dependants per 100 people of working age. A tempting mistake is averaging them to get 30, which cuts the true burden of dependants in half.",
+        difficulty: "warmup",
+        guideRef: "dependency-ratio",
+        hints: ["Both ratios count dependants per 100 people aged 15–64 — how do young and elderly dependants combine?"],
+      },
+      {
+        kind: "mcq",
+        id: "demography-m5-q05",
+        question:
+          "A residential district contains **40,000 households**, and a survey team questions **2,500** of them. What is the **sampling fraction** expressed as a percentage?",
+        options: ["16.0%", "25.0%", "2.5%", "6.25%"],
+        answerIndex: 3,
+        explanation:
+          "Sampling fraction (%) = number sampled ÷ total population × 100 = 2,500 ÷ 40,000 × 100 = 6.25% (the same as 1 in 16 households). Answering 16.0% divides 40,000 by 2,500 upside down and treats '1 in 16' as 16%, while 2.5% simply turns 2,500 into a percentage without dividing by 40,000.",
+        difficulty: "core",
+        guideRef: "what-is-demography",
+        hints: ["Use sampling fraction (%) = number sampled ÷ total × 100.", "Divide 2,500 by 40,000, then multiply by 100."],
+        strategy: "Use figures from the source",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m5-q06",
+        question:
+          "Nadia ran her class travel survey on one unusually stormy morning and found 65% of her class arrived by car, far higher than on sunny days. What is the best way to make her investigation more reliable?",
+        options: [
+          "Remove all the car answers from her tally table so the numbers look normal",
+          "Repeat the survey on several different days and include several classes or year groups",
+          "Change her bar chart into a histogram with touching bars",
+          "Ask the exact same class again on another stormy morning to double the tally",
+        ],
+        answerIndex: 1,
+        explanation:
+          "One unusual rainy day can skew travel data by pushing walkers and cyclists into cars. Repeating the survey across different weather days and surveying more classes or year groups improves reliability and representativeness. Deleting car answers falsifies primary data, and repeating on another stormy day repeats the exact same weather bias.",
+        difficulty: "core",
+        guideRef: "class-census",
+        hints: ["Think about why the results were skewed — both the single day's weather and the single class.", "Never alter genuine answers; improve how you collect the data."],
+        strategy: "Spot the misconception",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m5-q07",
+        question:
+          "Study the simplified Japan-type illustrative pyramid data (% of total population):\n\n| Age | Male (%) | Female (%) |\n|---|---|---|\n| 80+ | 3.5 | 6.5 |\n| 70–79 | 6 | 7 |\n| 60–69 | 6 | 6 |\n| 50–59 | 7 | 7 |\n\nWhat percentage of the total population is aged **60–79**?",
+        options: ["12%", "13%", "25%", "35%"],
+        answerIndex: 2,
+        explanation:
+          "Add both sexes for the 60–69 and 70–79 bands: 60–69 = 6% + 6% = 12%, and 70–79 = 6% + 7% = 13%, giving 12% + 13% = 25%. Answering 12% counts only males (or only the 60–69 band), 13% counts only females (or only 70–79), and 35% mistakenly adds the 80+ group (10%) as well.",
+        difficulty: "core",
+        guideRef: "population-pyramids",
+        hints: ["Which two rows cover ages 60–79?", "Remember to include BOTH males and females in each row."],
+        strategy: "Use figures from the source",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m5-q08",
+        question:
+          "Niger's rounded 2023 age structure is **49%** aged 0–14, **48%** aged 15–64 and **3%** aged 65+. What is Niger's **young dependency ratio**, to the nearest whole number?",
+        options: ["102", "108", "49", "98"],
+        answerIndex: 0,
+        explanation:
+          "Young dependency ratio = (0–14) ÷ (15–64) × 100 = 49 ÷ 48 × 100 = 102.08…, which rounds to 102 — meaning even children alone outnumber working-age adults in Niger! Answering 108 calculates the total dependency ratio by including the 3% elderly, 49 simply quotes the percentage of the whole population, and 98 divides upside down (48 ÷ 49 × 100).",
+        difficulty: "core",
+        guideRef: "dependency-ratio",
+        hints: ["Use only the 0–14 group on top of the fraction.", "Calculate 49 ÷ 48 × 100 and round to the nearest whole number."],
+        strategy: "Use figures from the source",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m5-q09",
+        question:
+          "In Singapore's Census 2020, SingStat surveyed roughly **150,000 households** — about **1 in 10** of all resident households. Roughly how many resident households were there in total?",
+        options: ["About 15,000", "About 1.5 million", "About 4.04 million", "About 15 million"],
+        answerIndex: 1,
+        explanation:
+          "If 150,000 households represent 1 in 10 (10%), multiplying by 10 gives roughly 1,500,000 (1.5 million) resident households in total. Answering 4.04 million confuses the number of individual residents with the number of households, while 15,000 divides by 10 instead of multiplying.",
+        difficulty: "core",
+        guideRef: "what-is-demography",
+        hints: ["If 150,000 is one-tenth of all households, multiply by 10 to find the whole.", "Check the difference between households and individual people."],
+        strategy: "Work backwards",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m5-q10",
+        question:
+          "Class 8A tests the hypothesis: 'Most students in 8A speak at least three languages.' Their tally of 30 students finds 12 students speak three or more languages and 18 speak one or two. What should they conclude?",
+        options: [
+          "The hypothesis is supported because 12 is a large number of students",
+          "The hypothesis is proved true for all students across Singapore",
+          "The data must be wrong because the two groups are not equal",
+          "The hypothesis is rejected for 8A, because only 40% (fewer than half) speak at least three languages",
+        ],
+        answerIndex: 3,
+        explanation:
+          "'Most' means more than half (over 50%). Here 12 ÷ 30 × 100 = 40%, which is less than half, so the evidence rejects the hypothesis for Class 8A. Treating 12 as enough to support 'most' ignores the total class size of 30, and rejecting a hypothesis is a completely valid scientific conclusion — it does not mean the data is wrong.",
+        difficulty: "core",
+        guideRef: "class-census",
+        hints: ["What percentage is 12 out of 30?", "Does 'most' mean more than 50%, or fewer than 50%?"],
+        strategy: "TEA (Trend, Evidence, Anomaly)",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m5-q11",
+        question:
+          "China's famine of **1959–61** caused severe deaths and a sharp drop in births. What shape feature did this event leave on China's population pyramid?",
+        options: [
+          "A clear notch affecting both males and females born around 1959–61",
+          "A huge bulge of male migrant workers aged 20–49",
+          "A permanently wide expansive base throughout the 2000s",
+          "Straight vertical sides across every age band from 0 to 90",
+        ],
+        answerIndex: 0,
+        explanation:
+          "War and famine sharply cut births and increase deaths in affected cohorts, carving an inward notch into both sides of the pyramid that moves upwards as those survivors age. A bulge comes from a baby boom or immigration — the opposite of a famine notch.",
+        difficulty: "core",
+        guideRef: "population-pyramids",
+        hints: ["Did the famine add people to the 1959–61 cohort, or reduce its size?", "Recall the word for a narrower-than-expected bar on a pyramid."],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m5-q12",
+        question:
+          "A town has 2,000 people aged 0–14, 10,000 aged 15–64 and 3,000 aged 65+. A student calculates its dependency ratio and writes **33.3**. What mistake did the student make?",
+        options: [
+          "They forgot to include the 65+ age group in the dependants",
+          "They forgot to multiply their fraction by 100",
+          "They divided the 5,000 dependants by the total population (15,000) instead of by the working-age group (10,000)",
+          "They divided the working-age population by the dependants",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Dependants = 2,000 + 3,000 = 5,000, and the correct dependency ratio is 5,000 ÷ 10,000 × 100 = 50. Dividing 5,000 by the TOTAL population of 15,000 gives 33.3% — the dependants' share of everyone, which is the single most common exam error in dependency-ratio questions. Forgetting to multiply by 100 would have given 0.5 instead.",
+        difficulty: "core",
+        guideRef: "dependency-ratio",
+        hints: ["Work out the correct answer first: (2,000 + 3,000) ÷ 10,000 × 100.", "Now test how the student could have produced 33.3 from 5,000 and 15,000."],
+        strategy: "Spot the misconception",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m5-q13",
+        question:
+          "Besides planning schools, hospitals and housing, why does a national census matter when a central government distributes funding across different regions?",
+        options: [
+          "It shows how many people live in each region so money and resources can be shared out fairly",
+          "It guarantees every region receives the exact same amount of money regardless of population size",
+          "It removes the need for local hospitals and clinics in rural regions",
+          "It counts only regions that have experienced population decline",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Because a full census gives a complete picture even for small areas, governments can allocate public funds fairly in proportion to where people actually live and what age groups need support. Giving every region identical money regardless of population size would underfund heavily populated regions.",
+        difficulty: "core",
+        guideRef: "what-is-demography",
+        hints: ["Think of a city of 3 million people versus a rural region of 300,000 — what counts as a fair share?", "Recall the four reasons governments run a census in the guide."],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m5-q14",
+        question:
+          "Twenty Year 8 students recorded how many after-school clubs they attend each week.\n\n| Clubs attended | 0 | 1 | 2 | 3 |\n|---|---|---|---|---|\n| Students | 3 | 8 | 6 | 3 |\n\nWhat is the **mean** number of clubs attended per student?",
+        options: ["1.50", "5.00", "1.45", "1.00"],
+        answerIndex: 2,
+        explanation:
+          "Multiply each value by its frequency and sum: (0 × 3) + (1 × 8) + (2 × 6) + (3 × 3) = 0 + 8 + 12 + 9 = 29 club memberships across 20 students. Mean = 29 ÷ 20 = 1.45 clubs. Answering 1.00 gives the mode instead of the mean, 1.50 averages the column headings 0, 1, 2, 3 while ignoring frequencies, and 5.00 divides 20 students by 4 categories.",
+        difficulty: "core",
+        guideRef: "class-census",
+        hints: ["Find total club attendances by multiplying (clubs × students) for each column and adding them up.", "Divide that total (29) by 20 students — don't forget to include the 3 students with 0 clubs in the 20!"],
+        strategy: "Use figures from the source",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m5-q15",
+        question:
+          "Simplified classroom diagrams often group ages into 10-year bands (0–9, 10–19…). What age-band width do most **real national population pyramids** use?",
+        options: [
+          "1-month bands across the first year only",
+          "5-year bands (0–4, 5–9, 10–14 … 100+)",
+          "25-year bands (0–24, 25–49, 50–74, 75+)",
+          "Three broad bands matching only 0–14, 15–64 and 65+",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Real national population pyramids usually divide cohorts into 5-year bands (0–4, 5–9, 10–14 … up to 100+), giving enough detail to spot specific baby booms, war notches and single-decade shifts. Using just three broad bands (0–14, 15–64, 65+) is how stacked dependency bars are drawn, not a standard national pyramid.",
+        difficulty: "core",
+        guideRef: "population-pyramids",
+        hints: ["Think of how narrow each cohort bar usually is on a real SingStat or UN pyramid.", "It is half the width of a simplified 10-year band."],
+      },
+      {
+        kind: "mcq",
+        id: "demography-m5-q16",
+        question:
+          "A survey team interviews **5,000 people** outside one busy MRT station during morning rush hour and claims that such a huge sample must accurately represent all of Singapore. Why is this reasoning flawed?",
+        options: [
+          "Because 5,000 is far too small — a sample must include at least 150,000 people to be valid",
+          "Because only administrative records can ever collect information about commuters",
+          "Because rush-hour commuters never answer closed questions truthfully",
+          "Because a larger sample only improves accuracy if it is fair — interviewing at one MRT station at rush hour leaves out many groups and stays biased",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Size cannot fix a biased sampling location! Interviewing at one MRT station at rush hour heavily over-represents working-age MRT commuters and misses young children, elderly retirees at home, car drivers and residents in other parts of Singapore. Assuming 'a bigger sample is always better' is one of the most common misconceptions in demography.",
+        difficulty: "challenge",
+        guideRef: "what-is-demography",
+        hints: ["Who is standing at an MRT station at 8 a.m. — and who is NOT there?", "Does asking more people at the same biased spot remove the bias?"],
+        strategy: "Spot the misconception",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m5-q17",
+        question:
+          "A secondary school has **1,000 students**: 300 in Year 7, 300 in Year 8, 200 in Year 9 and 200 in Year 10. A team designs a **stratified sample of 100 students**. How many Year 9 students should they select?",
+        options: ["25 students", "20 students", "50 students", "10 students"],
+        answerIndex: 1,
+        explanation:
+          "Year 9 makes up 200 ÷ 1,000 = 20% of the school. In a stratified sample of 100 students, Year 9 must also make up 20% of the sample: 20% of 100 = 20 students. Answering 25 splits 100 equally across the four year groups (100 ÷ 4), which over-represents smaller year groups and fails to match the true proportions.",
+        difficulty: "challenge",
+        guideRef: "class-census",
+        hints: ["Work out what fraction or percentage of the 1,000-student school is in Year 9.", "Take that exact same percentage of the 100-student sample."],
+        strategy: "Use figures from the source",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m5-q18",
+        question:
+          "Singapore's **total** population pyramid has a noticeably wider bulge between ages **25 and 45** than its **resident** (citizens and permanent residents) pyramid. What explains this difference?",
+        options: [
+          "The total population includes large numbers of working-age foreign workers who are not citizens or permanent residents",
+          "Singapore's resident birth rate jumped sharply above 5 children per woman 30 years ago",
+          "Resident citizens aged 25–45 are left out of the resident population pyramid",
+          "Foreign workers in Singapore are almost all under the age of 15 or over 65",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Singapore's resident population counts citizens and permanent residents (~4.04 million in Census 2020), while its total population also includes non-residents — largely working-age foreign workers aged roughly 25–45. Planners need both pyramids: the resident pyramid shows long-term ageing among citizens, while the total pyramid shows everyone currently using MRT lines, clinics and housing.",
+        difficulty: "challenge",
+        guideRef: "population-pyramids",
+        hints: ["Who is counted in Singapore's TOTAL population that is NOT counted in the RESIDENT population?", "Which age group mainly moves to another country for employment?"],
+        strategy: "Compare and contrast",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m5-q19",
+        question:
+          "Country X and Country Y both have a dependency ratio of **70** today. Country X's dependants are mostly under 15 (and its birth rate is now falling); Country Y's dependants are mostly aged 65+ (with a very low birth rate). Over the next 20 years, what is most likely to happen?",
+        options: [
+          "Both countries' dependency ratios will stay locked at exactly 70",
+          "Country X's ratio will rise sharply while Country Y's ratio drops towards 40",
+          "Both countries will see their 0–14 age groups double in size",
+          "Country X's ratio is likely to fall as today's children enter working age, while Country Y's ratio rises as middle-aged workers retire into the 65+ group",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Age structures move upwards over time! In Country X, today's large child cohorts will move into the 15–64 working-age group while fewer babies are born behind them, lowering the ratio. In Country Y, large middle-aged cohorts will pass age 65 and live longer while very few young people replace them at work, pushing the ratio higher. Thinking both ratios behave identically ignores WHO the dependants are.",
+        difficulty: "challenge",
+        guideRef: "dependency-ratio",
+        hints: ["Add 20 years to each country's biggest age cohorts.", "In Country X, where do today's children move? In Country Y, where do today's 45–64-year-olds move?"],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m5-q20",
+        question:
+          "A growing town has **4,000 dependants** (aged 0–14 and 65+) and **5,000 working-age residents** (aged 15–64), giving a dependency ratio of 80. If **1,400 working-age migrants** move in while the number of dependants stays unchanged, what is the town's **new** dependency ratio?",
+        options: ["80.0", "108.0", "62.5", "38.5"],
+        answerIndex: 2,
+        explanation:
+          "Adding 1,400 working-age migrants raises the 15–64 group from 5,000 to 6,400 while dependants remain 4,000. New dependency ratio = 4,000 ÷ 6,400 × 100 = 62.5. Answering 38.5 divides 4,000 by the new TOTAL population (10,400) instead of the working-age population, and 108.0 mistakenly adds the 1,400 migrants to the dependants instead of the working-age group.",
+        difficulty: "challenge",
+        guideRef: "dependency-ratio",
+        hints: ["Which group changes when working-age migrants arrive: dependants or 15–64?", "Calculate 4,000 ÷ (5,000 + 1,400) × 100."],
+        strategy: "Cause → process → effect",
+      },
+    ],
+  },
+  // ======================================================================
+  {
+    id: "demography-m6",
+    title: "MCQ Paper 6",
+    questions: [
+      {
+        kind: "mcq",
+        id: "demography-m6-q01",
+        question: "In the **COUNT** mnemonic for remembering what defines a census (Compulsory, Official, Universal, Nationwide, Timed), what does **Universal** mean?",
+        options: [
+          "It aims to include every person living in the country, not just a sample",
+          "It is carried out simultaneously on every continent in the world",
+          "It asks every citizen the exact same open-ended essay question",
+          "It is updated automatically every single day of the year",
+        ],
+        answerIndex: 0,
+        explanation:
+          "In a national census, 'Universal' means every person in the country is meant to be counted — unlike a sample survey that asks only a chosen subgroup. Thinking 'Universal' means the entire world is a common misunderstanding; each national census is nationwide, covering its own country.",
+        difficulty: "warmup",
+        guideRef: "what-is-demography",
+        hints: ["Think of the contrast between a census (everyone in the country) and a sample survey (only a chosen group)."],
+      },
+      {
+        kind: "mcq",
+        id: "demography-m6-q02",
+        question: "When drawing a **bar chart** to compare discrete categories from a class census (such as MRT, Bus, Car and Walk), how should the bars be spaced?",
+        options: [
+          "Touching each other with no gaps at all",
+          "Stacked one on top of another inside a single vertical column",
+          "Separated by equal gaps between the bars",
+          "Joined at their tops by a continuous straight line",
+        ],
+        answerIndex: 2,
+        explanation:
+          "A bar chart displays separate (discrete) categories, so there must be equal gaps between bars. Drawing bars touching with no gaps is a histogram, which is used for continuous numerical measurements such as height rather than discrete categories.",
+        difficulty: "warmup",
+        guideRef: "class-census",
+        hints: ["Recall the visual difference between a bar chart (categories) and a histogram (continuous data)."],
+      },
+      {
+        kind: "mcq",
+        id: "demography-m6-q03",
+        question: "Which country is given in the guide as an example of a **Gulf state** whose population pyramid has a huge bulge of male migrant workers aged about 20–49?",
+        options: ["Niger", "Qatar", "Japan", "Nigeria"],
+        answerIndex: 1,
+        explanation:
+          "Qatar (a Gulf state) attracts very large numbers of young male migrant workers, producing a dramatic male-only bulge aged roughly 20–49 on its population pyramid. Niger has a youthful expansive pyramid, Japan has a constrictive ageing pyramid, and Nigeria is highlighted for not having held a full census since 2006.",
+        difficulty: "warmup",
+        guideRef: "population-pyramids",
+        hints: ["Which of the four countries is a Middle Eastern Gulf state?"],
+      },
+      {
+        kind: "mcq",
+        id: "demography-m6-q04",
+        question: "What is the key difference between the **young dependency ratio** and the **old-age dependency ratio**?",
+        options: [
+          "The young ratio divides by the total population, whereas the old-age ratio divides by people aged 15–64",
+          "The young ratio is expressed as a percentage of children, whereas the old-age ratio is expressed in millions",
+          "The young ratio counts people aged 0–19, whereas the old-age ratio counts people aged 60+",
+          "The young ratio compares people aged 0–14 to working age (15–64), whereas the old-age ratio compares people aged 65+ to working age (15–64)",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Both split ratios divide by the exact same working-age group (15–64) and multiply by 100 — they differ only in which dependent group goes on top: 0–14 for the young dependency ratio and 65+ for the old-age dependency ratio. Assuming different denominators or different age cut-offs (0–19 or 60+) is a common slip.",
+        difficulty: "warmup",
+        guideRef: "dependency-ratio",
+        hints: ["Check the two split formulas in the guide — what stays the same on the bottom, and what changes on top?"],
+      },
+      {
+        kind: "mcq",
+        id: "demography-m6-q05",
+        question: "Why is a national census still valuable to planners in 2026 even though it was last held in 2020?",
+        options: [
+          "Because populations never change between census years",
+          "Because it provides a complete baseline that yearly births, deaths and migration records can update between censuses",
+          "Because sample surveys cannot be carried out unless a census happened the same month",
+          "Because administrative records are deleted after every census",
+        ],
+        answerIndex: 1,
+        explanation:
+          "One of the four key uses of a census is providing an accurate baseline: demographers start from the full count and add yearly births, subtract deaths and adjust for net migration to estimate population in the years between censuses. Claiming populations never change between censuses is false — that drift is precisely why baselines eventually go out of date.",
+        difficulty: "core",
+        guideRef: "what-is-demography",
+        hints: ["Think of the word 'baseline' — a reliable starting point.", "How do demographers estimate population in 2023 or 2026 without running a brand-new full census?"],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m6-q06",
+        question: "In a class census, why might a student include **one** short **open question** sparingly alongside mostly closed tick-box questions?",
+        options: [
+          "Because open questions are much faster to tally in five-bar gates than tick boxes",
+          "Because open questions automatically eliminate sample bias",
+          "Because open questions are required by Singapore's Personal Data Protection Act",
+          "Because open questions capture richer explanations in respondents' own words, even though they are harder to count",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Closed tick-box questions are ideal for tallies, tables and graphs, but a single open question used sparingly can capture richer reasons or opinions that fixed boxes miss. A common misconception is thinking open questions are quick to tally — in fact, varied written answers are much harder to group and count.",
+        difficulty: "core",
+        guideRef: "class-census",
+        hints: ["Compare what tick-box questions give you (easy counts) with what a blank text box gives you (reasons in people's own words).", "Why does the guide say to use open questions *sparingly*?"],
+        strategy: "Compare and contrast",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m6-q07",
+        question: "Look at Pyramid D. Which classic pyramid shape does Country D best represent, and what does it indicate?",
+        diagram: PYRAMID_D_SVG,
+        options: [
+          "Stationary (column-like): low birth and death rates with a fairly stable population size",
+          "Expansive (youthful): very high birth rate and short life expectancy",
+          "Constrictive (rapidly shrinking): almost zero children and a sharp baby-boom bulge",
+          "Migrant-imbalanced: huge excess of young male workers aged 20–49",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Pyramid D's bars stay almost identical in width from 0–9 (5.5% each sex) right through 20–59 (6% each sex) and 60–69 (5.5% each sex), forming a column-like stationary shape typical of low birth rates, low death rates and little population change. Calling it expansive misses the fact that the base is no wider than the middle.",
+        difficulty: "core",
+        guideRef: "population-pyramids",
+        hints: ["Trace the outer edges of Pyramid D from 0–9 up to 60–69 — do they slope steeply inwards or rise almost straight up?", "Match that column-like outline to the three classic shapes."],
+        strategy: "Describe then explain",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m6-q08",
+        question:
+          "A region has **3.6 million dependants** (aged 0–14 and 65+) and a dependency ratio of **75**. How large is its **working-age** population (aged 15–64)?",
+        options: ["2.7 million", "6.0 million", "4.8 million", "8.4 million"],
+        answerIndex: 2,
+        explanation:
+          "Since dependency ratio = dependants ÷ working age × 100, rearranging gives working age = dependants ÷ (ratio ÷ 100) = 3.6 million ÷ 0.75 = 4.8 million (check: 3.6 ÷ 4.8 × 100 = 75). Answering 2.7 million multiplies 3.6 × 0.75 instead of dividing (rearranging the formula backwards), while 8.4 million adds dependants and working-age people together to give the TOTAL population.",
+        difficulty: "core",
+        guideRef: "dependency-ratio",
+        hints: ["A ratio of 75 means there are fewer dependants than working-age people, so working age must be larger than 3.6 million.", "Divide 3.6 million by 0.75 (or calculate 3.6 ÷ 75 × 100)."],
+        strategy: "Work backwards",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m6-q09",
+        question: "Even when a census successfully reaches every household in a country, why can some of its recorded figures still be inaccurate?",
+        options: [
+          "Because censuses are prohibited from asking about age or sex",
+          "Because frequency tables cannot be made for populations larger than 1 million",
+          "Because register-based censuses never include permanent residents",
+          "Because some people misunderstand questions, forget details, or choose not to answer truthfully",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Wrong answers are a recognised limitation of census data: respondents may misread a question, misremember an exact date, or intentionally withhold truthful answers if they distrust officials or worry about privacy. Censuses definitely ask about age and sex, and Singapore's register-based census includes both citizens and permanent residents.",
+        difficulty: "core",
+        guideRef: "what-is-demography",
+        hints: ["Think about human error when real people fill out a questionnaire.", "Does reaching every front door guarantee every answer written inside is accurate?"],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m6-q10",
+        question:
+          "A student's class census asks: 'Which pet does your family own? Tick one: Dog / Cat / Fish.' Half the class owns no pet and two students own hamsters. What problem will this missing-category design cause?",
+        options: [
+          "The survey will become a national census instead of a class census",
+          "Students without a matching box are left out or tick wrong choices, so totals will not match the class size and percentages will be wrong",
+          "Every category will automatically overlap and double-count dog owners",
+          "The class will have to use a histogram instead of a bar chart",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Closed tick-box options must cover everyone — for example by adding 'None' and 'Other'. Without them, students are forced to skip the question or tick an inaccurate box, so the frequency total no longer equals the class size and every calculated percentage is distorted. Calling this 'overlap' mixes up missing categories with overlapping categories.",
+        difficulty: "core",
+        guideRef: "class-census",
+        hints: ["Which box should a student with no pet or a hamster tick?", "What happens to the total count when half the class cannot tick any box?"],
+        strategy: "Spot the misconception",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m6-q11",
+        question:
+          "On Pyramid D, how does the combined share of young people aged **0–19** compare with the combined share of older adults aged **60+**?",
+        diagram: PYRAMID_D_SVG,
+        options: [
+          "Young people aged 0–19 (30%) outnumber older adults aged 60+ (22%)",
+          "Both age groups are equal at 11% each",
+          "Older adults aged 60+ (30%) make up a larger share than young people aged 0–19 (22%)",
+          "Older adults aged 60+ (16%) make up half the share of young people aged 0–19 (32%)",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Add both sexes for each group: aged 0–19 = (5.5 + 5.5) + (5.5 + 5.5) = 11% + 11% = 22%. Aged 60+ = (5.5 + 5.5) + (5 + 5.5) + (3.5 + 5) = 11% + 10.5% + 8.5% = 30%. So older adults aged 60+ exceed young people aged 0–19 by 8 percentage points. Answering 'equal at 11%' reads only a single bar (0–9 or 60–69) or counts only one sex.",
+        difficulty: "core",
+        guideRef: "population-pyramids",
+        hints: ["Add both males and females for 0–9 and 10–19 to get the 0–19 total.", "Now add both sexes across 60–69, 70–79 and 80+ to compare with 0–19."],
+        strategy: "Compare and contrast",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m6-q12",
+        question:
+          "In some poorer countries many 12-year-olds work on family farms, while in wealthier countries many 70-year-olds continue working. How does this affect the standard dependency ratio?",
+        options: [
+          "It can overestimate the true burden of dependants, because the formula treats everyone under 15 and over 65 as non-earners",
+          "It makes the dependency ratio drop to zero in every country",
+          "It means children aged 12 are officially moved into the 15–64 column of the formula",
+          "It proves that people aged 15–64 never have jobs",
+        ],
+        answerIndex: 0,
+        explanation:
+          "The standard dependency ratio uses fixed age bands (0–14 and 65+) as a rough stand-in for dependency. When children under 15 or adults over 65 actually earn or contribute labour, counting all of them as dependants overstates the true burden on working-age earners. The formula's age bands never shift automatically — that rigidity is why it is only a rough measure.",
+        difficulty: "core",
+        guideRef: "dependency-ratio",
+        hints: ["Remember that the formula puts ALL 0–14s and ALL 65+s on top as dependants.", "If some of those people actually earn money, does the formula make the burden look bigger or smaller than reality?"],
+        strategy: "Spot the misconception",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m6-q13",
+        question:
+          "A classmate says: 'A census just counts how many people live in a country.' Why is this description incomplete?",
+        options: [
+          "Because a census only counts tourists visiting hotels on census night",
+          "Because a census never counts the total number of people at all",
+          "Because a census also records characteristics such as age, sex, household size, language, education, job and housing type — which make it useful for planning",
+          "Because a census only records births and deaths from the previous century",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Knowing only the total headcount cannot tell planners whether to build primary schools or eldercare homes, or where to locate HDB flats and clinics. Recording characteristics like age, sex, household size, language, education, job and housing type is what turns a census into a powerful planning toolkit. Thinking it merely counts heads is a classic misconception.",
+        difficulty: "core",
+        guideRef: "what-is-demography",
+        hints: ["If a government knew only that 4.04 million residents lived in Singapore, could it decide between building nurseries or care homes?", "List what extra characteristics a census records besides headcount."],
+        strategy: "Spot the misconception",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m6-q14",
+        question:
+          "In a class census of **32 students**, 12 walk to school, 10 take the bus, 6 take the MRT and 4 come by car. What percentage of the class walks to school?",
+        options: ["37.5%", "12.0%", "62.5%", "32.0%"],
+        answerIndex: 0,
+        explanation:
+          "Percentage = frequency ÷ total × 100 = 12 ÷ 32 × 100 = 37.5%. Answering 12.0% confuses the raw frequency (12 students) with a percentage, while 62.5% is the percentage of students who do NOT walk (20 ÷ 32 × 100).",
+        difficulty: "core",
+        guideRef: "class-census",
+        hints: ["Use percentage = frequency ÷ total × 100.", "Calculate 12 ÷ 32 × 100."],
+        strategy: "Use figures from the source",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m6-q15",
+        question:
+          "After the Second World War, both Japan and Singapore experienced a surge in births. What lasting feature did this create on their population pyramids?",
+        options: [
+          "A deep notch that vanished completely after ten years",
+          "An imbalance where only boys were born for two decades",
+          "A permanent expansive triangle with a wide base in the 2020s",
+          "A wide baby-boom bulge that has moved steadily upwards into the older age groups over the decades",
+        ],
+        answerIndex: 3,
+        explanation:
+          "A post-war baby boom creates a wider cohort (a bulge) at the base when the babies are born, and as each decade passes that same bulge climbs steadily upwards through working age and into retirement, adding to today's ageing pressure in both Japan and Singapore. A notch is caused by a dip in births or extra deaths, not a baby boom.",
+        difficulty: "core",
+        guideRef: "population-pyramids",
+        hints: ["Does a surge in births make a cohort bar wider (bulge) or narrower (notch)?", "Where on the pyramid is a cohort born in the late 1940s–1960s located today?"],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m6-q16",
+        question:
+          "In one year, Country Z recorded **50,000 births** and **62,000 deaths**, yet its total population **increased by 18,000**. What was Country Z's **net migration** that year?",
+        options: ["+6,000", "+30,000", "−12,000", "+18,000"],
+        answerIndex: 1,
+        explanation:
+          "Natural change = births − deaths = 50,000 − 62,000 = −12,000 (natural decrease). Since Total population change = natural change + net migration, +18,000 = −12,000 + net migration, so net migration = 18,000 + 12,000 = +30,000. Answering +6,000 wrongly subtracts 12,000 from 18,000 instead of realising migration had to cover the 12,000 loss AND add 18,000 more, while −12,000 gives natural change instead of net migration.",
+        difficulty: "challenge",
+        guideRef: "what-is-demography",
+        hints: ["First find natural change: 50,000 − 62,000 = −12,000.", "How much positive net migration is needed to cancel −12,000 AND still leave a net gain of +18,000?"],
+        strategy: "Work backwards",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m6-q17",
+        question:
+          "In a Year 8 travel survey of **40 students**, 15 take the MRT, 9 take the bus, 10 come by car and 6 walk. If the results are drawn as a pie chart, what is the combined angle for **public transport (MRT and bus)**?",
+        options: ["60°", "135°", "144°", "216°"],
+        answerIndex: 3,
+        explanation:
+          "Public transport (MRT + bus) = 15 + 9 = 24 students out of 40. Angle = 24 ÷ 40 × 360° = 216° (each student is 360° ÷ 40 = 9°, and 24 × 9° = 216°). Answering 60° confuses the percentage (24 ÷ 40 × 100 = 60%) with degrees, 135° counts MRT only (15 × 9°), and 144° is the angle for car + walk (non-public transport).",
+        difficulty: "challenge",
+        guideRef: "class-census",
+        hints: ["Add MRT and bus students together first (15 + 9).", "Use angle = frequency ÷ total × 360°."],
+        strategy: "Use figures from the source",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m6-q18",
+        question:
+          "A country's **2020** population pyramid shows a wide **baby-boom bulge** at ages **50–59**. Assuming little migration, where will that same bulge appear on the **2040** pyramid, and what main service pressure will it create?",
+        options: [
+          "At ages 30–39, creating extra demand for primary schools",
+          "At ages 70–79, creating greater pressure on healthcare, pensions and eldercare",
+          "At ages 50–59, because bulges stay in the same row permanently",
+          "At ages 0–9, because the baby boom repeats automatically every 20 years",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Over 20 years (2020 to 2040), every survivor in the 50–59 cohort grows 20 years older, moving that bulge up to ages 70–79 — well past retirement age — increasing pressure on healthcare, pensions and eldercare. Choosing ages 30–39 subtracts 20 years instead of adding, and assuming a bulge stays fixed at 50–59 forgets that cohorts move upwards with time.",
+        difficulty: "challenge",
+        guideRef: "population-pyramids",
+        hints: ["Add 20 years to the 50–59 age band to track where those same people are in 2040.", "Which public services are most needed by people in their 70s?"],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m6-q19",
+        question:
+          "Country S has roughly **4 working-age citizens** (aged 20–64) for every **1 elderly citizen** (aged 65+). Roughly how many elderly citizens aged 65+ does Country S have for every **100** citizens aged 20–64?",
+        options: ["About 25", "About 4", "About 400", "About 20"],
+        answerIndex: 0,
+        explanation:
+          "If there is 1 elderly citizen per 4 working-age citizens, then per 100 working-age citizens there are (1 ÷ 4) × 100 = 25 elderly citizens. Answering 'About 4' repeats the support ratio without inverting it; 'About 400' multiplies 4 × 100 upside down; and 'About 20' divides 100 by the total of 5 (4 + 1) instead of by the 4 working-age citizens.",
+        difficulty: "challenge",
+        guideRef: "dependency-ratio",
+        hints: ["Scale the ratio '1 elderly : 4 working-age' up until the working-age side reaches 100.", "Divide 100 by 4 (or compute 1 ÷ 4 × 100)."],
+        strategy: "Work backwards",
+      },
+      {
+        kind: "mcq",
+        id: "demography-m6-q20",
+        question:
+          "Using Niger's rounded 2023 percentages (0–14 = 49%, 15–64 = 48%, 65+ = 3%), a student calculates `(49 + 3) ÷ 48` and writes down **1.08** as the dependency ratio. What error did the student make, and what is the correct figure?",
+        options: [
+          "They divided by the wrong age group; the correct ratio is 52",
+          "They added the elderly twice; the correct ratio is 102",
+          "They forgot to multiply by 100; the correct ratio is about 108 dependants per 100 working-age people",
+          "They should have divided 1.08 by 100 to get 0.0108",
+        ],
+        answerIndex: 2,
+        explanation:
+          "The formula is (0–14 + 65+) ÷ (15–64) × 100. Stopping at 52 ÷ 48 = 1.08 gives dependants per ONE working-age person, forgetting the '× 100' step that expresses the standard ratio per 100 working-age people (about 108). Forgetting to multiply by 100 is listed in the guide as one of the top exam mistakes.",
+        difficulty: "challenge",
+        guideRef: "dependency-ratio",
+        hints: ["Look at the final step of the dependency ratio formula: (0–14 + 65+) ÷ (15–64) × …", "How is 1.08 dependants per 1 worker written per 100 workers?"],
         strategy: "Spot the misconception",
       },
     ],

@@ -14,6 +14,12 @@ const SVG_GAUGE = `<svg viewBox="0 0 240 300" xmlns="http://www.w3.org/2000/svg"
 
 const SVG_ZONES = `<svg viewBox="0 0 460 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram of latitude bands from 30 degrees north to 30 degrees south. The bands between 5 and 30 degrees north and between 5 and 30 degrees south are shaded as the zones where most tropical storms form. A narrow unshaded band from 5 degrees north to 5 degrees south is centred on the Equator."><rect x="0" y="0" width="460" height="260" fill="#bae6fd"/><rect x="0" y="10" width="460" height="100" fill="#fecaca"/><rect x="0" y="150" width="460" height="100" fill="#fecaca"/><g stroke="#334155" stroke-width="1" stroke-dasharray="5 4"><line x1="0" y1="10" x2="460" y2="10"/><line x1="0" y1="110" x2="460" y2="110"/><line x1="0" y1="150" x2="460" y2="150"/><line x1="0" y1="250" x2="460" y2="250"/></g><line x1="0" y1="130" x2="460" y2="130" stroke="#1f2937" stroke-width="2"/><g font-family="sans-serif" font-size="11" fill="#1f2937"><text x="6" y="24">30°N</text><text x="6" y="106">5°N</text><text x="6" y="126">Equator 0°</text><text x="6" y="164">5°S</text><text x="6" y="246">30°S</text></g><g font-family="sans-serif" font-size="12" fill="#1f2937" text-anchor="middle"><text x="250" y="64">Shaded: where most tropical storms form</text><text x="250" y="210">Shaded: where most tropical storms form</text></g></svg>`;
 
+const SVG_WIND_VANE = `<svg viewBox="0 0 260 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Top-down view of a wind vane above a compass rose with N, NE, E, SE, S, SW, W and NW marked. The narrow arrowhead points to NE (north-east) and the broad tail fin points to SW (south-west)."><rect x="0" y="0" width="260" height="240" fill="#ffffff"/><circle cx="130" cy="116" r="76" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/><g stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3 3"><line x1="130" y1="40" x2="130" y2="192"/><line x1="54" y1="116" x2="206" y2="116"/><line x1="76" y1="62" x2="184" y2="170"/><line x1="184" y1="62" x2="76" y2="170"/></g><g font-family="sans-serif" font-size="12" font-weight="bold" fill="#1f2937" text-anchor="middle"><text x="130" y="30">N</text><text x="195" y="57">NE</text><text x="220" y="120">E</text><text x="195" y="183">SE</text><text x="130" y="209">S</text><text x="64" y="183">SW</text><text x="40" y="120">W</text><text x="64" y="57">NW</text></g><line x1="88" y1="158" x2="174" y2="72" stroke="#1f2937" stroke-width="4"/><polygon points="182,64 162,71 175,84" fill="#b91c1c"/><polygon points="88,158 76,154 70,176 92,170" fill="#c7d2fe" stroke="#1f2937" stroke-width="1.5"/><circle cx="130" cy="116" r="6" fill="#1f2937"/><text x="130" y="230" font-family="sans-serif" font-size="11" fill="#334155" text-anchor="middle">Top-down view: arrow points NE, broad tail points SW</text></svg>`;
+
+const SVG_STEVENSON = `<svg viewBox="0 0 340 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram of a Stevenson screen standing on legs over grass. Label A points to the white-painted box and roof, label B points to the slatted louvred sides, and label C shows the legs holding the thermometers 1.25 metres above grass."><rect x="0" y="0" width="340" height="240" fill="#ffffff"/><rect x="20" y="198" width="300" height="22" fill="#bbf7d0"/><line x1="20" y1="198" x2="320" y2="198" stroke="#334155" stroke-width="1.5"/><g stroke="#334155" stroke-width="4"><line x1="115" y1="112" x2="115" y2="198"/><line x1="195" y1="112" x2="195" y2="198"/></g><rect x="100" y="42" width="110" height="72" fill="#ffffff" stroke="#334155" stroke-width="2"/><polygon points="90,42 155,20 220,42" fill="#ffffff" stroke="#334155" stroke-width="2"/><g stroke="#64748b" stroke-width="1.5"><line x1="108" y1="54" x2="202" y2="54"/><line x1="108" y1="64" x2="202" y2="64"/><line x1="108" y1="74" x2="202" y2="74"/><line x1="108" y1="84" x2="202" y2="84"/><line x1="108" y1="94" x2="202" y2="94"/><line x1="108" y1="104" x2="202" y2="104"/></g><g stroke="#1f2937" stroke-width="1.2"><line x1="210" y1="36" x2="245" y2="36"/><line x1="210" y1="78" x2="245" y2="78"/><line x1="198" y1="156" x2="245" y2="156"/><line x1="78" y1="80" x2="78" y2="196"/></g><g font-family="sans-serif" font-size="11" fill="#1f2937"><text x="250" y="40"><tspan font-weight="bold">A</tspan> White paint</text><text x="250" y="82"><tspan font-weight="bold">B</tspan> Louvred sides</text><text x="250" y="160"><tspan font-weight="bold">C</tspan> Legs over grass</text><text x="72" y="142" text-anchor="end">1.25 m</text><text x="170" y="214" text-anchor="middle">Short grass surface</text></g></svg>`;
+
+const SVG_FRONTS_CHART = `<svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Synoptic weather chart with isobars every 4 hPa. On the left is a low-pressure centre L at 992 hPa surrounded by closely spaced isobars of 996, 1000 and 1004 hPa; a red warm front with semicircles extends east towards Town S and a blue cold front with triangles moves east towards Town T. On the right is a high-pressure centre H at 1028 hPa with widely spaced isobars of 1024 and 1020 hPa, with Town U inside the 1024 hPa isobar."><rect x="0" y="0" width="460" height="300" fill="#ffffff"/><g fill="none" stroke="#334155" stroke-width="1.4"><ellipse cx="135" cy="135" rx="28" ry="22"/><ellipse cx="135" cy="135" rx="54" ry="42"/><ellipse cx="135" cy="135" rx="82" ry="64"/><circle cx="365" cy="145" r="44"/><circle cx="365" cy="145" r="82"/></g><path d="M 148 140 Q 205 155 248 190" fill="none" stroke="#dc2626" stroke-width="2.5"/><g fill="#dc2626"><path d="M 166 144 A 6 6 0 0 1 178 148 Z"/><path d="M 192 154 A 6 6 0 0 1 204 160 Z"/><path d="M 218 168 A 6 6 0 0 1 229 175 Z"/></g><path d="M 128 152 Q 112 205 84 252" fill="none" stroke="#2563eb" stroke-width="2.5"/><g fill="#2563eb"><polygon points="122,170 119,182 130,178"/><polygon points="111,200 107,212 119,208"/><polygon points="97,228 92,240 104,236"/></g><g font-family="sans-serif" font-size="10.5" fill="#1f2937" text-anchor="middle"><text x="135" y="109">996</text><text x="135" y="89">1000</text><text x="135" y="67">1004</text><text x="365" y="97">1024</text><text x="365" y="59">1020</text><text x="135" y="133" font-size="15" font-weight="bold" fill="#b91c1c">L</text><text x="135" y="146">992</text><text x="365" y="144" font-size="15" font-weight="bold" fill="#1d4ed8">H</text><text x="365" y="157">1028</text></g><g fill="#1f2937" font-family="sans-serif" font-size="13" font-weight="bold"><circle cx="242" cy="166" r="4"/><text x="250" y="164">S</text><circle cx="136" cy="222" r="4"/><text x="145" y="226">T</text><circle cx="342" cy="168" r="4"/><text x="328" y="172">U</text></g><g font-family="sans-serif" font-size="11" fill="#1f2937"><line x1="435" y1="54" x2="435" y2="22" stroke="#1f2937" stroke-width="2"/><polygon points="429,28 435,16 441,28" fill="#1f2937"/><text x="431" y="13">N</text><text x="12" y="288">Isobars in hPa (drawn every 4 hPa; fronts moving east)</text></g></svg>`;
+
 // ----------------------------------------------------------------------------
 
 export const mcqPapers: Paper[] = [
@@ -234,6 +240,111 @@ export const mcqPapers: Paper[] = [
         guideRef: "tropical-storms",
         hints: ["Where is the Day 5 dot — over sea or over land?", "What does the storm need from the sea to keep going?", "Test each option against the map: does the Coriolis effect get weaker or stronger further from the Equator?"],
         strategy: "Work it out from the map",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m1-q16",
+        question: "A temperature of **35 °C** triggers a serious heatwave warning in London, yet is treated as an ordinary summer afternoon in Dubai. What does this show about **extreme weather**?",
+        options: [
+          "Weather is only called extreme when it causes coastal or urban flooding",
+          "Temperatures must exceed 40 °C before any city counts them as extreme",
+          "Extreme depends on how severe weather is compared with normal for that place",
+          "London's weather stations overestimate heat because they sit near buildings",
+        ],
+        answerIndex: 2,
+        explanation:
+          "**Extreme weather** is defined relative to normal conditions for a specific place and time of year: 35 °C is far above normal for London, where homes and transport are not built for such heat, whereas Dubai regularly experiences 35 °C in summer. A common trap is thinking there is one fixed global threshold such as 40 °C, or that extreme weather only involves rain and storms.",
+        difficulty: "core",
+        guideRef: "types-of-extreme-weather",
+        hints: [
+          "Compare 35 °C with what each city normally expects in summer.",
+          "Think about whether buildings and people in London are prepared for 35 °C.",
+        ],
+        strategy: "Think at different scales",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m1-q17",
+        question: "A weather station's wet- and dry-bulb **hygrometer** reads **31 °C (dry)** and **23 °C (wet)** on Monday, then **31 °C (dry)** and **30 °C (wet)** on Tuesday. Which day had **drier air**, and why?",
+        options: [
+          "Monday, because a larger temperature difference between wet and dry bulbs shows drier air",
+          "Tuesday, because the wet bulb was warmer, which means less moisture was in the air",
+          "Both days had the same humidity, because both dry-bulb temperatures were 31 °C",
+          "Tuesday, because a smaller gap between the two readings always means lower humidity",
+        ],
+        answerIndex: 0,
+        explanation:
+          "On a wet- and dry-bulb hygrometer, **the bigger the difference between the readings, the drier the air**: drier air allows water to evaporate faster from the wet bulb, cooling it further (an 8 °C drop on Monday vs 1 °C on Tuesday). A common misconception is assuming a warmer wet bulb means drier air, or looking only at the dry-bulb temperature.",
+        difficulty: "core",
+        guideRef: "measuring-weather",
+        hints: [
+          "Evaporation cools the wet bulb. Does water evaporate faster into dry air or very humid air?",
+          "Compare the temperature gap between the two bulbs: 8 °C on Monday versus only 1 °C on Tuesday.",
+        ],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m1-q18",
+        question: "On a synoptic weather map, how is an **occluded front** (where a cold front and warm front have merged) shown?",
+        options: [
+          "A red line with semicircles along one side",
+          "A blue line with sharp triangles pointing forward",
+          "A ring of tightly packed black circles around an H",
+          "A purple line with both triangles and semicircles",
+        ],
+        answerIndex: 3,
+        explanation:
+          "An **occluded front** forms when a cold front and warm front merge, so its map symbol combines both colours and shapes: a **purple line with both triangles and semicircles**. Red semicircles alone show a warm front, blue triangles alone show a cold front, and black rings around an H are isobars rather than a front.",
+        difficulty: "core",
+        guideRef: "forecasting",
+        hints: [
+          "Remember the colours of a cold front (blue) and a warm front (red).",
+          "What colour and shapes do you get when you mix those two symbols together?",
+        ],
+        strategy: "Read the key first",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m1-q19",
+        question: "Forecasters warn that a slow-moving **Category 1** hurricane (sustained winds **130 km/h**) is heading for a coastal town. A resident decides not to prepare because 'Category 1 is the weakest category'. Why is that reasoning dangerous?",
+        options: [
+          "Category 1 storms always spin up rapidly to Category 5 just before hitting land",
+          "Category 1 winds still damage buildings, and slow storms can drop deadly flood rain",
+          "Category 1 storms bring higher air pressure than anticyclones, creating harsh blizzards",
+          "The Saffir–Simpson scale ranks Category 1 as the most violent storm and Category 5 as the weakest",
+        ],
+        answerIndex: 1,
+        explanation:
+          "A **Category 1** storm (119–153 km/h) still has violent winds capable of damaging roofs, trees and power lines, and because the Saffir–Simpson scale measures **wind speed only**, a slow-moving weaker storm can stall over a coast and cause devastating floods. Assuming 'Category 1 = harmless' is a major misconception, and reversing the scale (thinking Cat 1 is strongest) is another common slip.",
+        difficulty: "challenge",
+        guideRef: "tropical-storms",
+        hints: [
+          "Check what the Saffir–Simpson scale actually measures — does it include total rainfall?",
+          "Think about what happens if a heavy rainstorm moves very slowly over one town.",
+        ],
+        strategy: "Spot the misconception",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m1-q20",
+        question: "In mid-January, a strong **high-pressure system (1032 hPa)** settles over northern Europe for five days. Which forecast is most accurate?",
+        options: [
+          "Unusually hot, sunny weather above 30 °C, because high pressure always brings heatwaves",
+          "Heavy blizzards and gale-force winds driven by rapidly rising air",
+          "Dry, settled weather with clear skies, light winds, and cold, frosty or foggy nights",
+          "Torrential rain as closely packed isobars draw moist ocean air upwards",
+        ],
+        answerIndex: 2,
+        explanation:
+          "A **high-pressure system** brings sinking air, clear skies, dry conditions and light winds all year round — in winter, clear skies allow heat to escape rapidly overnight, causing **cold, frosty or foggy** weather rather than heat. The classic trap is thinking high pressure *always* means hot weather, which only applies under strong summer sun.",
+        difficulty: "challenge",
+        guideRef: "forecasting",
+        hints: [
+          "High pressure brings clear skies and sinking air — what happens to the ground's heat on a clear January night?",
+          "Avoid the trap that 'high pressure = hot' in every season.",
+        ],
+        strategy: "Spot the misconception",
       },
     ],
   },
@@ -462,6 +573,112 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "measuring-weather",
         hints: ["What could make B catch less rain than really fell?", "What could make B catch more on a particular day?", "Look for the one option that explains both the low total and the odd day."],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m2-q16",
+        question: "The arrowhead of a **wind vane** swings round to point directly towards the **south-west**. Which direction is the wind moving, and what is it called?",
+        options: [
+          "Blowing from the north-east towards the south-west — a north-easterly wind",
+          "Blowing from the south-west towards the north-east — a south-westerly wind",
+          "Blowing from the north-east towards the south-west — a south-westerly wind",
+          "Blowing in circles because the broad tail cannot lock onto a single compass point",
+        ],
+        answerIndex: 1,
+        explanation:
+          "A wind vane's broad tail is pushed downwind, swinging the narrow arrowhead to point **into the wind** — towards where it comes **from**. Since the arrowhead points south-west, the wind blows from the south-west towards the north-east and is named a **south-westerly**. Thinking the arrow points where the wind is heading *towards* is one of the most common weather-instrument traps.",
+        difficulty: "core",
+        guideRef: "measuring-weather",
+        hints: [
+          "Does a wind vane arrow point where the wind comes FROM, or where it blows TO?",
+          "Winds are named after their birthplace (where they start).",
+        ],
+        strategy: "Spot the misconception",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m2-q17",
+        question: "Tropical storms require **low wind shear** to develop. What would **strong wind shear** do to a growing cluster of thunderstorms over warm ocean water?",
+        options: [
+          "Cool the warm ocean surface below 26.5 °C within a few minutes",
+          "Stop the Earth's rotation from producing the Coriolis effect nearby",
+          "Push a destructive storm surge onto the coast before rain clouds form",
+          "Tilt and tear apart the tall storm clouds before the storm can organise",
+        ],
+        answerIndex: 3,
+        explanation:
+          "**Wind shear** is a change in wind speed or direction with height. When shear is strong, winds high up blow across the tops of the towering cumulonimbus clouds at a different speed or direction from surface winds, ripping the storm's vertical structure apart before it can organise. Shear does not change the Coriolis effect or chill the ocean immediately.",
+        difficulty: "core",
+        guideRef: "tropical-storms",
+        hints: [
+          "Recall what 'wind shear' means: compare winds near the surface with winds high up.",
+          "Imagine trying to stack tall blocks upright if a strong side-wind hits the top of the tower.",
+        ],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m2-q18",
+        question: "Why do winds blow towards Singapore from the **north-east** between December and February?",
+        options: [
+          "The Asian landmass cools faster than the sea, forming high pressure over Asia so air flows out towards the Equator",
+          "The Asian landmass heats up faster than the sea, creating low pressure that pulls winds from the north-east",
+          "Typhoons over the South China Sea push cold polar winds directly over the Equator",
+          "Ocean currents reverse direction every December and drag the atmosphere southwards",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Monsoons happen because **land heats up and cools down faster than the sea**. In December–February, cold air over the Asian landmass creates **high pressure**, and air flows outwards towards the lower pressure near the Equator from the north-east. Reversing this — blaming low pressure over a hot Asian continent — describes the June–September Southwest Monsoon instead.",
+        difficulty: "core",
+        guideRef: "types-of-extreme-weather",
+        hints: [
+          "Is mainland Asia cold or hot in December–February?",
+          "Does cold land produce high pressure or low pressure — and which way does air flow?",
+        ],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m2-q19",
+        question:
+          "During a five-day coastal fieldwork survey, students collected these 24-hour precipitation totals:\n\n| Tue | Wed | Thu | Fri | Sat |\n|---|---|---|---|---|\n| 0 mm | 3 mm | 45 mm | 0 mm | 12 mm |\n\nWhat are the **mean** and the **median** daily totals?",
+        options: [
+          "Mean = 20 mm; median = 3 mm",
+          "Mean = 12 mm; median = 45 mm",
+          "Mean = 12 mm; median = 3 mm",
+          "Mean = 15 mm; median = 12 mm",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Total = 0 + 3 + 45 + 0 + 12 = 60 mm. Including both dry `0 mm` days gives **mean** = 60 ÷ 5 = **12 mm**. Ordering all five values gives `0, 0, 3, 12, 45`, so the middle value (**median**) is **3 mm**. Getting 20 mm comes from leaving out the two dry days (60 ÷ 3) — a classic exam mistake — while choosing 45 mm comes from picking the middle column without sorting first.",
+        difficulty: "challenge",
+        guideRef: "measuring-weather",
+        hints: [
+          "For the mean, divide the total by all five days — dry days with 0 mm still count.",
+          "For the median, rewrite the five numbers from smallest to largest before picking the middle one.",
+        ],
+        strategy: "Use figures from the source",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m2-q20",
+        question: "Bangladesh's **1970 Bhola cyclone** killed an estimated 300,000–500,000 people, whereas **Cyclone Amphan (2020)** resulted in about 130 reported deaths across Bangladesh and India. What best explains this huge fall in deaths?",
+        options: [
+          "Tropical cyclones no longer reach Category 3 strength in the Bay of Bengal",
+          "Raised cyclone shelters and volunteer warning networks enabled ~3 million to evacuate",
+          "Bangladesh permanently relocated its coastal villages to mountain towns far inland",
+          "Modern weather radar can now steer approaching cyclones away from coastal deltas",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Since 1970, Bangladesh has invested heavily in the **3 Ps**: building thousands of **raised cyclone shelters** (protection) and training tens of thousands of volunteers to spread warnings (preparation) alongside improved tracking (prediction), enabling roughly **3 million people** to evacuate ahead of Amphan. Humans cannot steer cyclones away, nor have Bay of Bengal cyclones stopped being intense.",
+        difficulty: "challenge",
+        guideRef: "forecasting",
+        hints: [
+          "Recall how Bangladesh changed its coastal preparedness between 1970 and 2020.",
+          "Eliminate any claim that humans can stop or steer tropical cyclones.",
+        ],
         strategy: "Eliminate options",
       },
     ],
@@ -694,6 +911,1342 @@ export const mcqPapers: Paper[] = [
         guideRef: "measuring-weather",
         hints: ["Calculate the mean first: add and divide by 5.", "How many days were actually close to the mean?", "Put the values in order and find the middle one."],
         strategy: "Look for the anomaly",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m3-q16",
+        question: "How are **Sumatra squalls** thought to start developing over the Strait of Malacca at night?",
+        options: [
+          "Night-time land breezes meet over the Strait, forcing air up into thunderclouds",
+          "Cold air from northern Asia sinks over the Strait of Malacca, freezing sea water into sleet",
+          "A blocking high-pressure system sits over Sumatra and clears away all clouds before sunrise",
+          "The Coriolis effect pulls warm ocean water into a 60 km calm eye right on the Equator",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Meteorologists think **Sumatra squalls** begin when night-time **land breezes** blowing off Sumatra and the Malay Peninsula collide over the Strait of Malacca, forcing air upwards to build a line of thunderclouds that south-westerly winds then push east towards Singapore. High pressure (sinking air) prevents clouds from forming, and the Coriolis effect is far too weak near the Equator to form a typhoon eye.",
+        difficulty: "core",
+        guideRef: "types-of-extreme-weather",
+        hints: [
+          "To build thunderclouds, does air need to rise or sink?",
+          "Think about night-time breezes blowing off the two land masses either side of the Strait of Malacca.",
+        ],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m3-q17",
+        question: "Inside an **aneroid barometer**, what happens to the sealed metal capsule as a low-pressure depression approaches, and what weather does this signal?",
+        options: [
+          "The capsule is squeezed flatter by heavier air, signalling clear, sunny skies",
+          "The capsule fills with rainwater from the funnel, signalling a flash flood",
+          "The capsule expands as air weight falls, signalling rising air and likely rain",
+          "The capsule spins faster in strong wind, signalling gusts from the north-east",
+        ],
+        answerIndex: 2,
+        explanation:
+          "An **aneroid barometer** contains a sealed metal capsule that reacts to the weight of the air column above it: when pressure falls, less weight presses down so the capsule **expands**, turning the needle downward — warning that air is rising and cloud and rain are likely. Squeezing the capsule happens when pressure *rises* (settled weather), while spinning cups belong to an anemometer.",
+        difficulty: "core",
+        guideRef: "measuring-weather",
+        hints: [
+          "An approaching depression means air pressure is falling — is the air pressing harder or less hard on the capsule?",
+          "Link falling pressure to rising air and cloud formation.",
+        ],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m3-q18",
+        question: "When analysing **Typhoon Haiyan (2013)**, geographers separate primary impacts from **secondary impacts**. Which pair lists **only secondary impacts**?",
+        options: [
+          "A 5 m storm surge flooding Tacloban and violent 315 km/h winds flattening roofs",
+          "Outbreaks of disease from dirty water and long-term loss of jobs and crops",
+          "Heavy rainfall triggering landslides and roofs being torn off lightweight homes",
+          "Salt water pushed inland by onshore winds and trees snapped by the eyewall",
+        ],
+        answerIndex: 1,
+        explanation:
+          "**Secondary impacts** are knock-on effects that happen *after* the storm hits — such as **homelessness, disease from dirty water, power cuts, and lost jobs and crops**. Storm surge flooding, violent wind damage and rainfall-triggered landslides are **primary impacts** caused directly by the storm's hazards; confusing the two is a frequent exam mistake.",
+        difficulty: "core",
+        guideRef: "tropical-storms",
+        hints: [
+          "Primary impacts happen directly while the wind, rain and surge hit.",
+          "Which pair describes problems that follow *after* homes, farms and water supplies have been wrecked?",
+        ],
+        strategy: "Spot the misconception",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m3-q19",
+        question: "Even with modern supercomputers and satellites, why do detailed day-by-day weather forecasts have very little skill beyond about **two weeks**?",
+        options: [
+          "Weather satellites switch off their cameras for two weeks every single month",
+          "The basic laws of physics change unpredictably after fourteen days of simulation",
+          "Supercomputers run out of memory once they simulate more than seven days ahead",
+          "The chaotic atmosphere causes tiny starting measurement errors to grow rapidly",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Forecasters cannot measure every puff of air on Earth, so starting data always contain tiny gaps and rounding errors. Because the atmosphere is **chaotic** (the **butterfly effect**), those tiny errors multiply at every step of the computer model until after about two weeks they drown out day-by-day detail. The laws of physics do not change, and satellites operate continuously.",
+        difficulty: "challenge",
+        guideRef: "forecasting",
+        hints: [
+          "Does the problem lie in broken physics, or in how small starting measurement errors behave over time?",
+          "Recall the idea known as the 'butterfly effect'.",
+        ],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m3-q20",
+        question: "During a passing typhoon, a coastal town endures violent **northerly** winds for two hours, then experiences 35 minutes of sudden calm and bright blue sky. What should residents expect next?",
+        options: [
+          "The second half of the eyewall hitting with violent winds from the south",
+          "Permanent clear, settled weather because the entire tropical storm has passed",
+          "A gentle high-pressure frost lasting several days as the sea cools instantly",
+          "A brief calm followed by northerly winds blowing at half their earlier speed",
+        ],
+        answerIndex: 0,
+        explanation:
+          "The sudden calm and clear sky mark the passage of the **eye**, meaning the storm is only halfway through. As the eye moves on, the **other side of the eyewall** strikes suddenly — and because winds spiral around the centre, they now blow violently from the **opposite direction**. Stepping outside during the calm eye thinking the storm is over is a classic, deadly misconception.",
+        difficulty: "challenge",
+        guideRef: "tropical-storms",
+        hints: [
+          "What part of a tropical storm produces sudden calm and clear sky right in the middle of violent winds?",
+          "Picture a spinning ring passing straight over a point: how does the wind direction compare on the front and back edges?",
+        ],
+        strategy: "Spot the misconception",
+      },
+    ],
+  },
+  {
+    id: "extreme-weather-m4",
+    title: "MCQ Paper 4",
+    questions: [
+      {
+        kind: "mcq",
+        id: "extreme-weather-m4-q01",
+        question: "What weather setup usually causes a **heatwave** lasting several days across regions such as Europe, India or Australia?",
+        options: [
+          "A fast-moving cold front pushing bands of heavy cloud and rain",
+          "A blocking high-pressure system giving clear skies day after day",
+          "A deep tropical storm stalling over cool ocean water offshore",
+          "Strong monsoon winds blowing off snow-covered high mountains",
+        ],
+        answerIndex: 1,
+        explanation:
+          "A **heatwave** is usually driven by a **'blocking' high-pressure system** (anticyclone) that sits over an area for days: sinking air warms and stops clouds from forming, so strong sunshine heats the land day after day. Fronts and tropical storms are low-pressure systems linked to rising air, cloud and rain rather than prolonged sunny heat.",
+        difficulty: "warmup",
+        guideRef: "types-of-extreme-weather",
+        hints: ["Does a long spell of clear, sunny skies go with rising air (low pressure) or sinking air (high pressure)?"],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m4-q02",
+        question: "What is the standard unit used by meteorologists to measure **air pressure**?",
+        options: [
+          "Millimetres (mm)",
+          "Degrees Celsius (°C)",
+          "Kilometres per hour (km/h)",
+          "Hectopascals (hPa / mb)",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Air pressure is measured in **hectopascals (hPa)** — numerically identical to **millibars (mb)**, with average sea-level pressure around 1013 hPa. Millimetres measure rainfall, °C measures temperature, and km/h measures wind speed; mixing up units is a common exam slip.",
+        difficulty: "warmup",
+        guideRef: "measuring-weather",
+        hints: ["Think of the numbers printed on isobars on a weather map (such as 988 or 1020) — which unit goes with them?"],
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m4-q03",
+        question: "Roughly how many weather systems reach **tropical-storm strength** worldwide in a typical year?",
+        options: [
+          "About 80–90",
+          "About 5–10",
+          "About 500–600",
+          "About 2,000–2,500",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Worldwide, roughly **80–90** storms reach tropical-storm strength each year across all warm ocean basins combined (for comparison, around 20 enter the waters around the Philippines alone). Guessing only 5–10 confuses global totals with a single coastline, while 2,000–2,500 confuses storm counts with Singapore's annual rainfall in mm.",
+        difficulty: "warmup",
+        guideRef: "tropical-storms",
+        hints: ["The Philippines alone sees about 20 a year — so the worldwide total across all tropical oceans must be several times larger."],
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m4-q04",
+        question: "How is a **warm front** marked on a synoptic weather map?",
+        options: [
+          "A blue line with sharp triangles",
+          "A dashed black line labelled with millibars",
+          "A red line with rounded semicircles",
+          "A large bold letter H inside a circle",
+        ],
+        answerIndex: 2,
+        explanation:
+          "A **warm front** is drawn as a **red line with rounded semicircles** pointing in the direction it is moving. Blue triangles show a *cold* front, black labelled loops are isobars, and a bold H marks a high-pressure centre (anticyclone).",
+        difficulty: "warmup",
+        guideRef: "forecasting",
+        hints: ["Warm = red. Now match the colour to the rounded shape rather than sharp spikes."],
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m4-q05",
+        question: "Study the diagram of a **wind vane**. Where is the wind coming **from**, and how would a meteorologist name it?",
+        diagram: SVG_WIND_VANE,
+        options: [
+          "From the north-east — a north-easterly wind",
+          "From the south-west — a south-westerly wind",
+          "From the north-east — a south-westerly wind",
+          "From the south-west — a north-easterly wind",
+        ],
+        answerIndex: 0,
+        explanation:
+          "The wind pushes the broad tail downwind (to SW), swinging the narrow arrowhead round to face **into the wind** (NE). Because a wind vane points to where the wind comes **from**, and winds are named after where they come from, this is a **north-easterly wind** blowing from NE towards SW. Reading the tail or naming a wind after where it blows *to* are classic misconceptions.",
+        difficulty: "core",
+        guideRef: "measuring-weather",
+        hints: [
+          "Which end of a wind vane points towards where the wind comes FROM — the narrow arrow or the broad tail?",
+          "Check which compass point the arrow is facing, then name the wind after that direction.",
+        ],
+        strategy: "Read the key first",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m4-q06",
+        question: "How does Singapore's weather typically change during the **Northeast Monsoon** between December–January and February–early March?",
+        options: [
+          "December–January is dry and hazy, whereas February–early March brings the heaviest rain of the year",
+          "Both phases remain completely dry with almost zero rainfall recorded across the island",
+          "December–January is the wet phase with heavy rain, whereas February–early March is drier and breezy",
+          "Winds reverse direction to blow from the south-west in January, bringing sleet to higher ground",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Singapore's **Northeast Monsoon** (December to early March) has two distinct phases: a **wet phase in December–January** with spells of heavy, prolonged rain, followed by a **drier, breezy phase in February–early March**. Singapore has no true dry season with zero rain, and smoky haze is linked mainly to the Southwest Monsoon (June–September).",
+        difficulty: "core",
+        guideRef: "types-of-extreme-weather",
+        hints: [
+          "Think of the rainy year-end school holidays compared with breezy February days.",
+          "Remember that the Northeast Monsoon splits into a wet phase and a drier phase.",
+        ],
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m4-q07",
+        question: "For a tropical storm to form and keep growing, the sea surface must be at least **26.5 °C**. Roughly how deep must this warm layer of ocean water extend?",
+        options: [
+          "About 1 metre deep",
+          "About 50 metres deep",
+          "About 500 metres deep",
+          "Down to the ocean floor at 4,000 metres",
+        ],
+        answerIndex: 1,
+        explanation:
+          "The warm ocean water needs to extend to a depth of **about 50 metres**. A thin 1-metre surface layer would quickly be churned up and replaced by cooler water underneath once strong storm winds stir the sea, cutting off the storm's fuel. Warm tropical surface water never extends 4,000 m to the deep ocean floor.",
+        difficulty: "core",
+        guideRef: "tropical-storms",
+        hints: [
+          "Violent winds stir up the upper ocean — would a razor-thin 1 m warm layer survive?",
+          "The deep ocean is freezing cold, so the warm layer is measured in tens of metres, not kilometres.",
+        ],
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m4-q08",
+        question: "Study the diagram of a **Stevenson screen**. What is the main purpose of feature **B** (the louvred sides)?",
+        diagram: SVG_STEVENSON,
+        options: [
+          "To collect falling rainwater and funnel it into a measuring cylinder",
+          "To spin round in strong gusts so observers can measure wind speed",
+          "To seal the shelter airtight so passing wind cannot cool the bulbs",
+          "To let outside air flow freely across the thermometers in shade",
+        ],
+        answerIndex: 3,
+        explanation:
+          "The **louvred (slatted) sides** allow air to circulate freely across the thermometers inside while blocking direct sunlight and rain, so the instruments record the true shade air temperature. Sealing the box airtight would trap stale, heated air inside and ruin the measurement; rain gauges and anemometers are completely separate instruments.",
+        difficulty: "core",
+        guideRef: "measuring-weather",
+        hints: [
+          "What would happen to the temperature inside a sealed wooden box left outdoors?",
+          "Look at the gaps between the slanted slats — what can pass through them, and what is blocked?",
+        ],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m4-q09",
+        question: "Average air pressure at sea level is about **1013 hPa**. A coastal weather station logs **986 hPa** and falling rapidly. What does this reading show?",
+        options: [
+          "A strong anticyclone bringing sinking air, clear skies and light winds",
+          "A deep low-pressure system bringing rising air, cloud, rain and wind",
+          "Average settled weather with little chance of any cloud forming nearby",
+          "A dry blocking high-pressure ridge that is about to trigger a heatwave",
+        ],
+        answerIndex: 1,
+        explanation:
+          "At **986 hPa** — 27 hPa below the sea-level average of 1013 hPa — and falling fast, the station is under a **deep low-pressure system (depression)**. Rising air cools and condenses into thick cloud and rain, and a rapid pressure drop points to closely packed isobars and strong winds. Thinking a lower number means calmer weather confuses lows with highs.",
+        difficulty: "core",
+        guideRef: "forecasting",
+        hints: [
+          "Compare 986 hPa with the sea-level average of about 1013 hPa — is it high or low?",
+          "What happens to air, cloud and wind in that type of pressure system?",
+        ],
+        strategy: "Use figures from the source",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m4-q10",
+        question: "Why has Singapore's PUB widened drains and built underground storage such as the **Stamford Detention Tank**?",
+        options: [
+          "To hold and channel sudden storm runoff off concrete so flash floods ease",
+          "To store fresh snowmelt from the Northeast Monsoon for use during droughts",
+          "To prevent Category 5 typhoons from forming over the Strait of Malacca",
+          "To pump cool sea water inland so temperatures stay below 30 °C in summer",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Following events such as the **June 2010 Orchard Road flash flood**, PUB widened drains and built underground storage like the **Stamford Detention Tank** (and Diversion Canal) to cope with intense downpours running rapidly off impermeable concrete and tarmac. Singapore gets no snowmelt and almost never gets typhoons.",
+        difficulty: "core",
+        guideRef: "types-of-extreme-weather",
+        hints: [
+          "Remember the June 2010 Orchard Road event — what type of extreme weather struck there?",
+          "What happens when intense rain hits concrete faster than drains can carry it away?",
+        ],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m4-q11",
+        question: "When is the official **North Atlantic hurricane season**, and why are tropical storms most common during this part of the year?",
+        options: [
+          "1 December to 31 March, because winter blizzards supply the cold air hurricanes need",
+          "1 January to 30 April, because spring winds have the strongest wind shear",
+          "1 March to 31 May, because land cools down faster than the ocean",
+          "1 June to 30 November, because ocean surface water is warmest in late summer and autumn",
+        ],
+        answerIndex: 3,
+        explanation:
+          "The official North Atlantic hurricane season runs from **1 June to 30 November**. Tropical storms peak in late summer and autumn because oceans take months to heat up and reach their warmest temperatures (at least 26.5 °C to ~50 m depth) then. Cold winter air and strong wind shear *suppress* hurricanes rather than fuel them.",
+        difficulty: "core",
+        guideRef: "tropical-storms",
+        hints: [
+          "Water heats up slowly over summer — when is the North Atlantic ocean warmest?",
+          "Tropical storms need warm sea and low wind shear, not winter blizzards.",
+        ],
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m4-q12",
+        question: "Japan's **Himawari** weather satellite orbits about **36,000 km** above the same spot over the Pacific Ocean. Why is this geostationary orbit especially useful for forecasting typhoons?",
+        options: [
+          "It drops rain gauges directly into the ocean to measure millimetres of rainfall",
+          "It flies inside the eyewall at 10 m height to measure wind speed with spinning cups",
+          "It stays over the same region and sends fresh cloud images every few minutes",
+          "It blocks sunlight over the Pacific so sea temperatures drop below 26.5 °C",
+        ],
+        answerIndex: 2,
+        explanation:
+          "A **geostationary satellite** such as Himawari stays fixed over the same region at about 36,000 km altitude and beams back fresh cloud photographs every few minutes, letting forecasters watch a typhoon develop and move across the open ocean where no ground stations exist. Satellites cannot measure rainfall with funnels, fly inside storms, or cool the ocean.",
+        difficulty: "core",
+        guideRef: "measuring-weather",
+        hints: [
+          "What does 'geostationary' tell you about the satellite's view of the Earth below?",
+          "Think about what satellites actually capture from 36,000 km in space.",
+        ],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m4-q13",
+        question: "Study the synoptic weather map. A blue line with triangles is moving east towards **Town T**. What weather change should residents expect as it arrives?",
+        diagram: SVG_FRONTS_CHART,
+        options: [
+          "A band of cloud and rain as a cold front crosses over the town",
+          "Clear, cloudless skies and frost because blue triangles mark a high",
+          "A sudden 5 m storm surge because blue triangles mark a typhoon eyewall",
+          "A sudden rise in air pressure to 1028 hPa with completely calm air",
+        ],
+        answerIndex: 0,
+        explanation:
+          "A blue line with triangles is a **cold front** — a boundary where cold air meets warm air, forcing air upwards to form **bands of cloud and rain**. Blue triangles never show high pressure or a storm surge, and Town T sits inside the low-pressure region (around 1000–1004 hPa), nowhere near the 1028 hPa high.",
+        difficulty: "core",
+        guideRef: "forecasting",
+        hints: [
+          "Identify the weather-map symbol approaching Town T (blue line with triangles).",
+          "What weather do all fronts bring as warm and cold air masses meet?",
+        ],
+        strategy: "Read the key first",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m4-q14",
+        question: "Why are severe **sandstorms** common in the **Sahara, Arabian Peninsula and Gobi**?",
+        options: [
+          "Frequent monsoon downpours wash loose pebbles rapidly down steep mountain valleys",
+          "High humidity traps thick dust clouds close to the ground near tropical oceans",
+          "Warm air from the Gulf of Mexico collides with polar blizzards over flat plains",
+          "Strong winds lift loose, dry sand where few plants exist to hold the surface",
+        ],
+        answerIndex: 3,
+        explanation:
+          "**Sandstorms** occur in dry desert regions such as the **Sahara, Arabian Peninsula and Gobi** because there is abundant **loose, dry sand and dust** with almost no plant roots to hold it down, so strong winds lift it into a dense wall that can hide the Sun. Gulf of Mexico air collisions cause *tornadoes* in the central USA, not desert sandstorms.",
+        difficulty: "core",
+        guideRef: "types-of-extreme-weather",
+        hints: [
+          "What do the Sahara, Arabian Peninsula and Gobi all have in common?",
+          "Why does wind pick up dust so easily there compared with a forested region?",
+        ],
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m4-q15",
+        question:
+          "Meteorologists monitor four patches of ocean:\n\n| Site | Latitude | Sea surface temp. | Wind shear |\n|---|---|---|---|\n| W | 2° N | 29.0 °C | Low |\n| X | 16° N | 28.0 °C | Very strong |\n| Y | 14° S | 28.5 °C | Low |\n| Z | 38° N | 21.0 °C | Low |\n\nAt which site is a **tropical storm** most likely to form?",
+        options: [
+          "Site W, because it sits over the warmest sea surface temperature",
+          "Site X, because strong wind shear spins up tall storms faster",
+          "Site Y, because it meets latitude, warm-sea and low-shear rules",
+          "Site Z, because the Coriolis effect is strongest at 38° N",
+        ],
+        answerIndex: 2,
+        explanation:
+          "A tropical storm requires **all** formation conditions at once: sea at least 26.5 °C, latitude about 5–30° north **or south** of the Equator, and low wind shear. Only **Site Y** (14° S, 28.5 °C, low shear) satisfies every condition. Site W at 2° N lacks Coriolis spin despite having the hottest water — a classic trap; Site X's strong wind shear tears storms apart; Site Z at 21.0 °C is far too cold.",
+        difficulty: "challenge",
+        guideRef: "tropical-storms",
+        hints: [
+          "Check all three conditions for each site: sea ≥ 26.5 °C, latitude 5–30° N or S, and low wind shear.",
+          "Remember that tropical storms form in BOTH hemispheres — cyclones form between 5° S and 30° S too.",
+        ],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m4-q16",
+        question: "A geography class mounts an **anemometer** just **1.5 m** above the ground directly behind a tall brick sports hall. How will this siting most likely affect their wind-speed readings?",
+        options: [
+          "Readings will be far higher than normal because warm bricks radiate extra heat into the cups",
+          "Readings will be unfairly low and erratic compared with standard 10 m open-ground siting",
+          "Readings will remain completely accurate because wind speed is identical everywhere around school",
+          "The spinning cups will reverse direction and record compass wind direction instead of speed",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Standard siting places an **anemometer at 10 m height, well away from buildings and trees**. Putting it low down behind a tall sports hall shelters it from the main breeze and creates swirling eddies, giving **unfairly low and erratic** readings. Heat radiation affects *thermometers*, not spinning anemometer cups.",
+        difficulty: "challenge",
+        guideRef: "measuring-weather",
+        hints: [
+          "Recall the standard height and surroundings required for an anemometer.",
+          "Think about how a large building blocks and swirls wind behind it.",
+        ],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m4-q17",
+        question: "In the **3 Ps** of extreme-weather management, how should **replanting coastal mangroves** and **sending PUB flash-flood phone alerts** be classified?",
+        options: [
+          "Mangroves = Prediction; phone alerts = Protection",
+          "Mangroves = Preparation; phone alerts = Prediction",
+          "Both measures belong under Prediction",
+          "Mangroves = Protection; phone alerts = Preparation",
+        ],
+        answerIndex: 3,
+        explanation:
+          "**Protection** means physical barriers or structures that resist the hazard — such as sea walls, raised shelters, wider drains and **replanted mangroves** that absorb storm waves. **Preparation** means planning and helping people take action — such as evacuation routes, drills, emergency kits and **PUB flash-flood phone alerts**. Mixing up forecasting the storm (Prediction) with alerting/preparing residents (Preparation) is a common trap.",
+        difficulty: "challenge",
+        guideRef: "forecasting",
+        hints: [
+          "Ask: which measure physically weakens or resists the water (Protection)?",
+          "Which measure helps people plan or act quickly when danger approaches (Preparation)?",
+        ],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m4-q18",
+        question: "Over warm ocean water, a hurricane's sustained wind speed intensifies from **135 km/h** to **189 km/h**. What is the **percentage increase** in wind speed, and which Saffir–Simpson category does it reach? (Cat 1: 119–153; Cat 2: 154–177; Cat 3: 178–208; Cat 4: 209–251; Cat 5: ≥ 252 km/h.)",
+        options: [
+          "40% increase; Category 3",
+          "29% increase; Category 3",
+          "40% increase; Category 2",
+          "54% increase; Category 4",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Increase = 189 − 135 = 54 km/h. Percentage change always divides by the **original** value: 54 ÷ 135 × 100 = **40%**. On the Saffir–Simpson scale, 189 km/h falls inside **Category 3** (178–208 km/h). Getting 29% comes from dividing by the *new* speed (189) instead of the original (135), and 54% forgets to divide by 135 altogether.",
+        difficulty: "challenge",
+        guideRef: "tropical-storms",
+        hints: [
+          "Percentage increase = (change ÷ original value) × 100.",
+          "Find 189 − 135 first, divide by 135 (not 189!), then check which category contains 189 km/h.",
+        ],
+        strategy: "Use figures from the source",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m4-q19",
+        question: "During the **2003 European heatwave**, estimates suggest more than **70,000 extra deaths** occurred, many among elderly people living alone. What weather system caused weeks of extreme heat across Europe?",
+        options: [
+          "A Category 5 hurricane tracking east across the warm Mediterranean Sea",
+          "A blocking high-pressure system bringing clear skies week after week",
+          "A series of cold fronts stalled between the North Sea and the Alps",
+          "A reversal of European monsoon winds blowing hot sand from the Gobi",
+        ],
+        answerIndex: 1,
+        explanation:
+          "The **2003 European heatwave** was caused by a **blocking high-pressure system**: sinking air prevented cloud formation, leaving clear skies and intense sunshine for weeks on end. Europe does not get Category 5 hurricanes or Gobi monsoon reversals, and cold fronts bring cloud and cooler air rather than prolonged heatwaves.",
+        difficulty: "challenge",
+        guideRef: "types-of-extreme-weather",
+        hints: [
+          "Which pressure system sits over a region and blocks rain clouds from forming?",
+          "Recall the European heatwave case study from the guide.",
+        ],
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m4-q20",
+        question:
+          "A student records six daily rainfall totals:\n\n| Day 1 | Day 2 | Day 3 | Day 4 | Day 5 | Day 6 |\n|---|---|---|---|---|---|\n| 0 mm | 14 mm | 18 mm | 0 mm | 22 mm | 6 mm |\n\nA classmate leaves out the two **0 mm** days and calculates a mean of **15 mm**. What is the **true mean**, and by how much did the classmate overestimate it?",
+        options: [
+          "True mean = 12 mm; overestimated by 3 mm",
+          "True mean = 15 mm; the classmate was right because dry days do not count",
+          "True mean = 10 mm; overestimated by 5 mm",
+          "True mean = 60 mm; underestimated by 45 mm",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Total rainfall = 0 + 14 + 18 + 0 + 22 + 6 = 60 mm. Every reading counts in a mean — including dry `0 mm` days — so the **true mean** is 60 ÷ 6 = **10 mm**. Leaving out the two dry days (60 ÷ 4 = 15 mm) **overestimated the mean by 5 mm** — one of the most frequent exam errors in weather data handling.",
+        difficulty: "challenge",
+        guideRef: "measuring-weather",
+        hints: [
+          "Add all six readings first, then divide by the total number of days (including the two 0 mm days).",
+          "Subtract your true mean from the classmate's 15 mm to find the overestimate.",
+        ],
+        strategy: "Spot the misconception",
+      },
+    ],
+  },
+  {
+    id: "extreme-weather-m5",
+    title: "MCQ Paper 5",
+    questions: [
+      {
+        kind: "mcq",
+        id: "extreme-weather-m5-q01",
+        question: "What is a **monsoon**?",
+        options: [
+          "A single sudden thunderstorm lasting less than thirty minutes",
+          "A calm belt of sinking air fixed over the Poles all year",
+          "A wall of sea water pushed inland by a tropical storm",
+          "A seasonal reversal of wind direction bringing wet and drier spells",
+        ],
+        answerIndex: 3,
+        explanation:
+          "A **monsoon** is a **seasonal reversal of wind direction** (such as Singapore's Northeast and Southwest Monsoons) driven by differences in how fast land and sea heat and cool. A frequent trap is thinking 'monsoon' simply means a single heavy rainstorm rather than a whole season of reversed winds.",
+        difficulty: "warmup",
+        guideRef: "types-of-extreme-weather",
+        hints: ["Focus on what changes between December–March and June–September across South and South-east Asia."],
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m5-q02",
+        question: "What name is given to tropical storms that form over the **South Pacific** and around **Australia**?",
+        options: [
+          "Cyclones",
+          "Typhoons",
+          "Hurricanes",
+          "Sumatra squalls",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Tropical storms in the **South Pacific / Australia** (as well as the Indian Ocean) are called **cyclones**. 'Typhoon' is used in the north-west Pacific (Philippines, China, Japan), 'hurricane' in the North Atlantic and north-east Pacific, and Sumatra squalls are regional thunderstorm lines near Singapore.",
+        difficulty: "warmup",
+        guideRef: "tropical-storms",
+        hints: ["Remember the three regional names: hurricane, typhoon and cyclone — which one belongs to the Indian Ocean and Australia?"],
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m5-q03",
+        question: "Why should the funnel rim of a standard **rain gauge** sit about **30 cm above the ground**?",
+        options: [
+          "So nearby trees can drip extra rainwater directly into the funnel",
+          "So wind gusts at 10 m height can spin the measuring cylinder evenly",
+          "To prevent rainwater splashing off the ground into the funnel",
+          "To lift the gauge into low clouds so it catches mist before rainfall",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Sinking a rain gauge into the ground with its rim about **30 cm** above the surface stops rain from **splashing in off the ground**, keeps it from blowing over, and keeps collected water cooler so less evaporates. Putting a gauge near dripping trees causes inaccurate over-readings.",
+        difficulty: "warmup",
+        guideRef: "measuring-weather",
+        hints: ["Think about what happens to raindrops hitting hard soil or grass right beside a low rim."],
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m5-q04",
+        question: "On standard synoptic weather maps, what is the usual pressure gap between neighbouring **isobars**?",
+        options: [
+          "Every 1 hPa",
+          "Every 4 hPa",
+          "Every 25 hPa",
+          "Every 100 hPa",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Isobars on synoptic charts are usually drawn **every 4 hPa** (for example 988, 992, 996, 1000 hPa). Drawing them every 1 hPa would clutter the map unreadable, while spacing them every 100 hPa would miss entire depressions since most sea-level pressure lies between about 960 and 1040 hPa.",
+        difficulty: "warmup",
+        guideRef: "forecasting",
+        hints: ["Recall typical isobar numbers such as 988, 992, 996, 1000 hPa — what is the step between them?"],
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m5-q05",
+        question: "Why is the **eye** of a tropical storm calm and often cloud-free even though air pressure there is the lowest in the storm?",
+        options: [
+          "Because sea temperatures directly beneath the eye suddenly freeze to 0 °C",
+          "Because the Coriolis effect stops all air movement across the entire ocean",
+          "Because air from the eyewall sinks back down, warming and clearing clouds",
+          "Because high pressure forms inside the eye and pushes all rain bands away",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Even though surface pressure is lowest in the eye, some of the air that surged upward inside the eyewall **sinks gently back down** in the centre. As sinking air is compressed, it **warms and dries**, causing clouds to evaporate and creating calm, clear skies. A common trap is confusing sinking air inside the eye with a high-pressure system — the eye actually has the *lowest* pressure.",
+        difficulty: "core",
+        guideRef: "tropical-storms",
+        hints: [
+          "Look at the vertical air movement in the eye: is air rising or sinking there?",
+          "What happens to cloud droplets when air sinks and warms?",
+        ],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m5-q06",
+        question: "What causes **'Tornado Alley'** in the central United States to experience far more tornadoes than most other places on Earth?",
+        options: [
+          "Warm, moist Gulf of Mexico air meets cold, dry air, building storms",
+          "Warm sea water above 26.5 °C covers the flat central plains all summer",
+          "A blocking anticyclone keeps skies completely clear for weeks at a time",
+          "Seasonal monsoon winds reverse across the Rocky Mountains every July",
+        ],
+        answerIndex: 0,
+        explanation:
+          "In central USA's **Tornado Alley** (and in regions like Bangladesh), **warm, moist air** moving north from the Gulf of Mexico clashes with **cold, dry air**, triggering severe thunderstorms capable of spinning up narrow tornadoes. Tornadoes form over land from thunderstorms, not over 26.5 °C open seas like hurricanes.",
+        difficulty: "core",
+        guideRef: "types-of-extreme-weather",
+        hints: [
+          "Tornadoes form over land beneath severe thunderstorms — what two contrasting air masses collide in the central USA?",
+          "Eliminate processes that belong to tropical oceans or clear-sky heatwaves.",
+        ],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m5-q07",
+        question: "Meteorologists need real-time observations **high up in the atmosphere** and **far out over the open ocean**, where fixed land weather stations cannot sit. Which set of tools supplies these readings?",
+        options: [
+          "Stevenson screens and garden rain gauges",
+          "Only school wind vanes and classroom thermometers",
+          "Coastal sea walls and underground detention tanks",
+          "Weather balloons, ocean buoys, ships and aircraft",
+        ],
+        answerIndex: 3,
+        explanation:
+          "To build a 3-D picture of the global atmosphere for forecast models, meteorologists rely on **weather balloons** (measuring conditions high up) and **buoys, ships and aircraft** (measuring far out at sea and aloft), alongside land stations, satellites and radar. Fixed land shelters like Stevenson screens cannot sample the mid-ocean or upper atmosphere.",
+        difficulty: "core",
+        guideRef: "measuring-weather",
+        hints: [
+          "Think about what can carry instruments thousands of metres up into the sky or float hundreds of kilometres from shore.",
+          "Eliminate fixed land structures or flood-engineering defences.",
+        ],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m5-q08",
+        question: "In the four-step weather forecasting process, what happens **immediately after** millions of observations have been collected from around the globe?",
+        options: [
+          "Governments build raised cyclone shelters before any weather model is run",
+          "Supercomputers divide the atmosphere into a 3-D grid to model changes",
+          "Forecasters guess next week's weather by looking out of the office window",
+          "Geostationary satellites move closer to Earth to steer storms away from cities",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Modern forecasting follows four stages: (1) **Observe**, (2) **Model** — where supercomputers split the atmosphere into a **3-D grid of boxes** and step forward in time using the laws of physics — (3) **Repeat with variations (ensemble)**, and (4) **Interpret and warn**. Thinking supercomputers merely photograph clouds or control storms is a common misconception.",
+        difficulty: "core",
+        guideRef: "forecasting",
+        hints: [
+          "Recall the four steps: Observe → Model → Repeat (ensemble) → Interpret and warn.",
+          "What exactly does a forecast model do with the atmosphere inside a supercomputer?",
+        ],
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m5-q09",
+        question: "Roughly how much rainfall does **Singapore** receive in a typical year?",
+        options: [
+          "Well over 2,000 mm (roughly 2,100–2,500 mm)",
+          "Under 250 mm, similar to a hot desert region",
+          "About 600–700 mm, falling in December alone",
+          "More than 15,000 mm, mostly from Category 5 typhoons",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Located near the Equator (about 1.3° N), Singapore is hot and wet all year with **no true dry season** and average annual rainfall well over **2,000 mm** (roughly **2,100–2,500 mm** depending on station and period). Under 250 mm defines a hot desert, and Singapore almost never experiences typhoons.",
+        difficulty: "core",
+        guideRef: "types-of-extreme-weather",
+        hints: [
+          "Singapore is hot and wet all year with rain in every month.",
+          "Recall the figure of 'well over 2,000 mm' from the guide.",
+        ],
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m5-q10",
+        question: "A spinning low-pressure system over a warm tropical ocean has one-minute sustained winds of **95 km/h**. How is it classified using the **Saffir–Simpson** thresholds?",
+        options: [
+          "A Category 1 hurricane or typhoon",
+          "A Category 2 hurricane or typhoon",
+          "A strong mid-latitude anticyclone",
+          "A tropical storm (below Category 1)",
+        ],
+        answerIndex: 3,
+        explanation:
+          "On the Saffir–Simpson scale, **Category 1 begins at 119 km/h** (119–153 km/h). A system with sustained winds between **63 and 118 km/h** — including 95 km/h — is classified as a **tropical storm** (and below 63 km/h as a tropical depression). Calling 95 km/h 'Category 1' comes from forgetting the 119 km/h threshold.",
+        difficulty: "core",
+        guideRef: "tropical-storms",
+        hints: [
+          "Recall the minimum wind speed for Category 1 on the Saffir–Simpson scale (119 km/h).",
+          "Where does 95 km/h fall relative to 63–118 km/h and 119 km/h?",
+        ],
+        strategy: "Use figures from the source",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m5-q11",
+        question: "Study the diagram of a **Stevenson screen**. Why is the box raised on legs (**feature C**) so that the thermometers sit about **1.25 m above grass** rather than directly on tarmac or bare ground?",
+        diagram: SVG_STEVENSON,
+        options: [
+          "So wind speeds at 1.25 m height can spin the thermometer dial",
+          "To keep thermometers away from heat given off by the ground",
+          "So heavy rainwater can splash upwards through the box floor",
+          "Because air temperature drops by 20 °C between soil and 1.25 m",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Sunlit tarmac, concrete and bare soil absorb heat and radiate it back up, making air right at ground level unfairly hot. Mounting the Stevenson screen on legs about **1.25 m above grass** keeps thermometers **away from ground heat** so stations everywhere measure a fair, comparable air temperature. Air temperature does not drop by 20 °C over 1.25 m.",
+        difficulty: "core",
+        guideRef: "measuring-weather",
+        hints: [
+          "Feel how hot tarmac or concrete gets on a sunny afternoon compared with air at chest height.",
+          "Remember that every siting rule removes a specific source of temperature error.",
+        ],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m5-q12",
+        question: "Roughly how fast has the reliability of modern weather forecasts improved over recent decades?",
+        options: [
+          "Forecasts have shown almost no gain in accuracy since the 1970s",
+          "Forecasters can now predict exact hourly rainfall six months ahead",
+          "By roughly one day per decade (5-day now matches 4-day ten years ago)",
+          "Only 1-day forecasts have improved; 5-day forecasts are now less accurate than in the past",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Thanks to better satellites, radar, observations and supercomputer models, weather forecasts have improved by **roughly one day per decade** — meaning today's 5-day forecast matches the skill of a 4-day forecast a decade earlier. However, atmospheric chaos still limits detailed day-by-day skill to around two weeks, nowhere near six months.",
+        difficulty: "core",
+        guideRef: "forecasting",
+        hints: [
+          "Think of steady progress rather than either 'no improvement' or 'perfect 6-month forecasts'.",
+          "Compare today's 5-day forecast with a 4-day forecast from ten years earlier.",
+        ],
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m5-q13",
+        question: "After **Typhoon Haiyan (2013)** devastated parts of the Philippines, which set of actions formed part of the **long-term** plan to reduce future storm losses?",
+        options: [
+          "Relocating every inhabited island of the Philippines south towards the Equator",
+          "Banning geostationary satellites from photographing the north-west Pacific",
+          "Building thinner, lighter coastal timber huts right beside the high-tide line",
+          "Rebuilding stronger homes, replanting mangroves and creating no-build zones",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Alongside immediate relief aid (aircraft, ships and supplies from countries including Singapore and the UK), long-term plans in the Philippines included **rebuilding stronger homes, replanting mangroves** (natural wave-energy buffers) and setting up **coastal 'no-build zones'**. Many deaths in 2013 occurred precisely because lightweight homes sat on low-lying coasts.",
+        difficulty: "core",
+        guideRef: "tropical-storms",
+        hints: [
+          "Distinguish realistic long-term protection measures from impossible or harmful ideas.",
+          "Recall what made coastal homes in Leyte so vulnerable to Haiyan's winds and surge.",
+        ],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m5-q14",
+        question: "How does **weather radar** enable Singapore's weather service to spot an approaching **Sumatra squall** before it arrives?",
+        options: [
+          "It bounces radio pulses off raindrops to map where rain is falling now",
+          "It uses spinning metal cups over Sumatra to measure pressure in millibars",
+          "It cools sea temperatures in the Strait of Malacca so storms show up clearly",
+          "It releases weather balloons every second to trap thunderclouds on the coast",
+        ],
+        answerIndex: 0,
+        explanation:
+          "**Weather radar** transmits radio pulses that reflect off falling raindrops back to the dish, producing real-time maps of **exactly where rain is falling and how intense it is** — ideal for tracking fast-moving Sumatra squalls and thunderstorms across the Strait of Malacca. Spinning cups belong to an anemometer, and radar observes rain rather than altering sea temperature.",
+        difficulty: "core",
+        guideRef: "measuring-weather",
+        hints: [
+          "What signal does radar send out, and what does it bounce off in a rainstorm?",
+          "Contrast radar (real-time local rain) with spinning cups or weather balloons.",
+        ],
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m5-q15",
+        question: "Why do **Southwest Monsoon** winds blow across Singapore from the **south-west** between June and September?",
+        options: [
+          "Cold Asian land creates high pressure that pushes winds southwards from Siberia",
+          "The hot Asian landmass develops low pressure, drawing air inwards from the south-west",
+          "Typhoons over Japan pull air directly from Antarctica across Singapore",
+          "The sea around Singapore becomes colder than mainland Asia in July",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Because **land heats up faster than the sea**, mainland Asia becomes very hot in June–September, creating a vast area of **low pressure** that draws air inwards from the **south-west**. Confusing this with high pressure over cold Asian land describes the *December–February Northeast Monsoon* instead.",
+        difficulty: "challenge",
+        guideRef: "types-of-extreme-weather",
+        hints: [
+          "Is mainland Asia hot or cold in June–September?",
+          "Does hot land produce low pressure or high pressure — and does air flow into or out of a low?",
+        ],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m5-q16",
+        question: "Study the synoptic weather chart. Why would a forecaster predict **much lighter winds** at **Town U** (inside the High) than near the centre of the **Low (L)**?",
+        diagram: SVG_FRONTS_CHART,
+        options: [
+          "Because Town U has a higher isobar number (1024 hPa), and higher numbers always stop all air from moving",
+          "Because the red warm front blocks every wind from travelling east towards Town U",
+          "Because isobars around H are spaced wider apart than around L, giving a gentler slope",
+          "Because air inside a high-pressure system rises vertically instead of moving sideways",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Wind strength is controlled by the **pressure gradient** — how rapidly pressure changes over distance, shown by **isobar spacing**. Around L (992–1004 hPa), isobars are squeezed close together (steep pressure slope → strong winds); around H and Town U (1020–1028 hPa), isobars are spaced widely apart (gentle slope → light winds). Thinking a wider spacing means stronger wind, or that air rises in a high, are classic traps.",
+        difficulty: "challenge",
+        guideRef: "forecasting",
+        hints: [
+          "Compare the gaps between neighbouring 4 hPa isobars around L versus around H and Town U.",
+          "Recall how isobars work just like contour lines: steep slope vs gentle slope.",
+        ],
+        strategy: "Read the key first",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m5-q17",
+        question: "In **2005**, **Hurricane Katrina** struck the southern United States: storm surge broke the levees protecting New Orleans, flooding most of the city and killing about **1,800 people**. What key lesson does this teach geographers?",
+        options: [
+          "Even rich nations suffer heavy losses if defences and evacuation fail",
+          "Wealthy countries are immune to storm surge because houses cannot flood",
+          "Storm surges only threaten developing nations in Asia, never North America",
+          "Modern hurricane satellites cannot track storms inside the Gulf of Mexico",
+        ],
+        answerIndex: 0,
+        explanation:
+          "**Hurricane Katrina (2005)** demonstrates that national wealth alone does not guarantee safety: when protective **levees failed** under storm surge and **evacuation broke down**, roughly **1,800 people died** in one of the world's richest nations. Effective hazard management requires maintained protection and reliable preparation for everyone, not just forecasting technology.",
+        difficulty: "challenge",
+        guideRef: "tropical-storms",
+        hints: [
+          "The USA is a wealthy country with advanced satellites — so why did about 1,800 people still die in New Orleans?",
+          "Look for the option that links defences (levees) and evacuation to survival.",
+        ],
+        strategy: "Spot the misconception",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m5-q18",
+        question: "At 09:00, a student inspects a school rain gauge after a heavy overnight thunderstorm and reads **0 mm**. Looking closer, they discover a large dead leaf wedged completely across the funnel. How should this reading be handled?",
+        options: [
+          "Keep 0 mm in the weekly mean because every rain-gauge reading must be accepted without questioning",
+          "Guess a number such as 50 mm and write it into the official weather log without telling anyone",
+          "Divide the rest of the week's rain by zero so that the blocked day disappears from the total",
+          "Flag it as a measurement mistake caused by a blocked funnel rather than a genuine dry day",
+        ],
+        answerIndex: 3,
+        explanation:
+          "When an **anomaly** appears in weather data, observers must check whether it reflects a **real weather event** (such as a sudden squall) or a **measurement mistake** (such as a leaf blocking a rain-gauge funnel). A blocked funnel gives a false 0 mm reading that should be flagged as an error — neither blindly averaged as a genuine dry day nor replaced with a made-up guess.",
+        difficulty: "challenge",
+        guideRef: "measuring-weather",
+        hints: [
+          "Did 0 mm really fall overnight, or did the instrument fail to catch it?",
+          "Recall the two questions you should ask whenever you spot an anomaly in weather data.",
+        ],
+        strategy: "Look for the anomaly",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m5-q19",
+        question: "A satellite monitors a tropical cyclone forming off northern **Australia** (Southern Hemisphere). Which way do its cloud bands spiral when viewed from above, and why?",
+        options: [
+          "Anticlockwise, because all tropical storms worldwide spin the same way",
+          "Straight inwards with no spin, because the Coriolis effect only operates north of the Equator",
+          "Clockwise, because the Coriolis effect deflects air to the left south of the Equator",
+          "Clockwise in summer and anticlockwise in winter whenever regional monsoons reverse",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Tropical storms spin **anticlockwise in the Northern Hemisphere** (Coriolis deflects moving air to the right) and **clockwise in the Southern Hemisphere** (Coriolis deflects air to the left). Automatically answering 'anticlockwise' for an Australian cyclone is a classic exam trap caused by only remembering Northern Hemisphere typhoons and hurricanes.",
+        difficulty: "challenge",
+        guideRef: "tropical-storms",
+        hints: [
+          "Check which hemisphere northern Australia is in.",
+          "Reverse the Northern Hemisphere direction (anticlockwise) when you cross the Equator.",
+        ],
+        strategy: "Spot the misconception",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m5-q20",
+        question: "Forecasters warn a coastal city of an approaching typhoon and authorities evacuate 50,000 people, but the storm curves out to sea at the last moment. Why does this **'cry wolf'** effect create a difficult problem for future storms?",
+        options: [
+          "Evacuating once uses up all the heat energy stored in the ocean for the next decade",
+          "Residents may ignore future warnings after false alarms, yet delaying risks warning too late",
+          "Supercomputers automatically stop issuing coastal alerts after one missed storm track",
+          "False alarms prove that geostationary satellites and ensemble forecasts do not work",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Because storm tracks always have some uncertainty, governments must balance the risk of a **false alarm** (which can make residents distrust and ignore future warnings — the **'cry wolf'** effect) against the far deadlier risk of a **missed or late warning**. A missed track reflects atmospheric uncertainty, not broken satellites or supercomputers.",
+        difficulty: "challenge",
+        guideRef: "forecasting",
+        hints: [
+          "Think about how people react if they evacuate unnecessarily — what might they do when the *next* warning sounds?",
+          "Now weigh that against what happens if forecasters wait until they are 100% certain before warning people.",
+        ],
+        strategy: "Weigh both sides then judge",
+      },
+    ],
+  },
+  {
+    id: "extreme-weather-m6",
+    title: "MCQ Paper 6",
+    questions: [
+      {
+        kind: "mcq",
+        id: "extreme-weather-m6-q01",
+        question: "What makes a **max–min thermometer** more useful at a daily weather station than an ordinary liquid thermometer?",
+        options: [
+          "It records both the highest and lowest temperatures reached since it was last reset",
+          "It measures rainfall in millimetres as well as temperature in °C",
+          "It works accurately in full direct sunshine without needing a Stevenson screen",
+          "It automatically forecasts tomorrow's air pressure in hectopascals",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Because an observer only visits a station once a day (for example at 09:00), a **max–min thermometer** leaves markers showing the **highest and lowest temperatures** reached since the previous reset — allowing the daily temperature range to be found. It still belongs inside a Stevenson screen and measures temperature only.",
+        difficulty: "warmup",
+        guideRef: "measuring-weather",
+        hints: ["Look at the name 'max–min' — what two readings does it capture between daily visits?"],
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m6-q02",
+        question: "Which group of regions is well known for severe **droughts** caused by failed rains and prolonged high pressure?",
+        options: [
+          "Antarctica, Greenland and northern Siberia",
+          "Singapore, the Amazon rainforest and western Scotland",
+          "The Sahel, the Horn of Africa, Australia and California",
+          "Iceland, Norway and the North Atlantic Ocean",
+        ],
+        answerIndex: 2,
+        explanation:
+          "**Droughts** — long periods with far less rain than normal — are especially common in semi-arid and seasonal-rain regions such as **the Sahel, the Horn of Africa, Australia and California**, when usual rains fail and high pressure (sinking air) persists. Equatorial rainforests like Singapore (over 2,000 mm/year) have no true dry season.",
+        difficulty: "warmup",
+        guideRef: "types-of-extreme-weather",
+        hints: ["Eliminate icy polar regions and year-round wet equatorial rainforests."],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m6-q03",
+        question: "Roughly how wide is the calm **eye** at the centre of a typical tropical storm?",
+        options: [
+          "About 10 to 50 metres across",
+          "About 1 to 2 kilometres across",
+          "About 2,000 to 5,000 kilometres across",
+          "About 20 to 60 kilometres across",
+        ],
+        answerIndex: 3,
+        explanation:
+          "While the entire tropical storm stretches several hundred kilometres wide, its calm, cloud-free **eye** is usually about **20–60 km across**. Confusing this with 10–50 metres mixes up a typhoon eye with a narrow *tornado* funnel, while 2,000–5,000 km is wider than an entire ocean basin.",
+        difficulty: "warmup",
+        guideRef: "tropical-storms",
+        hints: ["A tornado funnel is tens of metres wide, whereas a whole typhoon is several hundred kilometres across — where does the eye sit in between?"],
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m6-q04",
+        question: "Between an area of high air pressure and a neighbouring area of low air pressure, which way does air naturally move?",
+        options: [
+          "From low pressure towards high pressure",
+          "From high pressure towards low pressure",
+          "Straight upwards at both centres without crossing between them",
+          "Only from east to west regardless of pressure differences",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Air always flows **from high pressure towards low pressure**, just like water running downhill from higher ground to lower ground. The steeper the pressure difference over a given distance (closer isobars), the faster the air rushes — creating strong winds.",
+        difficulty: "warmup",
+        guideRef: "forecasting",
+        hints: ["Picture water on a hillside — does it flow from high to low or from low to high?"],
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m6-q05",
+        question: "What typical wind gusts and rainfall duration do **Sumatra squalls** bring when they hit Singapore?",
+        options: [
+          "Sustained winds above 252 km/h lasting four days",
+          "Calm air under 5 km/h with light drizzle for a whole week",
+          "Freezing sleet with visibility under 10 m for 24 hours",
+          "Sudden gusts of about 40–80 km/h and an hour or two of heavy rain",
+        ],
+        answerIndex: 3,
+        explanation:
+          "**Sumatra squalls** are fast-moving lines of thunderstorms that usually strike Singapore before dawn or in the early morning, bringing **sudden gusts of about 40–80 km/h** and **an hour or two of heavy rain** (most common from April to November). Sustained winds above 252 km/h belong to a Category 5 typhoon, not a squall line.",
+        difficulty: "core",
+        guideRef: "types-of-extreme-weather",
+        hints: [
+          "Sumatra squalls are short, punchy storm lines — not multi-day Category 5 typhoons or gentle drizzle.",
+          "Recall the typical gust range (40–80 km/h) and duration from the guide.",
+        ],
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m6-q06",
+        question: "Which set of hedged figures accurately describes the human impact of **Typhoon Haiyan (Yolanda)** in the Philippines in November 2013?",
+        options: [
+          "About 130 reported deaths and about 3 million evacuated safely",
+          "About 6,300 deaths, over 1,000 missing and ~4 million displaced",
+          "About 1,800 deaths after coastal levees broke around New Orleans",
+          "About 300,000–500,000 deaths across low-lying coastal Bangladesh",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Official figures for **Typhoon Haiyan (8 November 2013)** report **about 6,300 deaths, over 1,000 missing and about 4 million people displaced**. The other figures belong to different case studies in this topic: ~130 deaths / ~3 million evacuated is *Cyclone Amphan (2020)*, ~1,800 deaths is *Hurricane Katrina (2005)*, and 300,000–500,000 deaths is the *1970 Bhola cyclone*.",
+        difficulty: "core",
+        guideRef: "tropical-storms",
+        hints: [
+          "Carefully separate the four storm case studies: Haiyan (Philippines), Amphan (Bangladesh/India), Katrina (USA), and Bhola (Bangladesh).",
+          "Which figures match the 2013 Category 5 typhoon in the Philippines?",
+        ],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m6-q07",
+        question: "Why do official weather stations follow strict rules — reading instruments at the **same time every day** (such as 09:00 in the UK) in identically sited shelters?",
+        options: [
+          "So readings are fair and comparable across places and years",
+          "Because max–min thermometers stop recording after 09:00 daily",
+          "Because heavy rain only falls overnight in most parts of Earth",
+          "To make printed weather maps look tidy without aiding accuracy",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Standardising the **time, place and method** of every reading removes unfair bias — allowing meteorologists to feed consistent data into global forecast models and compare climate records fairly across stations and decades. Instruments work at any hour, and rain can fall at any time of day.",
+        difficulty: "core",
+        guideRef: "measuring-weather",
+        hints: [
+          "Imagine comparing a reading taken at dawn in shade with one taken at 2 pm in direct sun — would that be a fair comparison?",
+          "Think about why meteorologists need consistent readings from hundreds of stations at once.",
+        ],
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m6-q08",
+        question: "Why do **weather fronts** on a synoptic chart usually bring bands of cloud and rain as they pass over a place?",
+        options: [
+          "Because fronts are centres of high pressure where air sinks and warms rapidly",
+          "Because fronts stop horizontal winds completely so clouds freeze in place",
+          "Because warm and cold air meet, forcing air upward to cool and condense",
+          "Because fronts only form over hot deserts where blowing sand seeds clouds",
+        ],
+        answerIndex: 2,
+        explanation:
+          "A **front** is the boundary between a warm air mass and a cold air mass. Where they meet, warmer air is forced **upwards**, expanding and cooling until its water vapour **condenses** into bands of cloud and rain. Sinking air belongs to *high pressure* (clear skies), not fronts.",
+        difficulty: "core",
+        guideRef: "forecasting",
+        hints: [
+          "Recall what a front is — a boundary between what two things?",
+          "To make cloud and rain, does air have to rise and cool, or sink and warm?",
+        ],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m6-q09",
+        question: "Why do Singapore's **inter-monsoon periods** (late March–May and October–November) often bring heavy **afternoon and evening thunderstorms**?",
+        options: [
+          "Strong winter winds from Siberia push blizzards across the South China Sea",
+          "Deep cold fronts from southern Australia stall over Singapore every afternoon",
+          "Large Category 5 typhoon eyes pass directly over Changi twice every year",
+          "Light winds let strong daytime heating lift humid air into thunderclouds",
+        ],
+        answerIndex: 3,
+        explanation:
+          "During the two **inter-monsoon** seasons, winds are **light and variable**. Strong equatorial sunshine heats the ground through the day, and without strong monsoon winds to blow the air away, warm humid air rises strongly in place, cooling and condensing into towering afternoon and evening thunderclouds.",
+        difficulty: "core",
+        guideRef: "types-of-extreme-weather",
+        hints: [
+          "What are the winds like during Singapore's inter-monsoon periods?",
+          "Link strong daytime equatorial sun + humid air + rising air.",
+        ],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m6-q10",
+        question: "In the **heat engine** of a developing tropical storm, what causes surface air pressure to drop even lower once water vapour begins condensing into clouds?",
+        options: [
+          "Condensation chills the rising air so it sinks straight back to the sea",
+          "Condensation releases latent heat, making air rise faster and deepen the low",
+          "Falling raindrops absorb all wind shear so the storm slows to a standstill",
+          "The Coriolis effect rapidly cools the warm sea surface below 26.5 °C",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Evaporating sea water carries hidden (**latent**) heat upward as water vapour. When that vapour **condenses** into cloud droplets, the hidden heat is **released**, warming the rising air so it shoots up even faster — deepening the **low pressure** at the surface and sucking in more warm, moist air in a self-strengthening loop. Thinking condensation cools the air reverses the direction of heat release.",
+        difficulty: "core",
+        guideRef: "tropical-storms",
+        hints: [
+          "Evaporation takes heat IN from the warm sea; what does condensation do with that hidden heat?",
+          "If rising air is warmed further, does it rise faster or slower?",
+        ],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m6-q11",
+        question:
+          "A hygrometer logged noon **relative humidity (%)** across seven consecutive days:\n\n| Day 1 | Day 2 | Day 3 | Day 4 | Day 5 | Day 6 | Day 7 |\n|---|---|---|---|---|---|---|\n| 72% | 88% | 76% | 94% | 82% | 70% | 78% |\n\nWhat is the **median** relative humidity?",
+        options: [
+          "94%",
+          "80%",
+          "78%",
+          "24%",
+        ],
+        answerIndex: 2,
+        explanation:
+          "To find the **median**, arrange all seven readings from lowest to highest: `70, 72, 76, 78, 82, 88, 94`. The middle (4th) value is **78%**. Picking 94% comes from taking Day 4 without sorting first, 80% is the *mean* (560 ÷ 7), and 24% is the *range* (94 − 70).",
+        difficulty: "core",
+        guideRef: "measuring-weather",
+        hints: [
+          "Do NOT pick Day 4 straight from the table — put all seven humidity readings in numerical order first.",
+          "Once ordered from smallest to largest, find the 4th value in the list.",
+        ],
+        strategy: "Use figures from the source",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m6-q12",
+        question: "In the **3 Ps** framework for reducing extreme-weather impacts, which action is an example of **Protection**?",
+        options: [
+          "Constructing sea walls, raised cyclone shelters and wind-resistant buildings",
+          "Tracking an approaching typhoon with geostationary satellites",
+          "Practising annual school evacuation drills and packing emergency kits",
+          "Running an ensemble of 20 supercomputer forecast models",
+        ],
+        answerIndex: 0,
+        explanation:
+          "**Protection** means building physical defences and stronger structures to resist the hazard — such as **sea walls, raised cyclone shelters, bigger drains and wind-resistant buildings**. Satellites and ensemble models are **Prediction**, while evacuation drills and emergency kits are **Preparation**.",
+        difficulty: "core",
+        guideRef: "forecasting",
+        hints: [
+          "Match each P: Prediction = forecasting; Protection = building to resist; Preparation = planning what people do.",
+          "Which option involves physical engineering or buildings?",
+        ],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m6-q13",
+        question: "Why is **rising air** linked to storms, heavy rain and floods, whereas **sinking air** is linked to droughts and heatwaves?",
+        options: [
+          "Rising air warms and dries out clouds, whereas sinking air cools and squeezes rain onto the ground",
+          "Rising air cools so moisture condenses into rain, whereas sinking air warms so clouds evaporate",
+          "Rising air only happens at night over hot deserts, whereas sinking air only occurs over oceans",
+          "Rising air raises surface air pressure sharply, whereas sinking air produces intense low pressure",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Almost all extreme weather comes down to vertical air motion: **rising air** (low pressure) expands and cools, and cool air holds less water vapour so moisture **condenses** into clouds and rain; **sinking air** (high pressure) is compressed and warms, causing clouds to **evaporate** and producing clear, dry skies. Reversing which movement warms and which cools is a classic misconception.",
+        difficulty: "core",
+        guideRef: "types-of-extreme-weather",
+        hints: [
+          "Does air get cooler or warmer as it rises higher in the atmosphere?",
+          "Link cooling to condensation (clouds) and warming to evaporation (clear skies).",
+        ],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m6-q14",
+        question: "Why do the **South Atlantic** and **south-east Pacific** oceans rarely produce tropical storms, even though both lie between 5° S and 30° S?",
+        options: [
+          "Their sea surfaces are usually too cool (below 26.5 °C) to fuel storms",
+          "The Coriolis effect does not operate anywhere in the Southern Hemisphere",
+          "Wide continental land masses cover the South Atlantic from 5° S to 30° S",
+          "Sea-level air pressure over those oceans never varies by more than 1 hPa",
+        ],
+        answerIndex: 0,
+        explanation:
+          "A tropical storm needs **both** spin (5–30° latitude) **and** warm sea (at least **26.5 °C**). Although the South Atlantic and south-east Pacific have enough Coriolis spin — the Coriolis effect works in both hemispheres — their sea surface waters are **generally too cool**, starving storms of heat energy.",
+        difficulty: "core",
+        guideRef: "tropical-storms",
+        hints: [
+          "Check which of the four formation ingredients is missing in cooler ocean basins.",
+          "Remember that cyclones form often in the Indian Ocean and South Pacific (both Southern Hemisphere!), so Coriolis is NOT missing south of the Equator.",
+        ],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m6-q15",
+        question: "On a sunny afternoon, Singapore's official weather station at **Changi** (open coastal ground) records **32 °C**, while a shaded thermometer inside a dense inland HDB estate records **35 °C**. What is the best geographical explanation?",
+        options: [
+          "Changi's official Stevenson screen is faulty and consistently under-reads by 3 °C",
+          "The Coriolis effect heats inland housing estates faster than coastal airports",
+          "Air pressure stays 100 hPa higher inside HDB estates than at coastal Changi",
+          "Dense concrete buildings trap heat and block cooling sea breezes inland",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Official readings from an open coastal site like **Changi** give a fair standard benchmark, but dense built-up neighbourhoods with concrete, tarmac and tightly packed buildings absorb heat and restrict cooling coastal breezes — so local afternoon temperatures can easily sit several degrees warmer. This shows why official station temperatures do not tell the whole story for every urban neighbourhood.",
+        difficulty: "challenge",
+        guideRef: "measuring-weather",
+        hints: [
+          "Compare the surfaces and airflow at an open grassy coastal site versus a dense concrete housing estate.",
+          "Think about how buildings absorb sunshine and shelter streets from sea breezes.",
+        ],
+        strategy: "Think at different scales",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m6-q16",
+        question:
+          "Four tropical systems reach peak one-minute sustained wind speeds close to **Saffir–Simpson** boundaries:\n\n| Storm | Alpha | Beta | Gamma | Delta |\n|---|---|---|---|---|\n| Peak wind (km/h) | 153 | 178 | 251 | 252 |\n\nWhich classification correctly places **both** Storm Gamma and Storm Delta?",
+        options: [
+          "Storm Gamma is Category 4 and Storm Delta is Category 5",
+          "Both Storm Gamma and Storm Delta are Category 5",
+          "Storm Gamma is Category 3 and Storm Delta is Category 4",
+          "Both Storm Gamma and Storm Delta are Category 4",
+        ],
+        answerIndex: 0,
+        explanation:
+          "On the **Saffir–Simpson scale**, Category 4 covers **209–251 km/h** and Category 5 begins at **252 km/h or more**. Storm Gamma (251 km/h) sits right at the top of **Category 4**, while Storm Delta (252 km/h) just crosses into **Category 5**. A frequent exam mistake is guessing a round number like 250 km/h as the Category 5 cutoff, which wrongly places 251 km/h in Category 5.",
+        difficulty: "challenge",
+        guideRef: "tropical-storms",
+        hints: [
+          "Recall the exact threshold where Category 5 begins — it is NOT a neat multiple of 50.",
+          "Category 4 runs from 209 to 251 km/h; check where 251 and 252 sit relative to that boundary.",
+        ],
+        strategy: "Spot the misconception",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m6-q17",
+        question: "Forecasters run a 30-member **ensemble** for an approaching typhoon. Three days before landfall, 15 runs hit the northern coast and 15 turn out to sea. One day before landfall, **28 of the 30 runs** hit the northern coast. What best explains this shift?",
+        options: [
+          "Forecasters deleted the 13 ocean-track runs to make the map look clearer",
+          "The atmosphere stops being chaotic once a storm gets within 24 hours of land",
+          "Fresh data and shorter lead time cut error growth, so runs converged closely",
+          "The typhoon slowed so much that all 30 supercomputers ran out of observations",
+        ],
+        answerIndex: 2,
+        explanation:
+          "As a storm nears land, fresh satellite, radar and aircraft observations tighten the starting conditions, and a **1-day** forecast gives far less time for chaotic errors to grow than a **3-day** forecast. When 28 of 30 ensemble runs agree, forecasters have **much higher confidence** in a northern-coast hit and can issue urgent warnings. Forecasters never delete disagreeing runs.",
+        difficulty: "challenge",
+        guideRef: "forecasting",
+        hints: [
+          "Compare how much time errors have to grow over 1 day versus 3 days.",
+          "What does strong agreement across 28 of 30 ensemble runs tell forecasters?",
+        ],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m6-q18",
+        question:
+          "A weather station in western Singapore logged these readings before sunrise one August morning:\n\n| Time | 04:00 | 04:30 | 05:00 | 05:30 | 06:00 | 06:30 |\n|---|---|---|---|---|---|---|\n| Rain in previous 30 min (mm) | 0 | 2 | 22 | 19 | 5 | 0 |\n\nThe strongest gust during the event was **68 km/h**. What was the **total rainfall**, and which event best fits these data?",
+        options: [
+          "48 mm total; a Category 1 typhoon crossing Singapore",
+          "48 mm total; a Sumatra squall during the Southwest Monsoon",
+          "46 mm total; a blocking high-pressure heatwave",
+          "22 mm total; a winter cold front from northern Europe",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Total rainfall = 0 + 2 + 22 + 19 + 5 + 0 = **48 mm**. Arriving before sunrise in August (Southwest Monsoon), lasting about an hour and a half with heavy rain and a **68 km/h** gust (right inside the 40–80 km/h range), this is a textbook **Sumatra squall**. Calling it a Category 1 typhoon fails on two counts: Category 1 starts at 119 km/h (far above 68 km/h) and Singapore (about 1.3° N) almost never gets typhoons.",
+        difficulty: "challenge",
+        guideRef: "types-of-extreme-weather",
+        hints: [
+          "Add every 30-minute rainfall figure to find the total.",
+          "Check the time of day, month (August) and gust speed (68 km/h) against Singapore's weather hazards.",
+        ],
+        strategy: "Use figures from the source",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m6-q19",
+        question: "A barometer at a coastal station reads **1020 hPa** at 09:00 on Monday and falls to **969 hPa** at 09:00 on Tuesday as a severe cyclone nears. By what **percentage** did the air pressure fall (dividing by Monday's original reading)?",
+        options: [
+          "51%",
+          "5.3%",
+          "0.05%",
+          "5%",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Pressure drop = 1020 − 969 = 51 hPa. Percentage change = (change ÷ **original** value) × 100 = (51 ÷ 1020) × 100 = 0.05 × 100 = **5%**. Getting 5.3% comes from dividing by the *new* pressure (969) instead of the original (1020); 0.05% forgets to multiply by 100; and 51% simply writes the raw drop in hPa as a percentage.",
+        difficulty: "challenge",
+        guideRef: "measuring-weather",
+        hints: [
+          "First subtract to find the fall in hPa: 1020 − 969.",
+          "Divide the fall by the ORIGINAL reading (1020), then multiply by 100.",
+        ],
+        strategy: "Use figures from the source",
+      },
+      {
+        kind: "mcq",
+        id: "extreme-weather-m6-q20",
+        question: "Meteorologists forecast **Typhoon Haiyan (2013)** days before it hit Leyte, yet about **6,300 people** still died — many in Tacloban. Which combination of factors best explains why the forecast alone did not prevent such a high death toll?",
+        options: [
+          "Satellite images stopped working a week before landfall and nobody evacuated at all",
+          "Tacloban sits high in steep mountains where winter blizzards buried rescue roads",
+          "Low-lying coasts, lightweight homes and widespread confusion over 'storm surge'",
+          "Residents stayed indoors because sustained winds were only 95 km/h (below Cat 1)",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Although hundreds of thousands were evacuated ahead of Haiyan, Tacloban suffered devastating losses because it sits on a **low-lying coast** with many **lightweight homes**, and many people **did not understand what a 'storm surge' meant** (expecting wind rather than a wall of sea water ~5 m or more sweeping inland). Haiyan was a Category 5 super typhoon (~315 km/h), not a 95 km/h tropical storm, and Tacloban is coastal, not mountainous.",
+        difficulty: "challenge",
+        guideRef: "tropical-storms",
+        hints: [
+          "Think about both the physical setting/buildings of Tacloban AND how people understood the official warning language.",
+          "Eliminate any claim that Haiyan was weak or that nobody evacuated.",
+        ],
+        strategy: "Cause → process → effect",
       },
     ],
   },

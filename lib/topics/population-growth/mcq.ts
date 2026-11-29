@@ -302,6 +302,108 @@ export const mcqPapers: Paper[] = [
         ],
         strategy: "Weigh both sides then judge",
       },
+      {
+        kind: "mcq",
+        id: "population-growth-m1-q16",
+        question:
+          "Edward Jenner's **smallpox vaccine (1796)** and the mass production of **penicillin from the 1940s** both accelerated world population growth. How did they do this?",
+        options: [
+          "They raised the total fertility rate by encouraging larger families",
+          "They doubled wheat and rice harvests across Asia",
+          "They cut deaths from infectious diseases so more people survived to adulthood",
+          "They increased migration between Europe and North America",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Vaccines prevent deadly infectious diseases like smallpox, and antibiotics like penicillin cure bacterial infections — both sharply **lowered death rates**, allowing far more children to reach adulthood and have families of their own. High-yield wheat and rice belonged to the **Green Revolution** in farming, not medicine, and global growth exploded mainly because death rates fell rather than because fertility rose.",
+        difficulty: "warmup",
+        guideRef: "growth-over-time",
+        hints: ["Vaccines and antibiotics are medical breakthroughs — do they change births or deaths?"],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m1-q17",
+        question:
+          "In one year, a country records **140,000 births**, **110,000 deaths**, **45,000 immigrants** and **25,000 emigrants**. What is its **overall population change** that year?",
+        options: ["+30,000", "+10,000", "+100,000", "+50,000"],
+        answerIndex: 3,
+        explanation:
+          "Overall population change = (births − deaths) + (immigrants − emigrants) = (140,000 − 110,000) + (45,000 − 25,000) = +30,000 + 20,000 = **+50,000**. +30,000 is the natural increase alone (forgetting migration), +10,000 subtracts net migration instead of adding it, and +100,000 wrongly adds emigrants rather than subtracting them.",
+        difficulty: "core",
+        guideRef: "birth-death-rates",
+        hints: [
+          "Work out natural change (births − deaths) and net migration (immigrants − emigrants) separately.",
+          "Then add those two results together.",
+        ],
+        strategy: "Show your working",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m1-q18",
+        question:
+          "The Demographic Transition Model was first described in **1929** by the American demographer Warren Thompson. Which regions' historical experience was it mainly based on?",
+        options: [
+          "Sub-Saharan Africa and South Asia",
+          "Europe and North America",
+          "East Asia and Oceania",
+          "South America and the Middle East",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Warren Thompson built the DTM mainly from the demographic history of **Europe and North America** as they industrialised. This Eurocentric origin is why geographers warn that poorer countries in Africa or Asia today may move through the stages at a very different speed or follow a different path.",
+        difficulty: "core",
+        guideRef: "demographic-transition",
+        hints: [
+          "Think about which parts of the world industrialised in the 18th and 19th centuries.",
+          "Remember the main criticism of the DTM: it relies on the history of countries such as the UK.",
+        ],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m1-q19",
+        question:
+          "A 2020 study in *The Lancet* by the **IHME** projected world population peaking at about **9.7 billion in the 2060s**, whereas **UN WPP 2024** projects about **10.3 billion in the mid-2080s**. What mainly explains why the IHME forecast is lower and earlier?",
+        options: [
+          "It leaves sub-Saharan Africa out of the world total",
+          "It assumes global death rates will double by 2040",
+          "It assumes fertility will fall faster as girls' education and access to contraception improve",
+          "It excludes international migration from the global population total",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Fertility assumptions make the biggest difference to long-term projections. The IHME study assumed that improving **girls' education and access to contraception** would bring birth rates down faster than the UN expects, leading to an earlier, lower peak. International migration cannot explain a difference in the **world** total because migrants only move between countries, not off the planet.",
+        difficulty: "challenge",
+        guideRef: "future-population",
+        hints: [
+          "Which assumption has the largest impact on global population forecasts over several decades?",
+          "Ask yourself whether international migration can change the total number of people on Earth.",
+        ],
+        strategy: "Compare and contrast",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m1-q20",
+        question:
+          "Replacement-level fertility is about **2.1** children per woman in high-income countries, yet it is **higher than 2.1** in countries where many children die young. Why?",
+        options: [
+          "More children die before reaching adulthood, so women need more births on average for two children to survive and become parents",
+          "Life expectancy is longer in countries with high child mortality",
+          "High-income countries only keep replacement at 2.1 through immigration",
+          "Each child in a lower-income country has to replace four adults rather than two",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Two children are needed to replace two parents, and the extra 0.1 in rich countries covers child deaths and the slight excess of boys born. Where **more children die before adulthood**, a larger buffer above 2.0 is required so that enough children survive to have families of their own. High child mortality lowers life expectancy rather than raising it, and replacement-level fertility measures births only, ignoring migration.",
+        difficulty: "challenge",
+        guideRef: "birth-death-rates",
+        hints: [
+          "Why is replacement level 2.1 instead of exactly 2.0 even in wealthy countries?",
+          "Now think what happens to that extra buffer when infant and child mortality are much higher.",
+        ],
+        strategy: "Cause → process → effect",
+      },
     ],
   },
   // =========================================================================
@@ -551,6 +653,98 @@ export const mcqPapers: Paper[] = [
         hints: [
           "Think about how many future parents are already alive.",
           "The number of births depends roughly on (number of women of child-bearing age) × (children each woman has).",
+        ],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m2-q16",
+        question:
+          "In the Demographic Transition Model, Stage 1 is called **high stationary**. Why is the word 'stationary' used?",
+        options: [
+          "Total population has already reached its highest possible level",
+          "High birth rates and high death rates roughly cancel out, so the total population stays low and changes very slowly",
+          "Birth and death rates never fluctuate from year to year",
+          "No people are allowed to migrate in or out of the area",
+        ],
+        answerIndex: 1,
+        explanation:
+          "'Stationary' means the **total population** stays fairly steady — in Stage 1 it remains low because high birth rates are balanced out by high death rates from famine, disease and war. Students often think 'stationary' means the lines are completely flat, but in Stage 1 both birth and death rates **fluctuate** sharply from year to year.",
+        difficulty: "warmup",
+        guideRef: "demographic-transition",
+        hints: ["Check what happens to the total population line during Stage 1 on the DTM graph."],
+        strategy: "Spot the misconception",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m2-q17",
+        question:
+          "World population reached **3 billion in 1960** and **4 billion in 1974**. On average, roughly how many million people were added **each year** during that 14-year span?",
+        options: ["About 14 million", "About 91 million", "About 286 million", "About 71 million"],
+        answerIndex: 3,
+        explanation:
+          "1 billion (1,000 million) people were added in 14 years: 1,000 ÷ 14 ≈ 71.4, so **about 71 million per year**. 286 million wrongly divides the total 4 billion by 14 instead of dividing the **increase** (1 billion). 91 million is the faster annual addition between 2011 and 2022 (1,000 ÷ 11), and 14 million confuses the number of years with millions of people.",
+        difficulty: "core",
+        guideRef: "growth-over-time",
+        hints: [
+          "How many people were added between 3 billion and 4 billion?",
+          "Convert 1 billion into 1,000 million, then divide by 14 years.",
+        ],
+        strategy: "Show your working",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m2-q18",
+        question:
+          "In **2023**, which country recorded the **lowest total fertility rate in the world**, at about **0.72** children per woman?",
+        options: ["South Korea", "Japan", "Singapore", "China"],
+        answerIndex: 0,
+        explanation:
+          "**South Korea's** TFR fell to about **0.72** in 2023 — the lowest in the world and roughly one-third of replacement level (2.1). Singapore's resident TFR (0.97 in 2023) and Japan's TFR (about 1.2) are also very low, making them tempting distractors, but South Korea's figure was lower still.",
+        difficulty: "core",
+        guideRef: "future-population",
+        hints: [
+          "All four countries are in East or Southeast Asia and have very low fertility.",
+          "Singapore's resident TFR was 0.97 and Japan's was about 1.2 — which country was even lower?",
+        ],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m2-q19",
+        question:
+          "In one year, a country experiences a **natural decrease of 15,000** people, yet its **total population grows by 25,000** over that same year. What must its **net migration** have been?",
+        options: ["+10,000", "−40,000", "+40,000", "+25,000"],
+        answerIndex: 2,
+        explanation:
+          "Total change = natural change + net migration, so +25,000 = −15,000 + net migration. Adding 15,000 to both sides gives net migration = **+40,000** (40,000 more immigrants than emigrants). +10,000 is the classic slip of subtracting 15,000 from 25,000 instead of realising migration had to cancel out the 15,000 natural loss first and then add 25,000 more.",
+        difficulty: "challenge",
+        guideRef: "birth-death-rates",
+        hints: [
+          "Start from population change = natural change + net migration.",
+          "Immigration has to make up for the 15,000 people lost naturally AND add another 25,000 on top.",
+        ],
+        strategy: "Show your working",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m2-q20",
+        question:
+          "A steady **2% annual growth rate** adds **20 million** people a year to a population of 1 billion, but adds **160 million** people a year to a population of 8 billion. What does this help explain?",
+        options: [
+          "Why the world's percentage growth rate has doubled since the 1960s",
+          "Why the world population line bends sharply upwards into a J-curve instead of rising in a straight line",
+          "Why death rates must rise once a population passes 8 billion",
+          "Why doubling time stays fixed at 123 years regardless of population size",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Population grows like compound interest: each year's percentage applies to an ever-larger base, so even a steady growth rate adds larger and larger numbers each year and **bends the curve sharply upwards into a J-shape**. The global percentage growth rate has actually **fallen** since the 1960s (from over 2% to below 1%), not doubled.",
+        difficulty: "challenge",
+        guideRef: "growth-over-time",
+        hints: [
+          "Compare how steep a graph looks when it adds 20 million a year versus 160 million a year.",
+          "Think about the compound-interest analogy for population growth.",
         ],
         strategy: "Cause → process → effect",
       },
@@ -815,6 +1009,1347 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "future-population",
         hints: ["Compare 0.97 with replacement level.", "If each generation is about half the size of the one before, what happens over 50–100 years?"],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m3-q16",
+        question:
+          "Why do geographers compare countries using **birth and death rates per 1,000 people** rather than total numbers of births and deaths?",
+        options: [
+          "Raw national totals of births and deaths are never recorded",
+          "Rates per 1,000 automatically include net migration",
+          "Every country's population is an exact multiple of 1,000",
+          "It allows fair comparisons between countries with very different population sizes",
+        ],
+        answerIndex: 3,
+        explanation:
+          "A huge country naturally has far more total births and deaths than a tiny one, even if its families are smaller. Measuring **per 1,000 people per year** puts countries of any size (such as Japan and Niger) on the same scale for a fair comparison. Crude birth and death rates do **not** include migration — natural change ignores migration altogether.",
+        difficulty: "warmup",
+        guideRef: "birth-death-rates",
+        hints: ["Compare a country of 1.4 billion people with one of 6 million — which would always have more total births?"],
+        strategy: "Compare and contrast",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m3-q17",
+        question:
+          "The UK took roughly **200 years** to pass through stages 2 to 4 of the DTM, whereas **South Korea** made a similar transition in just a few decades. What does this contrast show about the DTM?",
+        options: [
+          "The model has no fixed timescale — countries that develop later can pass through the stages much faster",
+          "South Korea skipped stage 2 and moved straight from stage 1 to stage 5",
+          "The UK's birth rate fell before its death rate",
+          "Only countries in Europe can ever reach stage 4",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Speed varies hugely between countries: later-developing nations like South Korea and Singapore could adopt already-invented vaccines, sanitation and contraception rapidly rather than waiting centuries, compressing stages 2 to 4 into a few decades. Claiming the UK's birth rate fell first reverses the DTM order — the **death rate** fell first.",
+        difficulty: "core",
+        guideRef: "demographic-transition",
+        hints: [
+          "Look at the x-axis of the DTM: does it have exact years printed on it?",
+          "Think about whether newly industrialising countries had to invent antibiotics and clean-water systems from scratch.",
+        ],
+        strategy: "Compare and contrast",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m3-q18",
+        question:
+          "In **2022**, China's population fell for the first time in about six decades. Alongside Japan, Germany and Russia, China is one of **more than 60 countries** that had already passed what milestone by 2024?",
+        options: [
+          "A total fertility rate above 3.0",
+          "A life expectancy of 100 years",
+          "Their peak total population",
+          "Stage 1 of the Demographic Transition Model",
+        ],
+        answerIndex: 2,
+        explanation:
+          "By 2024, more than 60 countries — including China, Japan, Germany and Russia — had already passed their **peak total population**, showing that population growth does not continue for ever. Many students assume every country is still growing, but declining populations are already widespread in Europe and East Asia.",
+        difficulty: "core",
+        guideRef: "future-population",
+        hints: [
+          "What happens immediately after a population stops rising and begins to fall?",
+          "Think of the misconception 'the world's population will keep rising for ever'.",
+        ],
+        strategy: "Spot the misconception",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m3-q19",
+        question:
+          "Using the **Rule of 70** (doubling time ≈ 70 ÷ growth rate %), if a country's population doubles in **35 years**, roughly what was its average annual growth rate?",
+        options: ["0.5%", "3.5%", "20%", "2.0%"],
+        answerIndex: 3,
+        explanation:
+          "Rearranging the Rule of 70 gives growth rate (%) ≈ 70 ÷ doubling time = 70 ÷ 35 = **2.0%** a year. 0.5% comes from dividing the wrong way round (35 ÷ 70), and 20% slips a decimal place — at 20% a year, a population would double in just 3.5 years!",
+        difficulty: "challenge",
+        guideRef: "birth-death-rates",
+        hints: [
+          "The Rule of 70 also works backwards: growth rate (%) ≈ 70 ÷ doubling time.",
+          "Divide 70 by 35 and check that multiplying back gives 70.",
+        ],
+        strategy: "Show your working",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m3-q20",
+        question:
+          "World population was **8.0 billion** in 2022 and is projected by UN WPP 2024 to reach **9.7 billion** in 2050. To the nearest whole number, what is the projected **percentage increase**?",
+        options: ["18%", "21%", "17%", "29%"],
+        answerIndex: 1,
+        explanation:
+          "Percentage change = (new − old) ÷ old × 100 = (9.7 − 8.0) ÷ 8.0 × 100 = 1.7 ÷ 8.0 × 100 = 21.25% ≈ **21%**. 18% is a classic exam mistake: dividing the 1.7 billion increase by the **new** value (9.7) instead of the original value (8.0). 29% is the projected increase all the way to the 10.3 billion peak, not to 2050.",
+        difficulty: "challenge",
+        guideRef: "future-population",
+        hints: [
+          "Use percentage change = (new − old) ÷ old × 100.",
+          "Make sure you divide the 1.7 billion increase by the **starting** value (8.0), not by 9.7.",
+        ],
+        strategy: "Show your working",
+      },
+    ],
+  },
+  // =========================================================================
+  // MCQ PAPER 4
+  // =========================================================================
+  {
+    id: "population-growth-m4",
+    title: "MCQ Paper 4",
+    questions: [
+      {
+        kind: "mcq",
+        id: "population-growth-m4-q01",
+        question:
+          "How many years did it take the world's population to grow from **1 billion** (about 1804) to **2 billion** (1927)?",
+        options: ["33 years", "123 years", "47 years", "11 years"],
+        answerIndex: 1,
+        explanation:
+          "1927 − 1804 = **123 years** to add the second billion. 33 years was the much shorter jump from 2 billion to 3 billion (1927–1960), 47 years was the doubling from 2 billion to 4 billion (1927–1974), and 11 years was the rapid jump from 7 billion to 8 billion (2011–2022).",
+        difficulty: "warmup",
+        guideRef: "growth-over-time",
+        hints: ["Subtract the earlier milestone year (1804) from the later milestone year (1927)."],
+        strategy: "Use figures from the source",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m4-q02",
+        question: "What is meant by **net migration**?",
+        options: [
+          "The total number of immigrants plus emigrants in a year",
+          "The difference between birth rate and death rate per 1,000 people",
+          "The number of people moving from farms into cities inside one country",
+          "The difference between the number of immigrants arriving and emigrants leaving (immigrants − emigrants)",
+        ],
+        answerIndex: 3,
+        explanation:
+          "**Net migration** = immigrants − emigrants. It is positive when more people move into a country than leave it, and negative when more leave than arrive. Adding immigrants and emigrants together measures total movement, not the **net** effect on population size; births minus deaths is natural change.",
+        difficulty: "warmup",
+        guideRef: "birth-death-rates",
+        hints: ["In geography, 'net' means what is left after subtracting outflows from inflows."],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m4-q03",
+        question:
+          "In the Demographic Transition Model, Stage 3 is called **late expanding**. What happens to the **total population** during Stage 3?",
+        options: [
+          "It keeps rising, but more slowly as the gap between births and deaths narrows",
+          "It begins to fall immediately because the birth rate starts dropping",
+          "It stays low and unchanged throughout the stage",
+          "It grows faster at the end of stage 3 than at the start",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Even though the birth rate falls rapidly in Stage 3, it is still **above** the low death rate — so there is still a natural increase and total population **keeps rising, though more slowly**. A common trap is thinking a falling birth rate means a falling population; population only shrinks once the birth rate drops **below** the death rate (Stage 5).",
+        difficulty: "warmup",
+        guideRef: "demographic-transition",
+        hints: ["Even while the birth rate is falling in Stage 3, is it still higher than the death rate?"],
+        strategy: "Spot the misconception",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m4-q04",
+        question:
+          "According to the UN's **World Population Prospects 2024** (medium variant), roughly what is the world's population projected to reach by **2050**?",
+        options: ["About 8.2 billion", "About 12.5 billion", "About 9.7 billion", "About 10.3 billion"],
+        answerIndex: 2,
+        explanation:
+          "UN WPP 2024 projects about **9.7 billion** people in 2050. About 8.2 billion was the estimate for **2024**, and about 10.3 billion is the projected **peak in the mid-2080s** — mixing up the 2050 figure with the mid-2080s peak is a frequent slip.",
+        difficulty: "warmup",
+        guideRef: "future-population",
+        hints: ["2050 is roughly halfway between 2024 (about 8.2 billion) and the mid-2080s peak (about 10.3 billion)."],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m4-q05",
+        question:
+          "After London's **'Great Stink' of 1858**, engineers built a vast network of underground sewers and piped clean water. What was the most direct demographic effect of sanitation projects like this?",
+        options: [
+          "Deaths from waterborne diseases such as cholera fell sharply, lowering the death rate",
+          "Families immediately chose to have twice as many children",
+          "Life expectancy dropped because cities grew more crowded",
+          "Emigration out of Europe lowered the world's total population",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Separating sewage from drinking water stopped outbreaks of deadly waterborne diseases like **cholera**, causing the **death rate** to drop sharply while birth rates remained high. Moving people between continents does not lower the **world** total, and clean water improved health rather than reducing life expectancy.",
+        difficulty: "core",
+        guideRef: "growth-over-time",
+        hints: [
+          "Which deadly disease spread through contaminated drinking water in 19th-century cities?",
+          "Link cleaner water to either the birth rate or the death rate.",
+        ],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m4-q06",
+        question:
+          "In the early 2020s, the world's approximate birth rate was **17 per 1,000** and its death rate was **8 per 1,000**. What was the world's approximate rate of natural increase?",
+        options: ["9.0%", "2.5%", "−0.9%", "0.9%"],
+        answerIndex: 3,
+        explanation:
+          "RNI (%) = (BR − DR) ÷ 10 = (17 − 8) ÷ 10 = 9 ÷ 10 = **0.9%**. 9.0% forgets to divide by 10 (leaving the rate per 1,000 instead of per 100). 2.5% comes from adding 17 and 8 instead of subtracting, and −0.9% subtracts the wrong way round (DR − BR).",
+        difficulty: "core",
+        guideRef: "birth-death-rates",
+        hints: [
+          "Subtract the death rate from the birth rate first.",
+          "Convert the difference 'per 1,000' into a percentage by dividing by 10.",
+        ],
+        strategy: "Show your working",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m4-q07",
+        question:
+          "Which description correctly matches a stage of the **Demographic Transition Model** with its birth and death rates?",
+        options: [
+          "Stage 1: low birth rate and low death rate",
+          "Stage 2: high birth rate and rapidly falling death rate",
+          "Stage 3: rising birth rate and rapidly falling death rate",
+          "Stage 4: very low birth rate and high death rate",
+        ],
+        answerIndex: 1,
+        explanation:
+          "In **Stage 2 (early expanding)** the birth rate remains high while the death rate drops rapidly, opening a large gap of natural increase. Stage 1 has **high** birth and death rates (not low), Stage 3 has a **falling** birth rate (not rising), and Stage 4 has low rates for both births and deaths.",
+        difficulty: "core",
+        guideRef: "demographic-transition",
+        hints: [
+          "Remember 'Death Departs first, Births Behind'.",
+          "Check each stage's rates carefully to eliminate the three impossible combinations.",
+        ],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m4-q08",
+        question:
+          "Besides Niger, which group of sub-Saharan African countries is projected to grow **substantially** this century?",
+        options: [
+          "Germany, Italy and Russia",
+          "Japan, South Korea and China",
+          "Nigeria, the Democratic Republic of the Congo and Ethiopia",
+          "The UK, the USA and Singapore",
+        ],
+        answerIndex: 2,
+        explanation:
+          "**Nigeria, the Democratic Republic of the Congo and Ethiopia** are large sub-Saharan African countries with young populations and strong population momentum, so the UN projects substantial growth there. Germany, Italy, Russia, Japan, South Korea and China have very low fertility and are shrinking or close to it.",
+        difficulty: "core",
+        guideRef: "future-population",
+        hints: [
+          "Look for the group of countries actually located in sub-Saharan Africa.",
+          "Cross out groups made up of European, East Asian or high-income low-fertility countries.",
+        ],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m4-q09",
+        question:
+          "In which decade did the world's annual percentage population **growth rate** peak at just over **2% per year**?",
+        options: ["The 1800s", "The 1920s", "The 2020s", "The 1960s"],
+        answerIndex: 3,
+        explanation:
+          "The global growth rate peaked at a little over **2% a year in the 1960s**, when death rates had plunged across much of Asia, Latin America and Africa while birth rates were still high. Many students guess the 2020s because total population is biggest now, but today's percentage growth rate is **below 1% a year**.",
+        difficulty: "core",
+        guideRef: "growth-over-time",
+        hints: [
+          "Do not confuse the biggest total population (today) with the fastest percentage growth rate.",
+          "The rate peaked over half a century ago and has more than halved since.",
+        ],
+        strategy: "Spot the misconception",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m4-q10",
+        question:
+          "Singapore's **infant mortality rate** is about **2 per 1,000 live births** — one of the lowest in the world. What does this figure most strongly indicate?",
+        options: [
+          "High-quality maternal and newborn healthcare, clean water and good nutrition",
+          "A very high crude birth rate",
+          "A large proportion of elderly residents aged over 80",
+          "Rapid natural increase without any immigration",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Keeping newborn babies alive through their first year depends heavily on **skilled healthcare, safe childbirth, vaccinations, clean water and good nutrition**, so an IMR of about 2 signals advanced healthcare and high development. It does not indicate a high birth rate — in fact Singapore's resident TFR is very low (0.97).",
+        difficulty: "core",
+        guideRef: "birth-death-rates",
+        hints: [
+          "What conditions are needed to keep babies under one year old healthy and alive?",
+          "Check whether Singapore has a high birth rate or a very low one.",
+        ],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m4-q11",
+        question:
+          "When families move from rural farms into **cities** during Stage 3 of the DTM, why do birth rates usually fall?",
+        options: [
+          "Cities have no schools, clinics or healthcare facilities",
+          "In cities children are expensive to house and educate rather than being useful farm workers",
+          "City governments always ban families from having more than one child",
+          "Clean piped water directly lowers the number of live births",
+        ],
+        answerIndex: 1,
+        explanation:
+          "On farms, children can help with crops and livestock from a young age; in **cities**, housing, food and schooling cost money and children are not farm workers, so families choose to have fewer children. Clean water lowers the **death rate**, not the birth rate, and very few countries have ever enforced a one-child law.",
+        difficulty: "core",
+        guideRef: "demographic-transition",
+        hints: [
+          "Compare the economic cost and role of children on a farm versus in a city apartment.",
+          "Eliminate any reason that actually affects deaths rather than births.",
+        ],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m4-q12",
+        question:
+          "India overtook China as the world's most populous country in **2023**, and India's population is still growing even though its TFR has fallen to about **replacement level**. What best explains this continued growth?",
+        options: [
+          "India's crude death rate has risen sharply since 2020",
+          "Large-scale immigration from Europe is expanding India's population",
+          "Population momentum from a large generation of young people reaching child-bearing age",
+          "Replacement-level fertility means each woman has about four children",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Even when fertility reaches replacement level (about 2.1), a youthful country still has huge numbers of young people entering parenthood — **population momentum** — so total births stay higher than total deaths for decades. A rising death rate would slow growth rather than cause it, and replacement level is about **2.1**, not 4.",
+        difficulty: "core",
+        guideRef: "future-population",
+        hints: [
+          "Recall the key term for continued growth when fertility has already dropped near 2.1.",
+          "Think about the size of India's young generations born 15–30 years ago.",
+        ],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m4-q13",
+        question:
+          "World population doubled from **2 billion (1927) to 4 billion (1974)** in **47 years**, and doubled again from **4 billion (1974) to 8 billion (2022)** in **48 years**. What does the similarity between 47 and 48 years show?",
+        options: [
+          "The world's percentage growth rate stopped speeding up after the 1960s–70s",
+          "No extra people were added between 1974 and 2022",
+          "Global death rates rose sharply after 1974",
+          "Each extra billion now takes longer than 123 years",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Doubling time had plunged from 123 years (1→2 billion) to 47 years (2→4 billion), but then stopped shrinking (48 years for 4→8 billion). Because a shorter doubling time means a faster percentage rate, a steady or slightly longer doubling time shows the **percentage growth rate stopped speeding up** and has begun slowing. Saying no people were added is wrong — 4 billion people were added!",
+        difficulty: "core",
+        guideRef: "growth-over-time",
+        hints: [
+          "How is doubling time linked to the annual percentage growth rate?",
+          "Compare 123 years → 47 years → 48 years: is growth still accelerating?",
+        ],
+        strategy: "TEA (Trend, Evidence, Anomaly)",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m4-q14",
+        question:
+          "Study the approximate early-2020s table.\n\n| Place | Birth rate (per 1,000) | Death rate (per 1,000) |\n|---|---|---|\n| Niger | 45 | 9 |\n| UK | 10 | 9 |\n| Japan (2023) | 6 | 13 |\n\nWhich statement is **correct**?",
+        options: [
+          "Niger has a much higher crude death rate than the UK",
+          "Japan has a rate of natural increase of +0.7%",
+          "The UK has a natural decrease because its birth rate is only 10",
+          "Niger and the UK have the same approximate crude death rate, but Niger's RNI is far higher because of its birth rate",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Both Niger and the UK have an approximate crude death rate of **9 per 1,000**, yet Niger's birth rate (45) produces an RNI of **+3.6%**, compared with only **+0.1%** in the UK (10 − 9 = 1 per 1,000). Japan's RNI is **−0.7%** (natural decrease, not +0.7%), and the UK still has a slight natural increase because 10 > 9.",
+        difficulty: "core",
+        guideRef: "birth-death-rates",
+        hints: [
+          "Compare the death-rate column for Niger and the UK carefully.",
+          "Check the sign of (birth rate − death rate) for both the UK and Japan.",
+        ],
+        strategy: "Use figures from the source",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m4-q15",
+        question:
+          "China's **One-Child Policy (1980–2015)** drove its birth rate down far faster than economic development alone would have done. Which limitation of the DTM does this illustrate?",
+        options: [
+          "The DTM only works for countries with fewer than 50 million people",
+          "Government policies can deliberately alter or speed up a country's demographic transition",
+          "The DTM assumes birth rates never fall below 20 per 1,000",
+          "Government policies can change death rates but never birth rates",
+        ],
+        answerIndex: 1,
+        explanation:
+          "The classic DTM assumes rates shift gradually through economic and social development, overlooking **direct government intervention**. Policies like China's One-Child Policy (1980–2015) or Singapore's 'Stop at Two' forced fertility down much faster than the model predicts. The DTM clearly shows birth rates falling below 20 per 1,000 in stages 4 and 5.",
+        difficulty: "core",
+        guideRef: "demographic-transition",
+        hints: [
+          "Does the classic DTM include laws restricting family size?",
+          "Think about which rate the One-Child Policy directly targeted.",
+        ],
+        strategy: "Apply a model to a new place",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m4-q16",
+        question:
+          "The UN's **2022** *World Population Prospects* projected a peak of about **10.4 billion**, whereas the **2024** edition revised the peak down to about **10.3 billion**. What does this revision show?",
+        options: [
+          "The UN made a simple addition error in 2022",
+          "World population has already passed its global peak",
+          "Projections are revised as new fertility and census data arrive, because they depend on changing assumptions",
+          "World population is now guaranteed to be exactly 10.3 billion in 2085",
+        ],
+        answerIndex: 2,
+        explanation:
+          "A population projection is 'what will happen *if* these assumptions hold'. As fresh census and fertility data showed faster birth-rate declines in several large countries, the UN updated its 2024 forecast slightly downward from 10.4 to **10.3 billion**. Treating 10.3 billion as a certainty repeats the common exam mistake of writing projections as fixed facts.",
+        difficulty: "challenge",
+        guideRef: "future-population",
+        hints: [
+          "Why would demographers update a forecast every two years?",
+          "Ask yourself whether any projection can be 'guaranteed'.",
+        ],
+        strategy: "Spot the misconception",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m4-q17",
+        question:
+          "World population grew from **1 billion** (about 1804) to **8 billion** (2022). Using `(new − old) ÷ old × 100`, what was the **percentage increase** over this period?",
+        options: ["800%", "88%", "70%", "700%"],
+        answerIndex: 3,
+        explanation:
+          "Increase = 8 − 1 = 7 billion. Divide by the **original** value (1 billion): 7 ÷ 1 × 100 = **700%**. 800% mistakenly divides the new value (8) by 1 without subtracting the starting 1 billion; 88% makes the classic mistake of dividing 7 by the **new** value (8) instead of the original value (1).",
+        difficulty: "challenge",
+        guideRef: "growth-over-time",
+        hints: [
+          "First find the increase: new − old.",
+          "Divide the increase by the original 1804 value (1 billion), then multiply by 100.",
+        ],
+        strategy: "Show your working",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m4-q18",
+        question:
+          "A city-state of **6 million** people has a birth rate of **8 per 1,000**, a death rate of **6 per 1,000**, and **net migration of +38,000** in one year. What is its **total population increase** that year?",
+        options: ["12,000", "50,000", "158,000", "26,000"],
+        answerIndex: 1,
+        explanation:
+          "Natural increase = 8 − 6 = 2 per 1,000. In 6 million people there are 6,000 groups of 1,000, so natural increase = 6,000 × 2 = 12,000. Add net migration: 12,000 + 38,000 = **50,000**. 12,000 forgets migration; 158,000 treats 2 per 1,000 as **2%** (120,000 + 38,000); 26,000 subtracts natural increase from net migration.",
+        difficulty: "challenge",
+        guideRef: "birth-death-rates",
+        hints: [
+          "Find natural increase per 1,000 first, then scale it up for 6 million people (6,000 groups of 1,000).",
+          "Finally add net migration (+38,000) to the natural increase.",
+        ],
+        strategy: "Show your working",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m4-q19",
+        question:
+          "Study the graph of Country Z. Between **1940** and **2000**, by how many **percentage points** did Country Z's rate of natural increase fall?",
+        diagram: COUNTRY_Z,
+        options: ["1.3 percentage points", "13 percentage points", "2.4 percentage points", "0.7 percentage points"],
+        answerIndex: 0,
+        explanation:
+          "In 1940, BR = 44 and DR = 18 per 1,000, so RNI = (44 − 18) ÷ 10 = **2.6%**. In 2000, BR = 20 and DR = 7 per 1,000, so RNI = (20 − 7) ÷ 10 = **1.3%**. The fall is 2.6 − 1.3 = **1.3 percentage points**. 13 percentage points forgets to divide by 10; 2.4 percentage points only compares birth rates ((44 − 20) ÷ 10) and ignores the drop in the death rate.",
+        difficulty: "challenge",
+        guideRef: "demographic-transition",
+        hints: [
+          "Calculate Country Z's RNI (%) in 1940 using (BR − DR) ÷ 10.",
+          "Now calculate Country Z's RNI (%) in 2000, and subtract the 2000 figure from the 1940 figure.",
+        ],
+        strategy: "Use figures from the source",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m4-q20",
+        question:
+          "The UN publishes **high** and **low** projection variants that assume about **half a child more or fewer per woman** than its medium variant. Why does this small difference create a gap of **several billion people** by 2100?",
+        options: [
+          "The high variant assumes nobody dies after 2050",
+          "The UN counts international migrants twice in the high variant",
+          "Small fertility differences compound over several generations, changing both the number of children born now and the number of future parents",
+          "Half a child per woman immediately doubles the global birth rate in a single year",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Because population growth is **cumulative**, an extra half-child per woman in this generation grows up to become extra parents in the next generation, who then have children of their own — compounding across three or four generations to produce a gap of **several billion** by 2100. Neither variant assumes zero deaths or counts migrants twice.",
+        difficulty: "challenge",
+        guideRef: "future-population",
+        hints: [
+          "How many generations fit between 2024 and 2100?",
+          "Think about what happens when extra children born in the 2030s become parents themselves in the 2060s.",
+        ],
+        strategy: "Cause → process → effect",
+      },
+    ],
+  },
+  // =========================================================================
+  // MCQ PAPER 5
+  // =========================================================================
+  {
+    id: "population-growth-m5",
+    title: "MCQ Paper 5",
+    questions: [
+      {
+        kind: "mcq",
+        id: "population-growth-m5-q01",
+        question: "What is meant by a population's **doubling time**?",
+        options: [
+          "The year in which the world's population reached 2 billion",
+          "The number of live births per 1,000 people over two years",
+          "The number of years a population takes to grow to twice its size",
+          "The gap in years between a country's highest and lowest death rates",
+        ],
+        answerIndex: 2,
+        explanation:
+          "**Doubling time** is the number of years it takes for a population to double (for example, 123 years from 1 to 2 billion, and 47 years from 2 to 4 billion). Reaching 2 billion in 1927 is a single historical **milestone**, not the definition of doubling time.",
+        difficulty: "warmup",
+        guideRef: "growth-over-time",
+        hints: ["Focus on the two words: 'doubling' (× 2) and 'time' (measured in years)."],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m5-q02",
+        question:
+          "Around 2024, global average **life expectancy** was about **73 years**, whereas Japan's was about **84 years**. What does life expectancy measure?",
+        options: [
+          "The average number of years a newborn baby can expect to live",
+          "The maximum age anyone in that country has ever reached",
+          "The typical age at which workers retire in that country",
+          "The number of elderly residents per 1,000 people in the population",
+        ],
+        answerIndex: 0,
+        explanation:
+          "**Life expectancy** is the average number of years a newborn baby can expect to live under current death rates — it is a powerful indicator of healthcare, sanitation and nutrition. It is an **average**, not the oldest age anyone ever reaches (many people live past 84 in Japan, while others die younger).",
+        difficulty: "warmup",
+        guideRef: "birth-death-rates",
+        hints: ["Is life expectancy a maximum limit or an average calculated from birth?"],
+        strategy: "Spot the misconception",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m5-q03",
+        question:
+          "Japan is the usual example of **Stage 5 (declining)** in the DTM. Which two European countries are also often suggested as Stage 5 examples?",
+        options: [
+          "The UK and the USA",
+          "Niger and Ethiopia",
+          "India and Bangladesh",
+          "Italy and Germany",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Alongside Japan, **Italy and Germany** are often suggested as Stage 5 examples because very low fertility and ageing populations mean deaths outnumber births without immigration. The UK and USA are usually placed in Stage 4, India and Bangladesh in late Stage 3, and Niger in Stage 2.",
+        difficulty: "warmup",
+        guideRef: "demographic-transition",
+        hints: ["The question specifies two **European** countries with ageing populations and natural decrease."],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m5-q04",
+        question:
+          "In **2024**, the world's average **total fertility rate (TFR)** was about **2.25** children per woman. How does this compare with global replacement level (about 2.1)?",
+        options: [
+          "It is more than triple replacement level",
+          "It is only slightly above replacement level",
+          "It is less than half of replacement level",
+          "It has already fallen to zero",
+        ],
+        answerIndex: 1,
+        explanation:
+          "A global TFR of **2.25** is only **0.15 children per woman above** the replacement level of about 2.1 — showing how far world fertility has already fallen. Students often assume global TFR is still 5 or 6, confusing the world average with high-fertility countries like Niger (roughly 6).",
+        difficulty: "warmup",
+        guideRef: "future-population",
+        hints: ["Compare the two numbers directly: 2.25 versus 2.1."],
+        strategy: "Use figures from the source",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m5-q05",
+        question:
+          "How did the **Agricultural Revolution** in 18th-century Britain help start the upward climb on the world population J-curve?",
+        options: [
+          "It introduced antibiotics such as penicillin to farm villages",
+          "It caused families to double the number of babies they wanted",
+          "Improved farming increased food supplies, reducing famines and lowering death rates",
+          "It halted all migration into British towns and cities",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Farming advances in 18th-century Britain produced more reliable harvests, so **famines became rarer and nutrition improved**, lowering the **death rate**. Penicillin was not discovered until 1928 (mass-produced in the 1940s), far later than the 18th century.",
+        difficulty: "core",
+        guideRef: "growth-over-time",
+        hints: [
+          "Check the century (18th century = 1700s) to rule out modern medicine.",
+          "Think about what better food supplies do to famine and death rates.",
+        ],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m5-q06",
+        question:
+          "In one year, a country records **250,000 live births** and **1,500 deaths of babies under one year old**. What is its **infant mortality rate**?",
+        options: [
+          "6 per 1,000 live births",
+          "0.6 per 1,000 live births",
+          "60 per 1,000 live births",
+          "167 per 1,000 live births",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Infant mortality rate = baby deaths under one ÷ live births × 1,000 = 1,500 ÷ 250,000 × 1,000 = 1,500 ÷ 250 = **6 per 1,000 live births**. 0.6 is per 100 live births (a percentage) rather than per 1,000; 60 misplaces a zero; 167 divides live births by baby deaths — the wrong way round.",
+        difficulty: "core",
+        guideRef: "birth-death-rates",
+        hints: [
+          "Find how many groups of 1,000 live births are in 250,000 live births (250 groups).",
+          "Divide 1,500 baby deaths by 250 groups of 1,000 live births.",
+        ],
+        strategy: "Show your working",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m5-q07",
+        question:
+          "On the DTM graph, the **death rate rises slightly** in Stage 5 even though medical care remains advanced. Why?",
+        options: [
+          "Clean water supplies and vaccination programmes are stopped in Stage 5",
+          "An ageing population means a larger share of people are elderly and more likely to die in any given year",
+          "Birth rates surge sharply and push up infant mortality",
+          "Life expectancy falls back to 40 years in wealthy countries",
+        ],
+        answerIndex: 1,
+        explanation:
+          "In Stage 5 (such as Japan), decades of very low fertility produce a **large share of elderly people**. Because crude death rate counts deaths per 1,000 people of all ages, an older population produces slightly **more deaths per 1,000** each year even when healthcare is world-class and life expectancy exceeds 80.",
+        difficulty: "core",
+        guideRef: "demographic-transition",
+        hints: [
+          "Does healthcare get worse in Japan or Germany, or does the age mix of the population change?",
+          "Which age group accounts for most deaths each year in a Stage 5 country?",
+        ],
+        strategy: "Spot the misconception",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m5-q08",
+        question:
+          "Singapore shifted from its 1970s **'Stop at Two'** campaign to **'Have Three or More'** in 1987 and the **Baby Bonus** in 2001. What demographic challenge drove this U-turn?",
+        options: [
+          "Rapidly rising infant mortality among newborns",
+          "A severe famine caused by falling crop yields",
+          "Rapid overcrowding from a TFR above 5 children per woman",
+          "Fertility falling far below replacement level, threatening an ageing and shrinking resident workforce",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Singapore moved through the demographic transition so fast that fertility fell **well below replacement level** (resident TFR reached 0.97 by 2023), raising fears of an ageing, shrinking resident population and workforce — so policies flipped from discouraging births to encouraging them. Meanwhile, Singapore's infant mortality rate (~2 per 1,000) is among the lowest in the world.",
+        difficulty: "core",
+        guideRef: "future-population",
+        hints: [
+          "Compare the goal of 'Stop at Two' with 'Have Three or More' and the Baby Bonus.",
+          "Why would a government start paying bonuses to encourage families to have more children?",
+        ],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m5-q09",
+        question:
+          "Study the J-curve graph. During which period is the **slope** of the world population line steepest?",
+        diagram: JCURVE,
+        options: [
+          "From 1960 to 2022 (3 billion to 8 billion)",
+          "From 1804 to 1927 (1 billion to 2 billion)",
+          "From 1800 to 1850",
+          "From 1850 to 1900",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Between **1960 and 2022**, the graph shoots almost straight upwards, adding 5 billion people in just 62 years (only 11–14 years per extra billion). By contrast, 1804–1927 is a gentle slope that took 123 years to add just 1 billion. A steeper line on a population-against-time graph means more people added per year.",
+        difficulty: "core",
+        guideRef: "growth-over-time",
+        hints: [
+          "Read the horizontal axis (years) and look for where the line rises fastest for each 50-year block.",
+          "Compare how quickly the line climbs before 1927 versus after 1960.",
+        ],
+        strategy: "TEA (Trend, Evidence, Anomaly)",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m5-q10",
+        question:
+          "Niger has a rate of natural increase of about **3.6% a year**. Using the **Rule of 70**, roughly how long would it take Niger's population to double if that rate continued?",
+        options: ["About 7 years", "About 36 years", "About 19 years", "About 252 years"],
+        answerIndex: 2,
+        explanation:
+          "Doubling time ≈ 70 ÷ growth rate (%) = 70 ÷ 3.6 ≈ 19.4, so **about 19 years**. 252 years comes from multiplying (70 × 3.6) instead of dividing, while 36 years mixes up 3.6% with 36 or divides by 2 instead of 3.6.",
+        difficulty: "core",
+        guideRef: "birth-death-rates",
+        hints: [
+          "Write down the Rule of 70: doubling time ≈ 70 ÷ growth rate (%).",
+          "Divide 70 by 3.6 — since 70 ÷ 3.5 = 20, the answer is just under 20.",
+        ],
+        strategy: "Show your working",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m5-q11",
+        question:
+          "In the Demographic Transition Model, why does the **death rate** usually fall **earlier and faster** than the **birth rate**?",
+        options: [
+          "Governments always ban contraception throughout Stage 2",
+          "Birth rates cannot begin falling until life expectancy reaches 85",
+          "Clean water and vaccines take a full century before they save any lives",
+          "Clean water and vaccinations save lives straight away, whereas birth rates depend on slower changes in family decisions, culture and education",
+        ],
+        answerIndex: 3,
+        explanation:
+          "A single public-health change — piped clean water or a vaccination campaign — **saves lives immediately**, whatever people believe. Lowering birth rates takes longer (often a generation) because millions of families must trust that babies will survive, see the costs of city living, and gain access to girls' education and contraception. This **time lag** creates the population boom in stages 2 and 3.",
+        difficulty: "core",
+        guideRef: "demographic-transition",
+        hints: [
+          "Compare how quickly a vaccine lowers deaths versus how long it takes families to change their ideal family size.",
+          "Think about the 'time lag' between Stage 2 and Stage 3.",
+        ],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m5-q12",
+        question:
+          "Which pair of world regions has **very low fertility** and is projected to experience **population shrinkage or near-shrinkage** without immigration?",
+        options: [
+          "Sub-Saharan Africa and South Asia",
+          "East Asia and Europe",
+          "Sub-Saharan Africa and East Asia",
+          "South Asia and Sub-Saharan Africa",
+        ],
+        answerIndex: 1,
+        explanation:
+          "**East Asia** (including China, Japan and South Korea) and **Europe** (including Italy and Germany) both have fertility well below replacement level and ageing populations, so many countries there are already shrinking without immigration. Sub-Saharan Africa is projected to supply most future global growth, and South Asia is still growing (though more slowly).",
+        difficulty: "core",
+        guideRef: "future-population",
+        hints: [
+          "Recall where countries like Japan, South Korea, China, Germany and Italy are located.",
+          "Eliminate any pair containing sub-Saharan Africa, which is the main engine of future growth.",
+        ],
+        strategy: "Think at different scales",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m5-q13",
+        question:
+          "Today the world's annual percentage growth **rate** is below **1%**, less than half its 1960s peak of over **2%**. Yet the world still added a billion people in just **11 years** (2011–2022). Why?",
+        options: [
+          "Global death rates dropped to zero after 2011",
+          "The UN redefined a billion to mean 500 million",
+          "A smaller percentage applied to a much larger starting population (7–8 billion) still adds tens of millions of people each year",
+          "Global birth rates doubled between 2011 and 2022",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Just under 1% of 7–8 billion is still **70–80+ million people added every year**, roughly matching 2% of 3–4 billion in the 1960s–70s. Because the starting **base** is so enormous, a slower percentage rate still produces huge annual additions — a classic distinction between **rate** of growth and **number** added.",
+        difficulty: "core",
+        guideRef: "growth-over-time",
+        hints: [
+          "Compare 2% of 3 billion with 1% of 8 billion.",
+          "Focus on the difference between a percentage rate and the total number of people added.",
+        ],
+        strategy: "Spot the misconception",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m5-q14",
+        question:
+          "Study the table.\n\n| Country | Birth rate (per 1,000) | Death rate (per 1,000) |\n|---|---|---|\n| Country E | 9 | 14 |\n| Country F | 14 | 10 |\n| Country G | 11 | 11 |\n| Country H | 22 | 8 |\n\nIgnoring migration, which country is experiencing a **natural decrease**?",
+        options: ["Country E", "Country F", "Country G", "Country H"],
+        answerIndex: 0,
+        explanation:
+          "**Country E** has a death rate (14) higher than its birth rate (9), giving an RNI of (9 − 14) ÷ 10 = **−0.5%** — a natural decrease. Country G has zero natural change (11 − 11 = 0%), while Countries F (+0.4%) and H (+1.4%) both have natural increases.",
+        difficulty: "core",
+        guideRef: "birth-death-rates",
+        hints: [
+          "Natural decrease happens when the death rate is greater than the birth rate.",
+          "Compare the two columns for each country — in which row is the death rate larger?",
+        ],
+        strategy: "Use figures from the source",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m5-q15",
+        question:
+          "Stage 5 was added to the DTM decades after Warren Thompson first outlined the model. Why do geographers say the pathway **beyond Stage 5** is uncertain?",
+        options: [
+          "No country in the world has ever experienced natural decrease",
+          "Stage 4 countries are prevented from entering Stage 5",
+          "The DTM guarantees every country's birth rate will rebound to 40 per 1,000",
+          "Nobody knows whether fertility will stay permanently very low or eventually recover into a possible Stage 6",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Because Stage 5 itself is a recent development (seen in countries such as Japan, Italy and Germany), demographers have no historical blueprint for what follows — **nobody knows whether there will be a Stage 6** where fertility recovers, or whether populations will keep shrinking. Saying no country has natural decrease ignores Japan and much of Europe.",
+        difficulty: "core",
+        guideRef: "demographic-transition",
+        hints: [
+          "Remember that the DTM was built by observing past history.",
+          "Have any countries finished passing through Stage 5 yet?",
+        ],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m5-q16",
+        question:
+          "UN WPP 2024 estimates **8.2 billion in 2024** and projects **9.7 billion in 2050** and a peak of **10.3 billion in the mid-2080s**. How does projected growth in **2024–2050** compare with **2050 to the mid-2080s**?",
+        options: [
+          "More people are projected to be added after 2050 because that period is longer",
+          "More than twice as many people (+1.5 billion) are projected to be added in 2024–2050 as in 2050 to the mid-2080s (+0.6 billion)",
+          "Exactly the same number of people are projected to be added in both periods",
+          "World population is projected to shrink between 2024 and 2050 before rising again",
+        ],
+        answerIndex: 1,
+        explanation:
+          "From 2024 to 2050 the projected rise is 9.7 − 8.2 = **+1.5 billion** (over 26 years). From 2050 to the mid-2080s the projected rise is only 10.3 − 9.7 = **+0.6 billion** (over roughly 35 years) — less than half as much over a longer span, showing growth slowing dramatically as global fertility falls. Judging only by the number of years (35 > 26) misses that the annual rate of addition drops sharply.",
+        difficulty: "challenge",
+        guideRef: "future-population",
+        hints: [
+          "Subtract 8.2 from 9.7 to find the projected gain in 2024–2050.",
+          "Now subtract 9.7 from 10.3 to find the projected gain from 2050 to the peak, and compare the two gains.",
+        ],
+        strategy: "Use figures from the source",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m5-q17",
+        question:
+          "World population grew from **2 billion (1927) to 3 billion (1960)** in 33 years, and from **5 billion (1987) to 6 billion (1999)** in 12 years. Roughly how many **more** million people were added per year in 1987–1999 than in 1927–1960?",
+        options: [
+          "About 53 million per year",
+          "About 21 million per year",
+          "About 83 million per year",
+          "About 30 million per year",
+        ],
+        answerIndex: 0,
+        explanation:
+          "In 1927–1960: 1,000 million ÷ 33 ≈ **30 million/year**. In 1987–1999: 1,000 million ÷ 12 ≈ **83 million/year**. The difference is 83 − 30 = **about 53 million more people per year**. 21 million simply subtracts the years (33 − 12), while 30 million and 83 million each give only one period's average instead of the difference.",
+        difficulty: "challenge",
+        guideRef: "growth-over-time",
+        hints: [
+          "Convert 1 billion into 1,000 million and divide by 33 for the earlier period.",
+          "Divide 1,000 million by 12 for the later period, then subtract the smaller average from the larger.",
+        ],
+        strategy: "Show your working",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m5-q18",
+        question:
+          "A country has a **death rate of 14 per 1,000** and a **rate of natural increase of −0.6%**. What is its **birth rate**?",
+        options: ["20 per 1,000", "13.4 per 1,000", "8 per 1,000", "6 per 1,000"],
+        answerIndex: 2,
+        explanation:
+          "Since RNI (%) = (BR − DR) ÷ 10, an RNI of −0.6% means BR − DR = −0.6 × 10 = **−6 per 1,000**. So BR = 14 − 6 = **8 per 1,000**. 20 per 1,000 adds 6 instead of subtracting (which would give +0.6%, not −0.6%), and 13.4 forgets to multiply −0.6% by 10 to convert back to per 1,000.",
+        difficulty: "challenge",
+        guideRef: "birth-death-rates",
+        hints: [
+          "A negative RNI means the birth rate must be **lower** than the death rate (14).",
+          "Multiply −0.6% by 10 to find (birth rate − death rate) per 1,000, then solve for birth rate.",
+        ],
+        strategy: "Show your working",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m5-q19",
+        question:
+          "Study the table for Country T.\n\n| Year | Birth rate (per 1,000) | Death rate (per 1,000) |\n|---|---|---|\n| 1980 | 14 | 11 |\n| 2000 | 10 | 10 |\n| 2020 | 7 | 12 |\n\nWhich DTM transition best describes Country T between 1980 and 2020?",
+        options: [
+          "From Stage 1 into Stage 2",
+          "From Stage 4 (low stationary) into Stage 5 (declining)",
+          "From Stage 2 into Stage 3",
+          "From Stage 5 back into Stage 3",
+        ],
+        answerIndex: 1,
+        explanation:
+          "In 1980 and 2000 both rates are low and close together (14/11 then 10/10) — classic **Stage 4 (low stationary)**. By 2020 the birth rate drops to 7 while the death rate edges up to 12 (ageing population), giving a natural decrease of −0.5% — **Stage 5 (declining)**. Stage 2 and Stage 3 start with much higher birth rates (30–45 per 1,000).",
+        difficulty: "challenge",
+        guideRef: "demographic-transition",
+        hints: [
+          "Check whether the 1980 rates (14 and 11) are high or low.",
+          "Look at 2020: which rate is higher now, and which DTM stage has deaths exceeding births?",
+        ],
+        strategy: "TEA (Trend, Evidence, Anomaly)",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m5-q20",
+        question:
+          "Geographers debate whether a world population that peaks and then slowly falls is 'good news' or 'bad news'. Which statement best reflects **balanced reasoning across different scales**?",
+        options: [
+          "A peaking population is purely good news because every country will instantly grow richer",
+          "A peaking population is purely bad news because global food supplies will collapse",
+          "A global peak only affects sub-Saharan Africa and has no consequences for Europe or East Asia",
+          "Slower global growth may ease pressure on planetary resources, while ageing nations like Japan and Singapore face shrinking workforces and rising care costs",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Thinking across **scales** reveals both sides: at the **global scale**, ending endless growth can ease long-term pressure on land, water and resources, while at the **national scale**, ageing countries such as Japan and Singapore face fewer working-age taxpayers supporting more elderly residents. Treating the outcome as 'purely good' or 'purely bad' ignores this real tension.",
+        difficulty: "challenge",
+        guideRef: "future-population",
+        hints: [
+          "Compare the global/environmental scale with the national scale in an ageing country like Japan.",
+          "Eliminate any one-sided claim that uses extreme words like 'purely' or 'only'.",
+        ],
+        strategy: "Weigh both sides then judge",
+      },
+    ],
+  },
+  // =========================================================================
+  // MCQ PAPER 6
+  // =========================================================================
+  {
+    id: "population-growth-m6",
+    title: "MCQ Paper 6",
+    questions: [
+      {
+        kind: "mcq",
+        id: "population-growth-m6-q01",
+        question:
+          "According to the world population milestones, in which year did the global population reach **4 billion**?",
+        options: ["1927", "1960", "1999", "1974"],
+        answerIndex: 3,
+        explanation:
+          "The world reached **4 billion in 1974**, just 14 years after reaching 3 billion in 1960. 1927 was 2 billion and 1999 was 6 billion.",
+        difficulty: "warmup",
+        guideRef: "growth-over-time",
+        hints: ["3 billion was reached in 1960, and the fourth billion arrived 14 years later."],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m6-q02",
+        question:
+          "Which formula correctly calculates a country's **rate of natural increase (RNI)** as a percentage?",
+        options: [
+          "(birth rate + death rate) ÷ 10",
+          "(birth rate − death rate) ÷ 10",
+          "(death rate − birth rate) × 10",
+          "(birth rate − death rate) × 100",
+        ],
+        answerIndex: 1,
+        explanation:
+          "RNI (%) = **(birth rate − death rate) ÷ 10**. You subtract deaths from births to find natural change per 1,000, then divide by 10 to convert 'per 1,000' into 'per 100' (%). Adding the rates measures total demographic turnover rather than growth, and subtracting death rate − birth rate flips the sign.",
+        difficulty: "warmup",
+        guideRef: "birth-death-rates",
+        hints: ["Remember the mnemonic: 'Births minus Deaths, then Drop a zero (÷ 10)'."],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m6-q03",
+        question:
+          "Where is **Stage 1 (high stationary)** of the Demographic Transition Model found in the world today?",
+        options: [
+          "Across most of Europe and East Asia",
+          "In rapidly developing Asian countries such as India and Bangladesh",
+          "In no entire countries today — perhaps only in a few very remote communities",
+          "In every country across sub-Saharan Africa",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Basic healthcare, vaccinations and better food supplies have lowered death rates everywhere, so **no entire country is in Stage 1 today** (perhaps only a few very remote communities). A common misconception is placing African countries like Niger in Stage 1, when in fact Niger's death rate has already fallen to about 9 per 1,000, placing it in **Stage 2**.",
+        difficulty: "warmup",
+        guideRef: "demographic-transition",
+        hints: ["Even the fastest-growing low-income countries today already have much lower death rates than in 1800."],
+        strategy: "Spot the misconception",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m6-q04",
+        question:
+          "Which sentence uses the **most accurate geographical wording** to report the UN WPP 2024 figure for the mid-2080s?",
+        options: [
+          "World population is projected to peak at about 10.3 billion in the mid-2080s.",
+          "World population will definitely reach exactly 10.3 billion in 2085.",
+          "World population has already passed 10.3 billion.",
+          "World population is guaranteed to climb past 15 billion after the 2080s.",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Because projections are forecasts based on assumptions — not fixed facts — geographers write **'is projected to peak at about 10.3 billion'**. Writing 'will definitely reach exactly' treats a forecast as certainty, which is a common exam mistake.",
+        difficulty: "warmup",
+        guideRef: "future-population",
+        hints: ["A projection is a forecast based on assumptions — look for cautious, accurate wording."],
+        strategy: "Use the command word",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m6-q05",
+        question:
+          "**Penicillin** was discovered in **1928** and mass-produced from the **1940s**. Why did its mass production help push the J-curve steeply upwards after 1950?",
+        options: [
+          "It doubled rice and wheat yields across Asia",
+          "It cured bacterial infections that had previously killed millions, helping death rates drop sharply",
+          "It encouraged couples worldwide to have larger families",
+          "It stopped international migration between continents",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Penicillin was the first widely available **antibiotic**: curing deadly bacterial infections slashed **death rates** globally after the 1940s while birth rates stayed high, powering the steep post-1950 surge on the J-curve. Doubling crop yields was the Green Revolution in farming, not medicine.",
+        difficulty: "core",
+        guideRef: "growth-over-time",
+        hints: [
+          "What type of medicine is penicillin?",
+          "Link antibiotics to either death rates or birth rates.",
+        ],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m6-q06",
+        question:
+          "A country has **25 more births than deaths per 1,000 people** in a year. Why is its rate of natural increase **2.5%** rather than **25%**?",
+        options: [
+          "Because 10% of all babies are left out of census counts",
+          "Because net migration is always subtracted by dividing by 10",
+          "Because the Rule of 70 requires every birth rate to be divided by 10",
+          "Because a percentage is per 100 people — one-tenth of 1,000 — so 25 per 1,000 equals 2.5 per 100",
+        ],
+        answerIndex: 3,
+        explanation:
+          "'Per 1,000' and 'per 100' (%) measure the same rate on different scales: 100 is one-tenth of 1,000, so 25 extra people per 1,000 equals **2.5 extra people per 100 (2.5%)**. Forgetting to divide by 10 (writing 25% instead of 2.5%) is one of the most frequent exam mistakes in this topic.",
+        difficulty: "core",
+        guideRef: "birth-death-rates",
+        hints: [
+          "What does 'per cent' literally mean?",
+          "How many hundreds make 1,000?",
+        ],
+        strategy: "Spot the misconception",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m6-q07",
+        question:
+          "Study the DTM graph. What does the **vertical space** between the birth-rate line and the death-rate line in Stages 2 and 3 represent?",
+        diagram: DTM_GRAPH,
+        options: [
+          "Natural increase (the surplus of births over deaths driving population growth)",
+          "Net migration entering the country each year",
+          "The infant mortality rate per 1,000 live births",
+          "Average life expectancy in years",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Wherever the birth-rate line lies above the death-rate line, births minus deaths is positive — so the vertical gap between the two lines shows **natural increase**, which is widest in late Stage 2 and early Stage 3. Remember that the DTM does **not** plot migration, infant mortality or life expectancy.",
+        difficulty: "core",
+        guideRef: "demographic-transition",
+        hints: [
+          "Read the key: the upper line in Stages 2 and 3 is birth rate and the lower line is death rate.",
+          "What do you get when you subtract death rate from birth rate?",
+        ],
+        strategy: "Read the key first",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m6-q08",
+        question:
+          "Singapore's resident TFR was just **0.97** in 2023, yet its total population reached about **6.0 million** in 2024 and kept growing. How is this possible?",
+        options: [
+          "Singapore's crude death rate dropped to zero",
+          "Every family in Singapore has at least three children",
+          "Positive net migration (immigration) offsets its low resident fertility",
+          "Replacement-level fertility in Singapore is 0.5 children per woman",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Total population change = natural change + net migration. Even though Singapore's resident TFR (0.97) is less than half of replacement level (2.1), **immigration** brings in more people than leave, keeping total population and the workforce growing. No country has a death rate of zero or a replacement level of 0.5.",
+        difficulty: "core",
+        guideRef: "future-population",
+        hints: [
+          "Recall the full equation: population change = (births − deaths) + (immigrants − emigrants).",
+          "If resident births are very low, what other inflow can make the total population grow?",
+        ],
+        strategy: "Spot the misconception",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m6-q09",
+        question:
+          "Study the bar chart. In total, how many years did it take world population to grow from **4 billion to 8 billion**?",
+        diagram: BILLION_BARS,
+        options: ["35 years", "48 years", "62 years", "11 years"],
+        answerIndex: 1,
+        explanation:
+          "Add the four bars from 4 billion to 8 billion: 4→5 (13) + 5→6 (12) + 6→7 (12) + 7→8 (11) = **48 years** (matching 2022 − 1974 = 48). 35 years forgets the 4→5 bar (13 years); 62 years mistakenly includes the 3→4 bar (14 years); 11 years is only the single step from 7 to 8 billion.",
+        difficulty: "core",
+        guideRef: "growth-over-time",
+        hints: [
+          "Identify which bars cover the steps from 4 billion up to 8 billion (4→5, 5→6, 6→7 and 7→8).",
+          "Add the heights of those four bars together.",
+        ],
+        strategy: "Use figures from the source",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m6-q10",
+        question:
+          "Which pair of demographic measures gives the **strongest clue** to the quality of a country's healthcare and level of development?",
+        options: [
+          "Life expectancy and infant mortality rate",
+          "Crude death rate alone and total land area",
+          "Total population size and number of emigrants",
+          "Doubling time alone and total land area",
+        ],
+        answerIndex: 0,
+        explanation:
+          "**Life expectancy** (e.g. Japan ~84 vs world ~73) and **infant mortality rate** (e.g. Singapore ~2 per 1,000 live births) closely reflect hospitals, clean water, nutrition and maternal care. Relying on **crude death rate alone** is a classic trap, because an ageing wealthy nation like Japan (DR ~13) has a higher crude death rate than a youthful developing nation like Niger (DR ~9).",
+        difficulty: "core",
+        guideRef: "birth-death-rates",
+        hints: [
+          "Remember why Japan's crude death rate is higher than Niger's despite better hospitals.",
+          "Which two indicators directly measure baby survival and how long people live?",
+        ],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m6-q11",
+        question:
+          "As a country moves from **Stage 3 into Stage 4** of the DTM (such as the UK or USA), why do birth rates remain low?",
+        options: [
+          "Death rates climb back to Stage 1 levels",
+          "Governments ban marriage before the age of 40",
+          "Infant mortality rises sharply in major cities",
+          "Women often pursue careers and start families later, contraception is widely available and children are costly to raise",
+        ],
+        answerIndex: 3,
+        explanation:
+          "In Stage 4, high levels of female education and **careers**, later marriage and family formation, reliable **contraception**, low infant mortality and the high cost of raising children keep birth rates low. Death rates and infant mortality stay low in Stage 4, not high.",
+        difficulty: "core",
+        guideRef: "demographic-transition",
+        hints: [
+          "Think about lifestyle, education and economic factors affecting family size in countries like the UK and USA.",
+          "Cross out statements that wrongly claim death rates or infant mortality rise in Stage 4.",
+        ],
+        strategy: "Cause → process → effect",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m6-q12",
+        question:
+          "Which list orders these places from **highest** to **lowest** approximate **total fertility rate** (2023–2024)?",
+        options: [
+          "World average → Niger → South Korea → Japan",
+          "South Korea → Japan → World average → Niger",
+          "Niger → World average → Japan → South Korea",
+          "Niger → Japan → World average → South Korea",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Approximate TFRs from highest to lowest are **Niger (~6) → World average (~2.25) → Japan (~1.2) → South Korea (~0.72)**. Placing Japan above the world average is a trap — Japan's fertility is well below both the world average and replacement level (2.1), while South Korea's is the lowest in the world.",
+        difficulty: "core",
+        guideRef: "future-population",
+        hints: [
+          "Which country has the highest TFR (~6), and which recorded the world's lowest (~0.72 in 2023)?",
+          "Check whether Japan's TFR (~1.2) is above or below the world average (~2.25).",
+        ],
+        strategy: "Compare and contrast",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m6-q13",
+        question:
+          "For most of human history before about 1800, world population stayed low and fluctuated gently. Which combination of factors kept **death rates** high and fluctuating?",
+        options: [
+          "Widespread antibiotics and modern underground sewers",
+          "Famines from poor harvests, infectious diseases and wars",
+          "Below-replacement fertility and ageing populations",
+          "Strict government policies limiting families to one child",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Before about 1800, poor harvests caused **famines**, infectious **diseases** had no vaccines or antibiotics, and **wars** periodically spiked mortality — cancelling out high birth rates so total population grew extremely slowly. Ageing populations and one-child laws belong to the modern era, not pre-1800 history.",
+        difficulty: "core",
+        guideRef: "growth-over-time",
+        hints: [
+          "Think about the three major killers mentioned in the guide for pre-1800 human history.",
+          "Eliminate modern medical and policy developments.",
+        ],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m6-q14",
+        question:
+          "Why can two countries both have a **total fertility rate (TFR) of 2.1**, yet one records a noticeably **higher crude birth rate** (per 1,000 people) than the other?",
+        options: [
+          "The country with the higher crude birth rate has a larger share of young adults of child-bearing age in its population",
+          "The crude birth rate counts incoming immigrants as live births while the TFR excludes them",
+          "The TFR only measures families living in cities, whereas the crude birth rate includes rural villages",
+          "A TFR of 2.1 automatically produces a crude birth rate of exactly 21 per 1,000 in every country",
+        ],
+        answerIndex: 0,
+        explanation:
+          "TFR measures average children **per woman**, whereas crude birth rate counts live births per 1,000 people of **all ages**. A youthful country with a **larger share of young adults of child-bearing age** produces more births per 1,000 total residents than an older country with the exact same TFR — the same age-structure effect behind population momentum. Assuming a TFR of 2.1 always equals a birth rate of 21 per 1,000 confuses two distinct measures.",
+        difficulty: "core",
+        guideRef: "birth-death-rates",
+        hints: [
+          "Remember what each measure divides by: TFR is per woman, whereas crude birth rate is per 1,000 people of **all ages**.",
+          "Think about how a youthful age structure differs from an ageing one.",
+        ],
+        strategy: "Spot the misconception",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m6-q15",
+        question:
+          "Country X and Country Y both have a **crude death rate of 9 per 1,000**. Why is this number **not enough on its own** to place each country into a DTM stage?",
+        options: [
+          "Crude death rates are not included on the Demographic Transition Model",
+          "Stage 1 countries also have a steady death rate of 9 per 1,000",
+          "A death rate of 9 can occur in a youthful Stage 2 country like Niger and an older Stage 4 country like the UK — you also need the birth rate and trend",
+          "Crude death rates depend only on net migration",
+        ],
+        answerIndex: 2,
+        explanation:
+          "In the early 2020s both **Niger** (Stage 2, birth rate ~45) and the **UK** (Stage 4, birth rate ~10) had approximate death rates of **9 per 1,000**. Without knowing the **birth rate** and whether each rate is falling or steady, a single death rate cannot separate Stages 2, 3 and 4.",
+        difficulty: "core",
+        guideRef: "demographic-transition",
+        hints: [
+          "Think back to the early-2020s data table comparing Niger and the UK.",
+          "What other rate must you check alongside the death rate to identify a DTM stage?",
+        ],
+        strategy: "Compare and contrast",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m6-q16",
+        question:
+          "Study the projection graph. World population is projected to peak at **10.3 billion** in the mid-2080s and then dip to **10.2 billion** in 2100. By roughly what **percentage** is it projected to fall from the peak to 2100?",
+        diagram: PROJECTION,
+        options: ["About 10%", "About 5%", "About 29%", "About 1%"],
+        answerIndex: 3,
+        explanation:
+          "Fall = 10.3 − 10.2 = 0.1 billion. Divide by the starting peak value (10.3 billion): 0.1 ÷ 10.3 × 100 ≈ 0.97%, or **about 1%**. 10% misplaces the decimal point (treating 0.1 out of 10 as 10% instead of 1%), and 29% is the projected percentage **increase** from 8 billion (2022) to the 10.3 billion peak.",
+        difficulty: "challenge",
+        guideRef: "future-population",
+        hints: [
+          "Find the size of the fall: 10.3 − 10.2 = 0.1 billion.",
+          "Divide 0.1 by 10.3 and multiply by 100 — notice 0.1 is roughly one-hundredth of 10.",
+        ],
+        strategy: "Show your working",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m6-q17",
+        question:
+          "In the 1960s, world population grew at about **2.0% a year**; today it grows at about **0.9% a year**. Using the **Rule of 70**, roughly how much **longer** is the doubling time at 0.9% than at 2.0%?",
+        options: [
+          "About 11 years longer",
+          "About 43 years longer",
+          "About 35 years longer",
+          "About 78 years longer",
+        ],
+        answerIndex: 1,
+        explanation:
+          "At 2.0%: 70 ÷ 2.0 = **35 years**. At 0.9%: 70 ÷ 0.9 ≈ **78 years**. Subtracting gives 78 − 35 = **about 43 years longer**. 35 years and 78 years are the individual doubling times rather than the difference between them, and 11 years confuses 2.0 − 0.9 = 1.1 with 11 years.",
+        difficulty: "challenge",
+        guideRef: "growth-over-time",
+        hints: [
+          "Calculate both doubling times separately using 70 ÷ growth rate (%).",
+          "Subtract the 1960s doubling time (35 years) from today's doubling time (~78 years).",
+        ],
+        strategy: "Show your working",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m6-q18",
+        question:
+          "A country of **8 million** people records **88,000 deaths** per year and has **zero net migration**. What **crude birth rate** (per 1,000) would give it an RNI of **+0.5%**?",
+        options: ["11.5 per 1,000", "6 per 1,000", "16 per 1,000", "11 per 1,000"],
+        answerIndex: 2,
+        explanation:
+          "First find the death rate: 88,000 ÷ 8,000,000 × 1,000 = **11 per 1,000**. An RNI of +0.5% means BR − DR = 0.5 × 10 = **+5 per 1,000**, so BR = 11 + 5 = **16 per 1,000**. 11.5 forgets to multiply 0.5% by 10; 6 subtracts 5 instead of adding (giving −0.5%); 11 gives an RNI of 0%.",
+        difficulty: "challenge",
+        guideRef: "birth-death-rates",
+        hints: [
+          "Work out the crude death rate first: 88,000 deaths ÷ 8,000 groups of 1,000 people.",
+          "An RNI of +0.5% requires how many more births than deaths per 1,000 people? (Multiply 0.5 by 10.)",
+        ],
+        strategy: "Show your working",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m6-q19",
+        question:
+          "Which pair of real-world cases **both** highlight limitations of the classic Demographic Transition Model?",
+        options: [
+          "Niger having a high birth rate in Stage 2, and the UK having low birth and death rates in Stage 4",
+          "Japan entering natural decrease in Stage 5, and Bangladesh's birth rate falling in late Stage 3",
+          "Death rates falling in 19th-century Britain, and birth rates falling later in the 20th century",
+          "Singapore continuing to grow through immigration despite a TFR of 0.97, and southern African death rates rising during the 1990s HIV/AIDS epidemic",
+        ],
+        answerIndex: 3,
+        explanation:
+          "The DTM **ignores migration** (challenged by Singapore growing despite 0.97 TFR) and assumes **death rates never climb back up** (challenged by the 1990s HIV/AIDS epidemic in southern Africa). All three other pairs describe countries behaving broadly as the DTM expects — including Britain, whose history the model was built from.",
+        difficulty: "challenge",
+        guideRef: "demographic-transition",
+        hints: [
+          "List the key limitations of the DTM: Eurocentrism, ignoring migration, varying speed, government policy and disease/war.",
+          "Eliminate pairs that actually **fit** the model's normal stages.",
+        ],
+        strategy: "Apply a model to a new place",
+      },
+      {
+        kind: "mcq",
+        id: "population-growth-m6-q20",
+        question:
+          "In 2024, the world's average TFR (about **2.25**) was already close to replacement level (**2.1**), yet UN WPP 2024 projects world population to grow by over **2 billion more** before peaking in the mid-2080s. Why will growth take about 60 more years to stop?",
+        options: [
+          "Population momentum — huge cohorts of young people already alive in youthful regions have not yet reached parenthood, so total births will outnumber deaths for decades",
+          "Global life expectancy is projected to drop sharply after 2030",
+          "Migration from Europe into Africa will add 2 billion people to the global total",
+          "Global replacement-level fertility is 4.2 children per woman rather than 2.1",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Because of **population momentum**, huge generations of children already born in youthful regions (especially sub-Saharan Africa, such as Niger and Nigeria) will reach child-bearing age over the coming decades. Even if each couple has fewer children than their parents did, so many new parents keep global births above global deaths until those large cohorts age. Migration between continents never adds people to the **world** total.",
+        difficulty: "challenge",
+        guideRef: "future-population",
+        hints: [
+          "Even if every couple has about two children, why does a very youthful country still have far more births than deaths?",
+          "Connect the 60-year delay to the large generation of young people already alive today.",
+        ],
         strategy: "Cause → process → effect",
       },
     ],
