@@ -76,7 +76,7 @@ const ZONE_CLUES: Array<{ z: keyof typeof ZONES; clue: string; hard?: boolean }>
   { z: "cbd", clue: "Raffles Place and Marina Bay in Singapore", hard: true },
   { z: "inner", clue: "old, high-density housing built close together near the city centre" },
   { z: "inner", clue: "old factories and warehouses, some now empty or being turned into flats", hard: true },
-  { z: "inner", clue: "the zone just outside the city centre, between the CBD and the suburbs" },
+  { z: "inner", clue: "a position just outside the city centre, between the CBD and the suburbs" },
   { z: "inner", clue: "brownfield sites being redeveloped for new apartments and offices", hard: true },
   { z: "inner", clue: "a mix of older housing and industry, built when workers needed to live within walking distance of factories", hard: true },
   { z: "suburbs", clue: "mainly housing, with gardens or parks, on the outer edge of the built-up area" },
@@ -403,7 +403,7 @@ export const drills: Drill[] = [
         return {
           prompt: `${m.city} is one of the world's megacities (over 10 million people). On which continent is it?`,
           answer: textAnswer(m.continent, m.continent[0]),
-          solution: [`${m.city} is in ${m.country[0]}, which is in **${m.continent[0]}**.`, "Most of the world's megacities are in Asia — and many of the fastest-growing are in lower-income countries in Asia and Africa."],
+          solution: [`${m.city} is in ${m.country[0]} and lies in **${m.continent[0]}**.`, "Most of the world's megacities are in Asia — and many of the fastest-growing are in lower-income countries in Asia and Africa."],
           hint: "Work out the country first, then the continent.",
         };
       }

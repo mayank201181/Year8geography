@@ -43,7 +43,7 @@ export const extras: TopicExtras = {
       steps: [
         "Walk a 1 km stretch of the park. Mark on your map every breakwater, sea wall, rock slope and patch of planted vegetation you see.",
         "Classify each defence as **hard** or **soft** engineering, and note what it is protecting (path, car park, restaurants, beach).",
-        "Measure the width of the beach at three points: right behind a breakwater, and halfway between two breakwaters. Where is it widest?",
+        "Measure the width of the beach at two kinds of place: right behind a breakwater, and halfway between two breakwaters. Where is it widest?",
         "From the water's edge, drop a leaf into the shallow surf. Time how long it takes to drift 10 m along the shore, and note which way it moves. Speed = 10 ÷ time (m per second).",
         "Write a short PEEL paragraph: are the defences here working, and what might sea-level rise change?",
       ],

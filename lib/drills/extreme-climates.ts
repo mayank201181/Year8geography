@@ -657,7 +657,7 @@ export const drills: Drill[] = [
         return {
           prompt: `Monthly rainfall for ${kindLabel[kind]}:\n\n${table}\n\nCalculate the total annual rainfall in mm.${tier === 1 ? " Then decide: is it under the 250 mm desert threshold?" : ""}`,
           answer: { type: "number", value: total },
-          solution: [`Add all 12 months: ${rain.join(" + ")} = **${big(total)} mm**.`, total < 250 ? "That's under 250 mm a year — desert conditions." : "That's over 250 mm a year — not a desert by rainfall."],
+          solution: [`Add all 12 months: ${rain.join(" + ")} = **${big(total)} mm**.`, total < 250 ? "That's under 250 mm a year — desert conditions." : "That's 250 mm or more a year — not a desert by rainfall."],
           hint: "Add the months in pairs or groups of three to avoid slips.",
         };
       }

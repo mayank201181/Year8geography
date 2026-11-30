@@ -35,7 +35,7 @@ export const extras: TopicExtras = {
       steps: [
         "Decide that each person needs 10 beans to live well. Put out 2 cups and share the 100 beans. Are any resources unused because there are too few 'workers' to use them? (Rule: each cup can only collect up to 30 beans.)",
         "Add cups one at a time, sharing the beans each time. Record beans per person.",
-        "Find the number of cups where every bean is used and each cup has at least 10 — that is your optimum population.",
+        "Find the smallest number of cups where every bean is used (4 cups, 25 beans each) — that is your optimum population: nothing is wasted and each person has the biggest possible share.",
         "Keep adding cups until each one gets fewer than 10 beans — the area is now over-populated.",
         "Now add 'technology': double the beans to 200. What happens to the optimum population?",
       ],

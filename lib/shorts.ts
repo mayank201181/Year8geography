@@ -7075,7 +7075,7 @@ export const SHORTS: ShortClip[] = [
     "episodeTitle": "Go-Slow, Go Lagos",
     "index": 4,
     "totalInTopic": 7,
-    "title": "Lagos — 3 Quick-Fire Exam Challenges",
+    "title": "Problems Of Rapid Growth",
     "summary": "GO-SLOW: traffic · 3 main bridges · INFORMAL ECONOMY: not registered/taxed · ✔ jobs, enterprise ✘ no security, no tax",
     "startSec": 193.5,
     "endSec": 292.75,

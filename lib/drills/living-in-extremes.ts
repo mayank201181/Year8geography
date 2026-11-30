@@ -236,7 +236,7 @@ export const drills: Drill[] = [
           `${num(max)} − ${min < 0 ? `(${num(min)})` : num(min)} = ${num(range)} °C.`,
           tier === 1 || pl.p.includes("Sahara") || pl.p.includes("Gobi") || pl.p.includes("Atacama")
             ? "Deserts have big daily ranges because clear skies and dry air let heat escape quickly at night."
-            : "Even in 'summer' these places stay cold — clothing must cope with the whole range.",
+            : "These places stay cold day and night — clothing must cope with the whole range.",
         ],
         hint: "Range = highest − lowest. Think of a number line if one value is negative.",
         traps: traps.length ? traps : undefined,

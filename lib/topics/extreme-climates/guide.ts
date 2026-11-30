@@ -411,7 +411,7 @@ export const guide: TopicGuide = {
       { topic: "Reading a climate graph", device: "Bars for the rain that falls, a line for the heat that rolls", explanation: "Rainfall is shown as bars (mm axis); temperature as a line (°C axis). Check which side of the graph each axis is on." },
     ],
     realWorld: [
-      { title: "Gardens by the Bay's Cloud Forest, Singapore", detail: "The Cloud Forest dome recreates the cool, misty conditions of tropical mountains at roughly 1,000–3,500 m — a mountain climate kept at sea level by chilling the air. It shows how the lapse rate changes what can grow.", emoji: "🌿" },
+      { title: "Gardens by the Bay's Cloud Forest, Singapore", detail: "The Cloud Forest dome recreates the cool, misty conditions of tropical mountains at roughly 1,000–3,000 m — a mountain climate kept at sea level by chilling the air. It shows how the lapse rate changes what can grow.", emoji: "🌿" },
       { title: "From Bukit Timah to Kinabalu", detail: "Singapore's highest point, Bukit Timah Hill (about 164 m), is only about 1 °C cooler than the coast. Climb Mount Kinabalu in Sabah (about 4,095 m) and the summit can be close to freezing at dawn — the lapse rate at work in our own region.", emoji: "⛰️" },
       { title: "Telescopes in the Atacama", detail: "The ALMA observatory sits at about 5,000 m on a plateau in Chile's Atacama Desert. The high, dry, cloud-free air means there is very little water vapour between the telescopes and the stars.", emoji: "🔭" },
       { title: "Ice cores: Antarctica's climate diary", detail: "Ice drilled at Dome C in Antarctica contains air bubbles from about 800,000 years ago, showing how carbon dioxide and temperature rose and fell together through the ice ages.", emoji: "🧊" },

@@ -35,7 +35,7 @@ export const extras: TopicExtras = {
         "Label the boxes 1 to 10. Each box is one 'doubling time' — say 35 years for a population growing at 2% a year.",
         "Put 1 lentil in box 1, 2 in box 2, 4 in box 3, and keep doubling.",
         "Time how long it takes to count out each box. When does counting start to feel impossible?",
-        "Box 10 needs 512 lentils. Estimate how many years have passed (10 doublings × 35 years).",
+        "Box 10 needs 512 lentils. Estimate how many years have passed (box 1 to box 10 is 9 doublings × 35 years = 315 years).",
         "Now halve the growth rate to 1% (doubling time about 70 years). How many boxes would you fill in the same number of years?",
       ],
       maths:

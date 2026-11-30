@@ -167,7 +167,7 @@ const SG: Fact[] = [
   { q: "The rating scheme that scores Singapore's buildings on energy, water and environmental performance.", a: ["green mark", "bca green mark"], lvl: 3, why: "It is run by the Building and Construction Authority (BCA)." },
   { q: "The reservoir in western Singapore covered by a large floating solar farm that opened in 2021.", a: ["tengeh reservoir", "tengeh"], lvl: 3, why: "Floating panels use water space in a land-scarce country (don't mix it up with Tengah, the forest town)." },
   { q: "The tunnel system that carries Singapore's used water by gravity to large water reclamation plants.", a: ["deep tunnel sewerage system", "dtss", "deep tunnel"], lvl: 3, why: "It frees up land and feeds the NEWater plants." },
-  { q: "Singapore's target for household water use per person per day by 2030, in litres.", a: ["130", "130 litres", "130 l"], lvl: 3, why: "Use was about 140 litres a day in the early 2020s, so households need to save around 10 litres each." },
+  { q: "Singapore's target for household water use per person per day by 2030, in litres.", a: ["130", "130 litres", "130 l"], lvl: 3, why: "Use was about 141 litres a day in 2023, so households need to save around 10 litres each." },
 ];
 
 // ---------------------------------------------------------------------------

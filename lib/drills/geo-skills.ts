@@ -664,7 +664,7 @@ export const drills: Drill[] = [
         ],
         none: [
           { x: "Country area (thousand km²)", y: "Mean July temperature (°C)", xr: [10, 500], yr: [10, 30] },
-          { x: "House number", y: "Number of pets", xr: [1, 100], yr: [0, 6] },
+          { x: "House number", y: "Number of pets", xr: [1, 100], yr: [0, 12] },
           { x: "Student height (cm)", y: "Minutes spent on homework", xr: [140, 175], yr: [20, 120] },
           { x: "Day of the month", y: "Visitors to a museum", xr: [1, 30], yr: [100, 900] },
         ],

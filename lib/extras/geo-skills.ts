@@ -4,7 +4,7 @@ export const extras: TopicExtras = {
   hook: "Singapore sits only about 140 km north of the Equator. With just two numbers (about 1° N, 104° E) you can point to it on any globe in the world. How do two numbers do that?",
 
   didYouKnow: [
-    "The Prime Meridian runs through Greenwich in London because 25 countries agreed it at the International Meridian Conference in Washington DC in 1884. The 0° line used by GPS today actually lies about 100 metres east of the famous brass strip at Greenwich.",
+    "The Prime Meridian runs through Greenwich in London because delegates from 25 countries voted for it (22 in favour) at the International Meridian Conference in Washington DC in 1884. The 0° line used by GPS today actually lies about 100 metres east of the famous brass strip at Greenwich.",
     "One degree of latitude is always about 111 km, but one degree of longitude shrinks as you head towards the poles: about 111 km at the Equator, about 56 km at 60° N, and zero at the poles where all the meridians meet.",
     "Great Britain's Ordnance Survey began in 1791. It is called 'Ordnance' because it started as part of the Board of Ordnance, which looked after the army's weapons and equipment.",
     "Singapore's highest natural point, Bukit Timah Hill, is only about 163 m above sea level — on a 1:25 000 map with 5 m contours that is about 32 contour lines from the coast to the summit.",
@@ -46,17 +46,17 @@ export const extras: TopicExtras = {
       svg: `<svg viewBox="0 0 480 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A rectangular world grid showing the Equator, the tropics, the polar circles and the Prime Meridian, with Singapore, London and Sydney plotted">
 <rect x="0" y="0" width="480" height="280" fill="#ffffff"/>
 <rect x="20" y="20" width="440" height="220" fill="#bae6fd" stroke="#334155"/>
-<line x1="20" y1="38.7" x2="460" y2="38.7" stroke="#334155" stroke-dasharray="5 4"/>
+<line x1="20" y1="48.7" x2="460" y2="48.7" stroke="#334155" stroke-dasharray="5 4"/>
 <line x1="20" y1="101.3" x2="460" y2="101.3" stroke="#b45309" stroke-dasharray="5 4"/>
 <line x1="20" y1="130" x2="460" y2="130" stroke="#dc2626" stroke-width="2"/>
 <line x1="20" y1="158.7" x2="460" y2="158.7" stroke="#b45309" stroke-dasharray="5 4"/>
-<line x1="20" y1="221.3" x2="460" y2="221.3" stroke="#334155" stroke-dasharray="5 4"/>
+<line x1="20" y1="211.3" x2="460" y2="211.3" stroke="#334155" stroke-dasharray="5 4"/>
 <line x1="240" y1="20" x2="240" y2="240" stroke="#15803d" stroke-width="2"/>
-<text x="24" y="35" font-size="11" font-family="sans-serif" fill="#1f2937">Arctic Circle 66.5° N</text>
+<text x="24" y="45" font-size="11" font-family="sans-serif" fill="#1f2937">Arctic Circle 66.5° N</text>
 <text x="24" y="98" font-size="11" font-family="sans-serif" fill="#1f2937">Tropic of Cancer 23.5° N</text>
 <text x="24" y="126" font-size="11" font-family="sans-serif" fill="#dc2626">Equator 0°</text>
 <text x="24" y="155" font-size="11" font-family="sans-serif" fill="#1f2937">Tropic of Capricorn 23.5° S</text>
-<text x="24" y="236" font-size="11" font-family="sans-serif" fill="#1f2937">Antarctic Circle 66.5° S</text>
+<text x="24" y="226" font-size="11" font-family="sans-serif" fill="#1f2937">Antarctic Circle 66.5° S</text>
 <text x="244" y="256" font-size="11" font-family="sans-serif" fill="#15803d">Prime Meridian 0°</text>
 <text x="20" y="256" font-size="11" font-family="sans-serif" fill="#334155">180° W</text>
 <text x="460" y="256" font-size="11" text-anchor="end" font-family="sans-serif" fill="#334155">180° E</text>

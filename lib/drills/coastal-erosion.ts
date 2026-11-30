@@ -208,7 +208,7 @@ const WEM_BANK: Fact<WEM>[] = [
 ];
 const WEM_INFO: Record<WEM, { accept: string[]; feedback: string; why: string }> = {
   weathering: { accept: ["weathering"], feedback: "Weathering breaks rock down IN PLACE — nothing is moved away. Look for whether the material moves.", why: "The rock is broken down where it is, by the weather, plants or animals, with no movement — **weathering**." },
-  erosion: { accept: ["erosion"], feedback: "Erosion needs a moving force — here the waves wear the rock away and remove it.", why: "A moving force (the waves) wears the rock away and removes it — **erosion**." },
+  erosion: { accept: ["erosion"], feedback: "Erosion needs a moving force, such as the waves, that wears the rock away AND removes it. Check whether that is what happens here.", why: "A moving force (the waves) wears the rock away and removes it — **erosion**." },
   mass: { accept: ["mass movement", "mass wasting"], feedback: "Mass movement is material moving DOWNHILL under gravity — rockfall, slumping, sliding.", why: "Material moves down the cliff under gravity — **mass movement**." },
 };
 
