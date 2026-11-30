@@ -598,7 +598,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Recovery after a few calm years shows the reef is **resilient**, but fast-growing corals are also the ones most easily killed by heat, and mass bleaching struck again in 2024. One good year does not cancel a long-term warming trend. The claim that the reef has not bleached since 2016 is false — there were mass bleaching events in 2017, 2020, 2022 and 2024.",
+          "Recovery after a few calm years shows the reef is **resilient**, but fast-growing corals are also the ones most easily killed by heat, and mass bleaching struck again in 2024. One good year does not cancel a long-term warming trend. The claim that the reef has not bleached since 2016 is false — there were mass bleaching events in 2017, 2020, 2022, 2024 and 2025.",
         difficulty: "challenge",
         guideRef: "evaluating-management",
         hints: ["Does one good year tell you about the long-term trend?", "What happened in 2024?", "Which corals grow fastest — and which bleach most easily?"],
@@ -1296,7 +1296,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "protecting-reefs-m4-q16",
         question:
-          "Fast-growing corals often need around **ten years** to recover after severe bleaching. Mass bleaching struck the Great Barrier Reef in **2016, 2017, 2020, 2022 and 2024**. What was the **mean gap** in years between these five events, and what does it imply?",
+          "Fast-growing corals often need around **ten years** to recover after severe bleaching. Between 2016 and 2024, mass bleaching struck the Great Barrier Reef in **2016, 2017, 2020, 2022 and 2024**. What was the **mean gap** in years between these five events, and what does it imply?",
         options: [
           "1.6 years — long enough for slow-growing corals to recover fully",
           "2 years — far too short for even fast-growing corals to recover before the next heatwave hits",
@@ -1817,7 +1817,7 @@ export const mcqPapers: Paper[] = [
         options: ["1998", "2017", "2022", "2009"],
         answerIndex: 3,
         explanation:
-          "Mass bleaching struck the Great Barrier Reef in **1998, 2002, 2016, 2017, 2020, 2022 and 2024** — there was a 14-year gap between 2002 and 2016, so **2009** was not a mass bleaching year. Guessing 2017 or 2022 misses how frequent bleaching became after 2016.",
+          "Mass bleaching struck the Great Barrier Reef in **1998, 2002, 2016, 2017, 2020, 2022, 2024 and 2025** — there was a 14-year gap between 2002 and 2016, so **2009** was not a mass bleaching year. Guessing 2017 or 2022 misses how frequent bleaching became after 2016.",
         difficulty: "warmup",
         guideRef: "evaluating-management",
         hints: ["Remember there was a long 14-year gap between 2002 and 2016 before bleaching became almost every year or two."],

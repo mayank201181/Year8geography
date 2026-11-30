@@ -429,6 +429,16 @@ export const drills: Drill[] = [
       const young = m[0] + f[0] + m[1] + f[1];
       const old = m[6] + f[6] + m[7] + f[7];
       const diff = Math.abs(young - old);
+      if (young === old) {
+        // Tie: a "how much bigger" question would have the answer 0, so ask for the under-20 share instead.
+        return {
+          prompt: `Use the population pyramid of ${place}. What percentage of the whole population is under 20 (0–19)?`,
+          answer: { type: "number", value: young },
+          solution: [`Add four bars: ${BANDS[0]} (${m[0]} + ${f[0]}) and ${BANDS[1]} (${m[1]} + ${f[1]}).`, `= **${young}%**.`],
+          hint: "Two age groups × two sexes = four bars to add.",
+          diagram,
+        };
+      }
       const bigger = young >= old ? "under 20" : "aged 60 and over";
       return {
         prompt: `Use the population pyramid of ${place}. How many percentage points bigger is the share of people ${bigger} than the share ${young >= old ? "aged 60 and over" : "under 20"}?`,
@@ -618,7 +628,7 @@ export const drills: Drill[] = [
           `Working age = 100 − ${y} − ${o} = ${w}%.`,
           `Dependents = ${y} + ${o} = ${y + o}%.`,
           `Ratio = {{${y + o}/${w}}} × 100 ${Number.isInteger(exact) ? "=" : `= ${num(roundTo(exact, 2))} ≈`} **${num(ans)}**.`,
-          y > o ? "Mostly young dependents — a youthful population needing schools and jobs." : "Mostly elderly dependents — an ageing population needing pensions and healthcare.",
+          y === o ? "Young and elderly dependents are equal shares here — both schools and elderly care are needed." : y > o ? "Mostly young dependents — a youthful population needing schools and jobs." : "Mostly elderly dependents — an ageing population needing pensions and healthcare.",
         ],
         hint: "First find the working-age percentage: everything that is not 0–14 or 65+.",
         traps: Math.abs(wrongTotal - ans) > 0.5 ? [{ spec: { type: "number", value: wrongTotal }, feedback: `${y + o}% is the share of dependents in the whole population. Divide by the working-age share (${w}%), not by 100.` }] : undefined,

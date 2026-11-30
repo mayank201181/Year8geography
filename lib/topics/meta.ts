@@ -207,7 +207,7 @@ export const TOPIC_META: TopicMeta[] = [
       { id: "what-are-reefs", heading: "What is a coral reef?", covers: "Coral polyps, zooxanthellae (symbiotic algae), calcium carbonate skeletons, fringing reefs, barrier reefs and atolls." },
       { id: "where-reefs-grow", heading: "Where coral reefs grow", covers: "Conditions: warm (about 18–29 °C), shallow, clear, salty, sunlit water; distribution roughly 30°N–30°S, the Coral Triangle, Singapore's reefs." },
       { id: "value-of-reefs", heading: "Why reefs matter", covers: "Biodiversity (about a quarter of marine species on under 1% of the sea floor), food webs, coastal protection, tourism, fishing, medicine." },
-      { id: "coral-bleaching", heading: "Coral bleaching & climate change", covers: "Marine heatwaves, polyps expelling algae, recovery vs death, mass bleaching events on the Great Barrier Reef (2016, 2017, 2020, 2022, 2024), ocean acidification." },
+      { id: "coral-bleaching", heading: "Coral bleaching & climate change", covers: "Marine heatwaves, polyps expelling algae, recovery vs death, mass bleaching events on the Great Barrier Reef (2016, 2017, 2020, 2022, 2024, 2025), ocean acidification." },
       { id: "local-threats", heading: "Local threats", covers: "Overfishing and blast fishing, sediment and farm run-off, sewage, crown-of-thorns starfish outbreaks, careless tourism, coastal development and land reclamation; natural vs human threats." },
     ],
   },

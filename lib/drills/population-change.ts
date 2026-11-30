@@ -616,12 +616,12 @@ export const drills: Drill[] = [
       const steps = [`Natural change = ${br} − ${dr} = ${num(nat)} per 1,000`, `Net migration = ${num(mig)} per 1,000`];
       const kind = tier === 1 ? "which" : tier === 2 ? rng.pick(["which", "which", "total"]) : rng.pick(["which", "total", "pct"]);
       if (kind === "which" || total === 0) {
-        const NAT = ["natural change", "natural increase", "natural decrease", "natural", "births and deaths", "natural population change"];
+        const NAT = ["natural change", nat > 0 ? "natural increase" : "natural decrease", "natural", "births and deaths", "natural population change"];
         const MIG = ["net migration", "migration", mig > 0 ? "immigration" : "emigration"];
         return {
           prompt: `${table}\n\nWhich component had the **bigger effect** on Country ${letter}'s population this year (in either direction): **natural change** or **net migration**?`,
           answer: { type: "text", accept: natBigger ? NAT : MIG, display: natBigger ? "natural change" : "net migration" },
-          solution: [...steps, `Compare sizes, ignoring the sign: ${Math.abs(nat)} vs ${Math.abs(mig)} → **${natBigger ? "natural change" : "net migration"}** mattered more.`, natBigger ? "Typical of a youthful country with high birth rates (e.g. Niger)." : mig > 0 ? "Typical of a low-fertility country that relies on immigration (e.g. Singapore)." : "Emigration is the bigger force — the country is losing people to other countries."],
+          solution: [...steps, `Compare sizes, ignoring the sign: ${Math.abs(nat)} vs ${Math.abs(mig)} → **${natBigger ? "natural change" : "net migration"}** mattered more.`, natBigger ? (nat < 0 ? "Deaths outnumber births, so natural decrease is the bigger force — as in an ageing country such as Japan." : br >= 28 ? "Typical of a youthful country with high birth rates (e.g. Niger)." : "Births outnumber deaths by more than migration adds or removes, so natural increase is the bigger force.") : mig > 0 ? (br <= 12 ? "Typical of a low-fertility country that relies on immigration (e.g. Singapore)." : "Immigration is the bigger force — more people arrive than are added by births minus deaths.") : "Emigration is the bigger force — the country is losing people to other countries."],
           hint: "Work out natural change (BR − DR), then compare its size with the net migration rate.",
           traps: [{ spec: { type: "text", accept: natBigger ? MIG : NAT }, feedback: `Compare the sizes: natural change is ${num(nat)} and net migration is ${num(mig)} per 1,000.` }],
         };

@@ -64,7 +64,7 @@ const GBR_FACTS: Fact[] = [
   { d: 3, q: ["Since 2004, roughly what percentage of the Marine Park has been in green (no-take) zones?", "About what percentage of the Marine Park became no-take green zones in the 2004 rezoning?"], answer: { type: "number", value: 33, tolerance: 1 }, why: "The 2004 rezoning raised green zones to about **33%** (one-third) of the Marine Park.", hint: "It is about one-third.", traps: [{ spec: { type: "number" as const, value: 5 }, feedback: "About 5% was the old figure before 2004 — the rezoning raised it a lot." }] },
   { d: 3, q: ["In which year did the big rezoning of the Marine Park raise green zones to about one-third?", "The Marine Park's Zoning Plan that greatly expanded green zones came into force in which year?"], answer: year(2004), why: "The **2004** Zoning Plan raised no-take green zones to about 33%.", hint: "Early 2000s." },
   { d: 3, q: ["Name the long-term plan (to 2050) agreed by the Australian and Queensland governments to protect the reef.", "What is the name of the joint government plan for the reef's long-term sustainability?"], answer: text("Reef 2050 Plan", "Reef 2050", "Reef 2050 Long-Term Sustainability Plan", "Reef 2050 Long Term Sustainability Plan"), why: "The **Reef 2050 Plan** (Long-Term Sustainability Plan) sets targets for water quality, biodiversity and more.", hint: "It is named after its target year." },
-  { d: 3, q: ["In which year did a mass bleaching event first hit the reef in back-to-back years, starting the run 2016, 2017…? (Give the first year.)", "The first of the back-to-back mass bleaching events in the 2010s happened in which year?"], answer: year(2016), why: "Mass bleaching hit in **2016** and again in 2017 — the first back-to-back events — then 2020, 2022 and 2024.", hint: "Mid-2010s, a strong El Niño year." },
+  { d: 3, q: ["In which year did a mass bleaching event first hit the reef in back-to-back years, starting the run 2016, 2017…? (Give the first year.)", "The first of the back-to-back mass bleaching events in the 2010s happened in which year?"], answer: year(2016), why: "Mass bleaching hit in **2016** and again in 2017 — the first back-to-back events — then 2020, 2022, 2024 and 2025.", hint: "Mid-2010s, a strong El Niño year." },
 ];
 
 // ---------------------------------------------------------------------------
@@ -136,7 +136,7 @@ const GLOBAL = ["rising average sea temperatures", "ocean acidification from abs
 // ---------------------------------------------------------------------------
 const EVIDENCE: Array<{ e: string; works: boolean; why: string }> = [
   { e: "Coral trout numbers are higher inside green zones than in nearby fished zones.", works: true, why: "More fish where fishing is banned shows no-take zones help stocks recover." },
-  { e: "Mass bleaching hit the reef in 2016, 2017, 2020, 2022 and 2024.", works: false, why: "Repeated bleaching shows local management cannot stop global warming." },
+  { e: "Mass bleaching hit the reef in 2016, 2017, 2020, 2022, 2024 and 2025.", works: false, why: "Repeated bleaching shows local management cannot stop global warming." },
   { e: "Crown-of-thorns culling has protected coral cover on high-value tourist reefs.", works: true, why: "Local culling helps where divers can reach — it supports success at small scales." },
   { e: "UNESCO has repeatedly considered listing the reef as World Heritage 'in danger'.", works: false, why: "International concern suggests protection is not yet enough." },
   { e: "Water-quality targets for nutrient and sediment run-off from farms have mostly been missed.", works: false, why: "Missed targets mean the local threat of run-off is still not under control." },
@@ -416,7 +416,7 @@ export const drills: Drill[] = [
         a = tier === 1 ? rng.int(2, 9) * 10 : rng.int(20, 120);
         b = tier === 1 ? a * 2 : rng.int(a + 5, a * 2 + 20);
       } else if (tier === 1) {
-        a = rng.pick([20, 40, 60, 80]);
+        a = rng.pick([20, 40, 60]);
         b = a + (a * rng.pick([-50, -25, -20, -10, 10, 20, 25, 50])) / 100;
       } else {
         a = rng.int(10, 45);

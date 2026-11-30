@@ -595,7 +595,7 @@ export const mcqPapers: Paper[] = [
           "The gaps were 1, 3, 2, 2 and 1 years, much shorter than the decade or so a damaged reef needs, so each heatwave struck before the coral had recovered and the losses built up. The same six events spread over 50 years would leave time to recover in between, so timing matters, not just the number. Some corals may become slightly more heat-tolerant, but nowhere near fast enough to cancel out repeated heatwaves, and bleached coral does not stay white for ever: it either regains its algae or dies.",
         difficulty: "challenge",
         guideRef: "coral-bleaching",
-        hints: ["Work out the gaps between the years.", "Compare the gaps with the recovery time given in the question.", "Would the same five events do the same damage if they were ten years apart?"],
+        hints: ["Work out the gaps between the years.", "Compare the gaps with the recovery time given in the question.", "Would the same six events do the same damage if they were ten years apart?"],
         strategy: "Use figures from the source",
       },
       {
