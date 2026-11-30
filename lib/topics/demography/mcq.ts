@@ -1201,7 +1201,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Check the frequencies first: 9 + 7 + 6 + 4 + 2 = 28 students, so nobody was left out! When several exact decimals (like 32.142…, 21.428…, 14.285…, 7.142…) are rounded down to 1 decimal place, their sum can land at 99.9% (or 100.1%). Assuming a student was missed without checking the frequency total is a common trap.",
+          "Check the frequencies first: 9 + 7 + 6 + 4 + 2 = 28 students, so nobody was left out! When several exact decimals (like 32.142…, 21.428…, 7.142…) are rounded down to 1 decimal place, their sum can land at 99.9% (or 100.1%). Assuming a student was missed without checking the frequency total is a common trap.",
         difficulty: "core",
         guideRef: "class-census",
         hints: ["9/28 = 32.142…%, 6/28 = 21.428…%, 2/28 = 7.142…%.", "What happens when several numbers all round slightly downwards?"],
