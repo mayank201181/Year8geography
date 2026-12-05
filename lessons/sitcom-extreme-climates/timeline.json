@@ -1,0 +1,598 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Extreme Environments & Their Climates",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 68.521,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.875,
+     "cap": "Room G3, East Coast International School, Singapore. Year 8 is packing for an extreme-environments trip.",
+     "who": "narr"
+    },
+    {
+     "id": "pack",
+     "start": 8.175,
+     "end": 14.233,
+     "cap": "**Monsoon:** Ready! Sunblock for the Sahara, goggles for the Alps, and a giant umbrella for **Antarctica**!",
+     "who": "monsoon"
+    },
+    {
+     "id": "desert",
+     "start": 14.533,
+     "end": 27.568,
+     "cap": "**Atlas:** Drop the umbrella! **Antarctica** spans **14 million km²** with **zero** residents — Singapore is under **750 km²** with **6 million** people — and Antarctica IS a desert!",
+     "who": "atlas"
+    },
+    {
+     "id": "kili",
+     "start": 27.868,
+     "end": 37.489,
+     "cap": "**Maya:** Wait till Monsoon hears **Mount Kilimanjaro** sits **340 km** from the Equator, yet wears ice at **5,900 m**!",
+     "who": "maya"
+    },
+    {
+     "id": "scale",
+     "start": 37.789,
+     "end": 47.859,
+     "cap": "**Compass:** EMERGENCY! Someone compared Singapore and Sahara **climate graphs** without checking the rainfall scale — **350 mm** versus **10 mm**!",
+     "who": "compass"
+    },
+    {
+     "id": "controls",
+     "start": 48.159,
+     "end": 55.135,
+     "cap": "**Maya:** Relax! Four controls shape every climate: **latitude**, **altitude**, **rising and sinking air**, and **distance from the sea**.",
+     "who": "maya"
+    },
+    {
+     "id": "lim",
+     "start": 55.435,
+     "end": 61.067,
+     "cap": "**Mr Lim:** Spot on. Today: **hot deserts**, **polar ice**, **high mountains**, and **climate graphs**.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "title",
+     "start": 61.367,
+     "end": 66.721,
+     "cap": "**FIELD TRIP PANIC** — Episode 7: Extreme Environments & Their Climates.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "extremes",
+   "title": "What makes an environment extreme?",
+   "short": "Extreme places",
+   "card": true,
+   "start": 68.521,
+   "end": 185.449,
+   "lines": [
+    {
+     "id": "def",
+     "start": 70.321,
+     "end": 83.164,
+     "cap": "**Mr Lim:** An **extreme environment** pushes heat, cold, dryness, altitude, wind, or darkness to life's limits — survival needs **adaptations** (special traits) or technology.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "types",
+     "start": 83.464,
+     "end": 98.248,
+     "cap": "**Maya:** Three main types: **hot deserts** (under **250 mm/yr**, summers over **40 °C**), **polar** zones (winters far below **−20 °C**, interior under **50 mm**), and cold, thin-air **high mountains** — plus rainforests and volcanoes.",
+     "who": "maya"
+    },
+    {
+     "id": "map",
+     "start": 98.548,
+     "end": 115.039,
+     "cap": "**Atlas:** Use **CLOCC**! Hot deserts sit at **15–30° N and S** (Sahara, Arabian, Atacama, Kalahari, Australian). Polar ice lies beyond **66.5°**. Mountains follow **plate boundaries** (Himalayas, Andes, Alps, Rockies).",
+     "who": "atlas"
+    },
+    {
+     "id": "myth",
+     "start": 115.339,
+     "end": 128.587,
+     "cap": "**Compass:** Rule check! A **desert** means **under 250 mm** of precipitation a year — NOT heat! So **Antarctica** is Earth's largest desert, and deserts cover **a third** of Earth's land!",
+     "who": "compass"
+    },
+    {
+     "id": "pqr1",
+     "start": 128.887,
+     "end": 142.049,
+     "cap": "**Maya:** Spot anomalies! **Place P** (23° N, **20 mm**, 36 °C / 12 °C) is a **hot desert**. **Place Q** (78° S, **25 mm**, −32 °C / −68 °C) is a **polar desert**!",
+     "who": "maya"
+    },
+    {
+     "id": "pqr2",
+     "start": 142.349,
+     "end": 155.64,
+     "cap": "**Mr Lim:** **Place R** sits at **30° N** with **400 mm** rain, yet averages **8 °C** to **−10 °C**! The clue is **4,500 m** high — **high mountain**! Altitude beats latitude.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "latdist",
+     "start": 155.94,
+     "end": 170.703,
+     "cap": "**Compass:** Quick skill! **1° latitude ≈ 111 km**. From **15° N to 30° N** is **15°**: **15 × 111 = 1,665 km** — wide enough for the whole Sahara!",
+     "who": "compass"
+    },
+    {
+     "id": "matter",
+     "start": 171.003,
+     "end": 184.549,
+     "cap": "**Atlas:** Why do they matter? **Science** (**800,000-year** Antarctic ice cores), **resources** (oil, gas, Morocco's **Noor** solar plant), **indigenous** Inuit, Tuareg, and Sherpa peoples, **tourism**, and early **climate** warnings.",
+     "who": "atlas"
+    }
+   ]
+  },
+  {
+   "id": "deserts",
+   "title": "Hot desert climates & Hadley cells",
+   "short": "Hot deserts",
+   "card": true,
+   "start": 185.449,
+   "end": 299.84,
+   "lines": [
+    {
+     "id": "riddle",
+     "start": 187.249,
+     "end": 199.943,
+     "cap": "**Monsoon:** **Singapore** (1° N) and central **Sahara** (25° N) both get strong sun — yet Singapore gets **2,200–2,500 mm/yr** while central Sahara gets **under 25 mm**! Why?!",
+     "who": "monsoon"
+    },
+    {
+     "id": "rise",
+     "start": 200.243,
+     "end": 211.891,
+     "cap": "**Mr Lim:** Watch the air! At the **Equator**, warm moist air **rises**, expands, and cools, so vapour **condenses** into clouds, rainforest rain, and **low pressure**.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "sink",
+     "start": 212.191,
+     "end": 224.436,
+     "cap": "**Maya:** High up, dry air spreads poleward and **sinks** near **30° N/S** — a **Hadley cell**. Sinking air compresses and **warms**, killing clouds! That gives **high pressure**, deserts, and return **trade winds**.",
+     "who": "maya"
+    },
+    {
+     "id": "harc",
+     "start": 224.736,
+     "end": 236.128,
+     "cap": "**Compass:** Remember **HARC**: **H**igh pressure, **A**way from the sea (**continentality** — central Sahara and Australia), **R**ain shadow, and **C**old ocean currents!",
+     "who": "compass"
+    },
+    {
+     "id": "atacama",
+     "start": 236.428,
+     "end": 249.484,
+     "cap": "**Atlas:** In Chile, the **Atacama** stacks Hadley cell, **Andes** rain shadow, and the cold **Humboldt Current** (like Namibia's **Benguela Current**), making fog not rain — **under 1 mm/yr**, and NASA tests Mars rovers there!",
+     "who": "atlas"
+    },
+    {
+     "id": "diurnal",
+     "start": 249.784,
+     "end": 264.781,
+     "cap": "**Monsoon:** Clear skies give a huge **diurnal (daily) temperature range**! Summer days top **40 °C**, winter nights near freezing: **39 °C** at 3 p.m. to **14 °C** at 5 a.m. is a **25 °C** drop!",
+     "who": "monsoon"
+    },
+    {
+     "id": "sand",
+     "start": 265.081,
+     "end": 275.3,
+     "cap": "**Atlas:** Myth-buster! The **Sahara** (**9 million km²**, largest hot desert) is mostly **rock and gravel plains**, NOT sand dunes — Arabia holds the vast **Rub' al Khali** sand sea.",
+     "who": "atlas"
+    },
+    {
+     "id": "sahcalc",
+     "start": 275.6,
+     "end": 287.483,
+     "cap": "**Maya:** Central Sahara station: July **36 °C**, January **12 °C** → annual range **36 − 12 = 24 °C**! Total rain across all 12 months? Just **20 mm**!",
+     "who": "maya"
+    },
+    {
+     "id": "peel",
+     "start": 287.783,
+     "end": 298.94,
+     "cap": "**Mr Lim:** For 4 marks, chain it: **15–30° N** → **Hadley air sinks** → **warms** → **no condensation or clouds** → **high pressure** — plus **continentality**!",
+     "who": "mr_lim"
+    }
+   ]
+  },
+  {
+   "id": "polar",
+   "title": "Polar climates: the three As",
+   "short": "Polar climates",
+   "card": true,
+   "start": 299.84,
+   "end": 414.743,
+   "lines": [
+    {
+     "id": "tromso",
+     "start": 301.64,
+     "end": 312.371,
+     "cap": "**Maya:** Riddle! In late June, **Tromsø**, Norway (70° N) gets **24 hours** of sun yet hits **12–15 °C**, while **Singapore** gets **12 hours** and hits **31 °C**! How?!",
+     "who": "maya"
+    },
+    {
+     "id": "distmyth",
+     "start": 312.671,
+     "end": 319.177,
+     "cap": "**Atlas:** Smash the myth! Poles aren't cold from distance — Earth is actually **closest** to the Sun in early **January**, northern winter!",
+     "who": "atlas"
+    },
+    {
+     "id": "angle",
+     "start": 319.477,
+     "end": 334.773,
+     "cap": "**Mr Lim:** The **three As**! First: low sun **Angle** — like tilting a torch! Equinox noon angle is **90° − latitude**: Singapore **89°**, **Svalbard** (78° N) **12°**, spread **5×** wider!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "atmo",
+     "start": 335.073,
+     "end": 345.079,
+     "cap": "**Compass:** Second A: more **Atmosphere** — slanting rays cross a **longer path**. Third A: high **Albedo** — the share of sunlight a surface **reflects**!",
+     "who": "compass"
+    },
+    {
+     "id": "albedo",
+     "start": 345.379,
+     "end": 356.941,
+     "cap": "**Maya:** Fresh snow reflects **80–90%**; dark ocean **under 10%**. Ice stays cold — a **positive feedback loop**! Melting Arctic ice exposes dark ocean, speeding up warming!",
+     "who": "maya"
+    },
+    {
+     "id": "tilt",
+     "start": 357.241,
+     "end": 368.143,
+     "cap": "**Atlas:** Earth's **23.5°** tilt gives 24-hour **polar day** (midnight sun) and **polar night** inside **66.5°** — roughly six months light and six months dark at the poles!",
+     "who": "atlas"
+    },
+    {
+     "id": "poldes",
+     "start": 368.443,
+     "end": 379.131,
+     "cap": "**Monsoon:** Cold air holds tiny moisture, plus **high pressure** caps the ice — Antarctica's interior gets **under 50 mm/yr**! Even I can't rain there!",
+     "who": "monsoon"
+    },
+    {
+     "id": "negrange",
+     "start": 379.431,
+     "end": 397.905,
+     "cap": "**Mr Lim:** Watch negatives! Coastal Antarctica: warmest **Jan (−3 °C)** (Southern Hemisphere summer!), coldest **Jul–Aug (−26 °C)**. Range: **−3 − (−26) = 23 °C**! Total: **170 mm** — polar desert!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "arcticvs",
+     "start": 398.205,
+     "end": 413.843,
+     "cap": "**Maya:** **Arctic** = sea-level frozen **ocean** ringed by land (**~4 million** people, **Inuit** & **Sámi**). **Antarctica** = high **continent** (ice over **4 km**), zero residents, **−89.2 °C** at **Vostok** (1983)!",
+     "who": "maya"
+    }
+   ]
+  },
+  {
+   "id": "mountains",
+   "title": "Mountain climates & rain shadows",
+   "short": "Mountain climates",
+   "card": true,
+   "start": 414.743,
+   "end": 540.099,
+   "lines": [
+    {
+     "id": "kili",
+     "start": 416.543,
+     "end": 428.084,
+     "cap": "**Atlas:** How does **Kilimanjaro** keep ice **340 km** from the Equator? Climbing **4,900 m** from **25 °C** plains (1,000 m) to **5,900 m** cools air by about **32 °C**!",
+     "who": "atlas"
+    },
+    {
+     "id": "why",
+     "start": 428.384,
+     "end": 438.773,
+     "cap": "**Mr Lim:** Mountaintops aren't warmer 'closer to the Sun'! Air warms from the **ground below** — higher up, rising air **expands and cools** while thin air holds less heat.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "lapse",
+     "start": 439.073,
+     "end": 451.489,
+     "cap": "**Maya:** That's the **lapse rate**: **6.5 °C colder per 1,000 m**! Formula: **height diff (m) ÷ 1,000 × 6.5** — **28 °C** at sea level falls to **2 °C** at **4,000 m**!",
+     "who": "maya"
+    },
+    {
+     "id": "nepal",
+     "start": 451.789,
+     "end": 468.024,
+     "cap": "**Compass:** Nepal trek! Ravi climbs from **1,400 m** (**20 °C**) to **5,400 m** (**4 km** up). Cooling: **4 × 6.5 = 26 °C** → **20 − 26 = −6 °C**!",
+     "who": "compass"
+    },
+    {
+     "id": "local",
+     "start": 468.324,
+     "end": 482.852,
+     "cap": "**Maya:** Locally, **Bukit Timah Hill** (**164 m**) is barely **1 °C** cooler, Sabah's **Kinabalu** (**4,095 m**) nears freezing at dawn, and **Cloud Forest** mimics **1,000–3,000 m** mountains!",
+     "who": "maya"
+    },
+    {
+     "id": "thin",
+     "start": 483.152,
+     "end": 499.685,
+     "cap": "**Monsoon:** **Air pressure** drops too! At **5,500 m** (near Base Camp, **5,400 m**) it's **half** sea level; on **Everest (8,849 m)** **one-third**! Less oxygen, and **UV rises 10% per 1,000 m**!",
+     "who": "monsoon"
+    },
+    {
+     "id": "relief",
+     "start": 499.985,
+     "end": 513.191,
+     "cap": "**Mr Lim:** Moist wind rises up the **windward** slope, cools, and condenses into **relief (orographic) rainfall**. Crossing the peak, dry air sinks down the **leeward** side into a **rain shadow**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "hima",
+     "start": 513.491,
+     "end": 525.629,
+     "cap": "**Atlas:** The **Himalayas** drench India's **Khasi Hills** (**11,000–12,000 mm/yr**) while **Leh** in Ladakh's rain shadow gets **~100 mm**! The **Andes** soak southern Chile yet leave **Patagonia** dry!",
+     "who": "atlas"
+    },
+    {
+     "id": "aspect",
+     "start": 525.929,
+     "end": 539.199,
+     "cap": "**Compass:** Finally, **aspect** — which way a slope faces! In the northern hemisphere, **south-facing** slopes get sun (Alpine villages and vineyards); north-facing keep snow. Southern hemisphere flips!",
+     "who": "compass"
+    }
+   ]
+  },
+  {
+   "id": "climgraphs",
+   "title": "Reading & comparing climate graphs",
+   "short": "Climate graphs",
+   "card": true,
+   "start": 540.099,
+   "end": 653.976,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 541.899,
+     "end": 555.659,
+     "cap": "**Mr Lim:** A **climate graph** shows 30-year averages (**climate normal**). **Bars** = monthly **rainfall (mm)**; **line** = **temperature (°C)**, plotted in the **middle** of each month!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "scale",
+     "start": 555.959,
+     "end": 569.42,
+     "cap": "**Compass:** CHECK BOTH AXES! Check mm versus °C, AND the **scale**! Singapore's rain axis hits **350 mm**; Sahara's hits just **10 mm** — zoomed 35 times!",
+     "who": "compass"
+    },
+    {
+     "id": "sgcalc",
+     "start": 569.72,
+     "end": 586.168,
+     "cap": "**Maya:** **Singapore**: total rain **2,235 mm**! Its wettest month is **Dec (320 mm)**, driest **Feb (115 mm)** — a **205 mm** gap. Temp **26.5–28.5 °C**: tiny **2.0 °C** range!",
+     "who": "maya"
+    },
+    {
+     "id": "sahcalc",
+     "start": 586.468,
+     "end": 600.783,
+     "cap": "**Atlas:** **Central Sahara**: total rain **20 mm** (**0 mm** Jun–Jul)! Temp **12 °C** (Jan) to **36 °C** (Jul): range **24 °C**! **Mean temp**: **292 ÷ 12 ≈ 24.3 °C**!",
+     "who": "atlas"
+    },
+    {
+     "id": "tea",
+     "start": 601.083,
+     "end": 618.256,
+     "cap": "**Mr Lim:** Describe graphs with **TEA**: **Trend** (hot all year, wettest Nov–Jan via **Northeast Monsoon**), **Evidence** (**28.5 °C** May–Jun, **320 mm** Dec), **Anomaly** (**115 mm** in Feb)!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "cmp",
+     "start": 618.556,
+     "end": 635.153,
+     "cap": "**Maya:** To **compare**, link **both** places using **whereas**: Singapore gets **2,235 mm** and **2.0 °C** range, **whereas** Sahara gets **20 mm** and **24 °C** — both peak in **December** (320 vs 4 mm)!",
+     "who": "maya"
+    },
+    {
+     "id": "catch",
+     "start": 635.453,
+     "end": 648.616,
+     "cap": "**Monsoon:** Careful! Coastal Antarctica's range (**23 °C**) nearly equals Sahara's (**24 °C**)! Check **actual temps** (below **0 °C** all year!) AND **Dec–Jan** summer = **Southern Hemisphere**!",
+     "who": "monsoon"
+    },
+    {
+     "id": "hook",
+     "start": 648.916,
+     "end": 653.076,
+     "cap": "**Maya:** Remember: **bars for the rain that falls, and a line for the heat that rolls**!",
+     "who": "maya"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 653.976,
+   "end": 724.845,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 655.776,
+     "end": 660.299,
+     "cap": "**Mr Lim:** Before check-in — four memory hooks and six classic exam traps!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "hooks",
+     "start": 660.599,
+     "end": 671.18,
+     "cap": "**Maya:** **Three As** (Angle, Atmosphere, Albedo)! **HARC** (High pressure, Away from the sea, Rain shadow, Cold currents)! **Climb a kilometre, lose six and a half**! **Bars for rain, line for heat**!",
+     "who": "maya"
+    },
+    {
+     "id": "t1",
+     "start": 671.48,
+     "end": 680.675,
+     "cap": "**Compass:** Trap 1: reading bars off the °C axis, ignoring scales, or plotting temperature dots on month **edges** instead of the **middle**!",
+     "who": "compass"
+    },
+    {
+     "id": "t2",
+     "start": 680.975,
+     "end": 690.553,
+     "cap": "**Atlas:** Trap 2: bungling negatives — **−3 − (−26) = 23 °C**, NOT 29 or −29 — or claiming Antarctica isn't a desert!",
+     "who": "atlas"
+    },
+    {
+     "id": "t3",
+     "start": 690.853,
+     "end": 698.917,
+     "cap": "**Monsoon:** Trap 3: saying 'air sinks so it's dry' without steps: **sinks → warms → no condensation → no clouds → high pressure**!",
+     "who": "monsoon"
+    },
+    {
+     "id": "t4",
+     "start": 699.217,
+     "end": 706.279,
+     "cap": "**Maya:** Trap 4: blaming poles or mountains on **distance to the Sun**! Use **Angle, Atmosphere, Albedo** and **lapse rate**!",
+     "who": "maya"
+    },
+    {
+     "id": "t5",
+     "start": 706.579,
+     "end": 715.005,
+     "cap": "**Compass:** Trap 5: multiplying **6.5** by **metres** instead of **kilometres**, or swapping **windward** (wet) and **leeward** (dry)!",
+     "who": "compass"
+    },
+    {
+     "id": "t6",
+     "start": 715.305,
+     "end": 723.945,
+     "cap": "**Mr Lim:** Trap 6: describing a climate graph without figures! Use **TEA** with numbers, **mm**, **°C**, and months.",
+     "who": "mr_lim"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 724.845,
+   "end": 849.985,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 726.645,
+     "end": 732.085,
+     "cap": "**Maya:** Five quick-fire questions! Say each answer out loud before the timer ring finishes.",
+     "who": "maya"
+    },
+    {
+     "id": "q1",
+     "start": 732.385,
+     "end": 735.756,
+     "cap": "**Atlas:** Question 1: Why is **Antarctica** Earth's largest **desert**?",
+     "who": "atlas"
+    },
+    {
+     "id": "a1",
+     "start": 740.056,
+     "end": 746.947,
+     "cap": "**Maya:** Deserts mean **under 250 mm/yr** of precipitation, not heat — Antarctica's interior gets **under 50 mm**!",
+     "who": "maya"
+    },
+    {
+     "id": "q2",
+     "start": 747.247,
+     "end": 753.071,
+     "cap": "**Mr Lim:** Question 2: Explain why **sinking air** at **30° N/S** creates hot deserts.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "a2",
+     "start": 757.371,
+     "end": 765.499,
+     "cap": "**Compass:** Sinking **Hadley cell** air compresses and **warms**, stopping condensation and clouds — giving **high pressure** and clear skies!",
+     "who": "compass"
+    },
+    {
+     "id": "q3",
+     "start": 765.799,
+     "end": 770.428,
+     "cap": "**Monsoon:** Question 3: Name the **three As** that make polar climates cold!",
+     "who": "monsoon"
+    },
+    {
+     "id": "a3",
+     "start": 774.728,
+     "end": 781.0,
+     "cap": "**Atlas:** **Angle** (spread-out sunlight), **Atmosphere** (longer path), and **Albedo** (ice reflects 80–90%)!",
+     "who": "atlas"
+    },
+    {
+     "id": "q4",
+     "start": 781.3,
+     "end": 790.644,
+     "cap": "**Maya:** Question 4: Sea level in Sabah is **30 °C**. Using **6.5 °C per 1,000 m**, estimate **4,000 m** on **Mount Kinabalu**!",
+     "who": "maya"
+    },
+    {
+     "id": "a4",
+     "start": 794.944,
+     "end": 802.901,
+     "cap": "**Mr Lim:** **4 °C**! **4 × 6.5 = 26 °C** cooler → **30 − 26 = 4 °C**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "q5",
+     "start": 803.201,
+     "end": 814.529,
+     "cap": "**Compass:** Question 5: Warmest **−3 °C** (Jan), coldest **−26 °C** (Jul). Find the **annual range**, and say if rainfall uses **bars** or a **line**!",
+     "who": "compass"
+    },
+    {
+     "id": "a5",
+     "start": 818.829,
+     "end": 826.253,
+     "cap": "**Maya:** **23 °C** (**−3 − (−26) = 23 °C**), and rainfall uses **bars**!",
+     "who": "maya"
+    },
+    {
+     "id": "outro",
+     "start": 826.553,
+     "end": 831.545,
+     "cap": "**Mr Lim:** Brilliant work! Now head to **Practise** for the Quick check and climate-graph drills.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "sting1",
+     "start": 831.845,
+     "end": 839.653,
+     "cap": "**Maya:** Updated checklist, Monsoon — thermal jacket for Kilimanjaro, warm layers for Sahara nights, and **NO umbrella** for Antarctica!",
+     "who": "maya"
+    },
+    {
+     "id": "sting2",
+     "start": 839.953,
+     "end": 848.785,
+     "cap": "**Monsoon:** Only **20 mm** in the Sahara AND under **50 mm** in Antarctica?! Fine — I'm taking my raincoat to the **Khasi Hills** instead!",
+     "who": "monsoon"
+    }
+   ]
+  }
+ ],
+ "total": 849.985
+}

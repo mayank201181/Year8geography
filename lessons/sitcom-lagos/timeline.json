@@ -1,0 +1,584 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Lagos: A Growing Megacity",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 60.351,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.067,
+     "cap": "Room G3, East Coast International School, Singapore. Year 8 is mapping Africa's busiest megacity.",
+     "who": "narr"
+    },
+    {
+     "id": "wrong",
+     "start": 8.367,
+     "end": 14.169,
+     "cap": "**Maya:** Monsoon! You stuck the capital-city star on **Lagos** — it isn't Nigeria's capital anymore!",
+     "who": "maya"
+    },
+    {
+     "id": "rain",
+     "start": 14.469,
+     "end": 19.696,
+     "cap": "**Monsoon:** What?! It's Nigeria's biggest city and business engine! I'm raining on that pin!",
+     "who": "monsoon"
+    },
+    {
+     "id": "abuja",
+     "start": 19.996,
+     "end": 25.799,
+     "cap": "**Atlas:** Stop! Nigeria moved its capital to **Abuja**, a planned city in the centre, in **1991**!",
+     "who": "atlas"
+    },
+    {
+     "id": "panic",
+     "start": 26.099,
+     "end": 34.888,
+     "cap": "**Compass:** Bigger panic! Lagos's population says **15 to over 20 million** — uncertain by **five million**, nearly all of Singapore!",
+     "who": "compass"
+    },
+    {
+     "id": "maya",
+     "start": 35.188,
+     "end": 41.375,
+     "cap": "**Maya:** Because there's no recent full census, boundaries vary, and informal settlements are hard to count!",
+     "who": "maya"
+    },
+    {
+     "id": "lim",
+     "start": 41.675,
+     "end": 52.981,
+     "cap": "**Mr Lim:** Spot on. Lagos is a city of extremes — high-rise banks and stilt homes, hit films and traffic jams. Let's explore its growth, challenges, and solutions.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "title",
+     "start": 53.281,
+     "end": 58.551,
+     "cap": "**FIELD TRIP PANIC** — Episode 16: Lagos: A Growing Megacity.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where Lagos is & how it grew",
+   "short": "Location & growth",
+   "card": true,
+   "start": 60.351,
+   "end": 203.819,
+   "lines": [
+    {
+     "id": "clocc",
+     "start": 62.151,
+     "end": 75.121,
+     "cap": "**Atlas:** Using **CLOCC**: Lagos lies in **West Africa** at about **6.5°N** — hot, humid, and rainy — on **south-west Nigeria's** coast beside the **Bight of Benin** in the **Gulf of Guinea**, near Benin.",
+     "who": "atlas"
+    },
+    {
+     "id": "site",
+     "start": 75.421,
+     "end": 88.904,
+     "cap": "**Mr Lim:** Cities grow from **site** — the land they sit on — and **situation** — links to surrounding places. Lagos wraps around **Lagos Lagoon**, across **Lagos Island**, **Ikoyi**, **Victoria Island**, and the mainland.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "harbour",
+     "start": 89.204,
+     "end": 105.204,
+     "cap": "**Compass:** That lagoon gives a **sheltered natural harbour**! Even after Abuja became capital in **1991**, Lagos stayed Nigeria's financial hub — **Apapa**, **Tin Can Island**, and **Lekki Deep Sea Port (2023)**.",
+     "who": "compass"
+    },
+    {
+     "id": "nee",
+     "start": 105.504,
+     "end": 119.883,
+     "cap": "**Maya:** Nigeria has about **220–230 million** people — Africa's largest population — and is an **NEE (newly emerging economy)** shifting from farming to industry and services, with unequal wealth.",
+     "who": "maya"
+    },
+    {
+     "id": "table",
+     "start": 120.183,
+     "end": 141.239,
+     "cap": "**Mr Lim:** Lagos is a **megacity** (over **10 million**), driven by **urbanisation** — more people living in cities. UN estimates jump from **0.3M (1950)** to **1.4M (1970)**, **4.8M (1990)**, **10.4M (2010)**, and **14.4M (2020)**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "tea",
+     "start": 141.539,
+     "end": 154.957,
+     "cap": "**Maya:** By **TEA** (Trend, Evidence, Anomaly), **14.4 ÷ 0.3 = 48 times** bigger! From **2010–2020** it added **4 million** people — about **400,000** each year!",
+     "who": "maya"
+    },
+    {
+     "id": "census",
+     "start": 155.257,
+     "end": 168.313,
+     "cap": "**Atlas:** Why **15 to over 20 million**? The last census was **2006** (**9M** vs Lagos State's **17.5M** claim). Sprawl into **Ogun State**, informal homes, and politics shift counts.",
+     "who": "atlas"
+    },
+    {
+     "id": "density",
+     "start": 168.613,
+     "end": 188.219,
+     "cap": "**Compass:** Across **3,600 km²**, density (population ÷ area) is **4,167 per km²** at **15 million** versus **5,833** at **21 million** — **40% more crowded**, reshaping plans!",
+     "who": "compass"
+    },
+    {
+     "id": "hub",
+     "start": 188.519,
+     "end": 202.919,
+     "cap": "**Maya:** Lagos isn't just problems! It powers **Nollywood** films, **Afrobeats** music, **Balogun** market, and tech start-ups in **Yaba** — where **Paystack (2015)** sold to Stripe (**2020**) for over **US$200 million**!",
+     "who": "maya"
+    }
+   ]
+  },
+  {
+   "id": "pushpull",
+   "title": "Push, pull & natural increase",
+   "short": "Push & pull",
+   "card": true,
+   "start": 203.819,
+   "end": 301.995,
+   "lines": [
+    {
+     "id": "amina",
+     "start": 205.619,
+     "end": 216.541,
+     "cap": "**Maya:** Picture **Amina**, travelling **1,000 km** from a northern farming village to share a crowded Lagos room and sell snacks in traffic. Why? Migrants weigh **push** and **pull** factors.",
+     "who": "maya"
+    },
+    {
+     "id": "def",
+     "start": 216.841,
+     "end": 231.028,
+     "cap": "**Mr Lim:** **Rural–urban migration** means moving from countryside to cities. **Push factors** drive people **away**; **pull factors** attract them **to** Lagos — plus regional migrants via West Africa's **ECOWAS** bloc.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "push",
+     "start": 231.328,
+     "end": 241.952,
+     "cap": "**Monsoon:** Rural push factors spell **PUSH**: **P**overty; **U**nrest (**Boko Haram** since **2009** displaced ~**2 million**); **S**ervices lacking; **H**arsh climate!",
+     "who": "monsoon"
+    },
+    {
+     "id": "climate",
+     "start": 242.252,
+     "end": 254.604,
+     "cap": "**Monsoon:** In the dry northern **Sahel**, drought and **desertification** — land turning barren — ruin crops, while severe river floods in **2012** and **2022** wrecked homes and harvests!",
+     "who": "monsoon"
+    },
+    {
+     "id": "pull",
+     "start": 254.904,
+     "end": 264.973,
+     "cap": "**Atlas:** Lagos's **pull factors**: formal and informal **jobs**; higher wages to send **remittances** — money sent home; schools like the **University of Lagos**; and more hospitals.",
+     "who": "atlas"
+    },
+    {
+     "id": "chain",
+     "start": 265.273,
+     "end": 276.559,
+     "cap": "**Maya:** Relatives already there help newcomers find rooms and jobs — **chain migration**! Add the **bright lights** hope — often **perceived** rather than guaranteed — while cost and distance act as **obstacles**.",
+     "who": "maya"
+    },
+    {
+     "id": "natinc",
+     "start": 276.859,
+     "end": 291.344,
+     "cap": "**Mr Lim:** Young migrants also start families, driving **natural increase** — birth rate minus death rate. Roughly **35** minus **11** gives **24 per 1,000**; divide by **10** for **2.4% a year**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "exam4",
+     "start": 291.644,
+     "end": 301.095,
+     "cap": "**Maya:** For a 4-mark **Explain why Lagos grew** answer, cover push, pull, chain migration, and natural increase — linking cause to growth with **so** or **which means**!",
+     "who": "maya"
+    }
+   ]
+  },
+  {
+   "id": "challenges",
+   "title": "Housing, traffic & waste",
+   "short": "Challenges",
+   "card": true,
+   "start": 301.995,
+   "end": 430.999,
+   "lines": [
+    {
+     "id": "root",
+     "start": 303.795,
+     "end": 317.939,
+     "cap": "**Mr Lim:** Most challenges share one root: **rapid growth outpaces infrastructure**. Remember six linked pressures with **Every Wet Week, Traffic Hurts Families**: **Electricity, Water, Waste, Traffic, Housing, Flooding**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "informal",
+     "start": 318.239,
+     "end": 330.079,
+     "cap": "**Atlas:** Well over half of residents live in **informal settlements** — unplanned homes without secure land rights. **Two-thirds** of **18 million** is **18 ÷ 3 × 2 = about 12 million people**!",
+     "who": "atlas"
+    },
+    {
+     "id": "makoko",
+     "start": 330.379,
+     "end": 344.907,
+     "cap": "**Maya:** Take **Makoko**, a century-old fishing community on wooden stilts over **Lagos Lagoon**, home to tens of thousands — even over **100,000**. Children canoe to school; residents fish, smoke fish, and work timber — hardworking, not idle!",
+     "who": "maya"
+    },
+    {
+     "id": "makokorisk",
+     "start": 345.207,
+     "end": 361.356,
+     "cap": "**Compass:** Homes on stilts sit cheap and close to work, yet there's **no mains sewer**, waste enters the water, and floods threaten. **Makoko** was partly demolished in **July 2012**; **Otodo-Gbame** was cleared in **2016–17**.",
+     "who": "compass"
+    },
+    {
+     "id": "goslow",
+     "start": 361.656,
+     "end": 375.373,
+     "cap": "**Monsoon:** On the roads, cars, minibuses, and **okadas** — motorbike taxis — jam the **go-slow** for hours daily. Only **three main bridges**, including **Third Mainland Bridge**, link the mainland to Lagos Island!",
+     "who": "monsoon"
+    },
+    {
+     "id": "olusosun",
+     "start": 375.673,
+     "end": 390.031,
+     "cap": "**Atlas:** **Olusosun** in **Ojota** is one of Africa's largest dumpsites — about **40 hectares**. Thousands of waste pickers earn income sorting recyclables, yet it produces methane, toxic **leachate** — polluted liquid — and a **2018 fire**.",
+     "who": "atlas"
+    },
+    {
+     "id": "flood",
+     "start": 390.331,
+     "end": 403.963,
+     "cap": "**Monsoon:** Link two challenges for 3 marks! **Cause:** uncollected waste fills drains. **Process:** blocked drains trap heavy rain. **Effect:** low-lying streets and wetland homes **flood**, spreading disease!",
+     "who": "monsoon"
+    },
+    {
+     "id": "util",
+     "start": 404.263,
+     "end": 414.161,
+     "cap": "**Compass:** Few homes get piped water, relying on boreholes or water sellers; frequent power cuts push millions onto noisy, polluting generators.",
+     "who": "compass"
+    },
+    {
+     "id": "econ",
+     "start": 414.461,
+     "end": 430.099,
+     "cap": "**Mr Lim:** Most jobs are in the **informal economy** — legal work like trading, tailoring, or recycling that isn't registered or taxed. **Pro:** flexible jobs for millions. **Con:** low pay, no safety rules, and **no tax** for services!",
+     "who": "mr_lim"
+    }
+   ]
+  },
+  {
+   "id": "transport",
+   "title": "Moving a megacity",
+   "short": "Transport",
+   "card": true,
+   "start": 430.999,
+   "end": 513.216,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 432.799,
+     "end": 440.137,
+     "cap": "**Mr Lim:** Now for solutions! Mass transit tackles the **go-slow** at its root — moving huge crowds without adding cars.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "brt",
+     "start": 440.437,
+     "end": 456.139,
+     "cap": "**Compass:** **BRT (Bus Rapid Transit)** runs buses in dedicated lanes. The first line opened in **2008**, **20 km** from **Mile 12** to **CMS** — faster and cheaper, though queues and crowding remain.",
+     "who": "compass"
+    },
+    {
+     "id": "blue",
+     "start": 456.439,
+     "end": 467.02,
+     "cap": "**Maya:** Next, **Lagos Rail Mass Transit**! Phase 1 of the **Blue Line** (**13 km**, **Marina** to **Mile 2**) opened in **2023**, gliding clear of road jams!",
+     "who": "maya"
+    },
+    {
+     "id": "red",
+     "start": 467.32,
+     "end": 477.219,
+     "cap": "**Atlas:** In **2024**, the **Red Line** opened from **Agbado** via **Ikeja**, **Oshodi**, and **Yaba** to **Oyingbo** — fast, though rail still covers a small share of Lagos.",
+     "who": "atlas"
+    },
+    {
+     "id": "ferry",
+     "start": 477.519,
+     "end": 482.468,
+     "cap": "**Monsoon:** Plus, **lagoon ferry boats** turn the water itself into a traffic-free highway!",
+     "who": "monsoon"
+    },
+    {
+     "id": "calc",
+     "start": 482.768,
+     "end": 498.32,
+     "cap": "**Maya:** Cutting a **120-minute** road commute to **45 minutes** by rail saves **75 minutes**: **75 ÷ 120 × 100 = 62.5% decrease** — **2.5 hours** saved daily!",
+     "who": "maya"
+    },
+    {
+     "id": "okada",
+     "start": 498.62,
+     "end": 512.316,
+     "cap": "**Mr Lim:** Since **2020**, Lagos banned **okadas** from major highways, bridges, and central areas to cut accidents. Roads are safer, **but** riders lost income and commuters lost cheap, flexible travel.",
+     "who": "mr_lim"
+    }
+   ]
+  },
+  {
+   "id": "planning",
+   "title": "Eko Atlantic & upgrading",
+   "short": "Urban planning",
+   "card": true,
+   "start": 513.216,
+   "end": 617.536,
+   "lines": [
+    {
+     "id": "eval",
+     "start": 515.016,
+     "end": 524.872,
+     "cap": "**Mr Lim:** Evaluate any project with **SEE plus WHO**: is it **S**ocially, **E**conomically, and **E**nvironmentally sustainable — and **WHO** benefits, and how many?",
+     "who": "mr_lim"
+    },
+    {
+     "id": "eko",
+     "start": 525.172,
+     "end": 538.868,
+     "cap": "**Atlas:** Meet **Eko Atlantic** — **Eko** is Yoruba for Lagos. Built on **10 km²** of **land reclamation** — seabed sand pumped beside **Victoria Island** behind a sea wall — it targets **250,000** residents.",
+     "who": "atlas"
+    },
+    {
+     "id": "ekopro",
+     "start": 539.168,
+     "end": 550.304,
+     "cap": "**Compass:** Supporters praise it: the sea wall guards Victoria Island from erosion and storm surges, draws global investment, and creates construction and service jobs.",
+     "who": "compass"
+    },
+    {
+     "id": "ekocon",
+     "start": 550.604,
+     "end": 565.068,
+     "cap": "**Maya:** Critics ask **WHO** benefits! **250,000** luxury residents is tiny beside **15 to 20 million**. It's a **wealthy enclave** with private services — unaffordable for Makoko — and may shift coastal erosion nearby.",
+     "who": "maya"
+    },
+    {
+     "id": "sglink",
+     "start": 565.368,
+     "end": 578.445,
+     "cap": "**Mr Lim:** Compare **Singapore**: it also reclaimed land — growing roughly a **quarter** since the **1960s** — yet used much of it for public housing, parks, and the port. Planning choices decide fairness!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "judge",
+     "start": 578.745,
+     "end": 589.732,
+     "cap": "**Maya:** For a 6-mark **To what extent** answer on Eko Atlantic, weigh both sides then judge: agree only **to a small extent**, as **BRT**, **rail**, and **upgrading** help far more people!",
+     "who": "maya"
+    },
+    {
+     "id": "recycle",
+     "start": 590.032,
+     "end": 602.235,
+     "cap": "**Monsoon:** Waste schemes help households too! State agency **LAWMA** runs the **Blue Box** scheme, while **Wecyclers (2012)** collects recyclables by **cargo bike** for points or goods!",
+     "who": "monsoon"
+    },
+    {
+     "id": "bottomup",
+     "start": 602.535,
+     "end": 616.636,
+     "cap": "**Atlas:** Instead of demolition, **bottom-up** upgrading lets Makoko residents and **NGOs** plan safe water, toilets, schools, and homes — alongside **World Bank** drains, roads, and lighting. Fairer and cheaper, though small without state funding!",
+     "who": "atlas"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 617.536,
+   "end": 705.408,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 619.336,
+     "end": 624.52,
+     "cap": "**Mr Lim:** Before our quiz — three memory hooks and six classic Lagos exam traps!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "hooks",
+     "start": 624.82,
+     "end": 634.143,
+     "cap": "**Maya:** **PUSH** for rural push factors; **Every Wet Week, Traffic Hurts Families** for the six linked challenges; and **SEE plus WHO** to evaluate every solution!",
+     "who": "maya"
+    },
+    {
+     "id": "t1",
+     "start": 634.443,
+     "end": 646.197,
+     "cap": "**Atlas:** Trap 1: calling Lagos the capital — Nigeria's capital is **Abuja**, since **1991**! And quote Lagos's population as a **range** (**about 15 to over 20 million**) with its source.",
+     "who": "atlas"
+    },
+    {
+     "id": "t2",
+     "start": 646.497,
+     "end": 657.825,
+     "cap": "**Mr Lim:** Trap 2: forgetting **natural increase** — or turning **24 per 1,000** into 24%! Divide by **10**: **2.4%**, not 24%!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "t3",
+     "start": 658.125,
+     "end": 668.301,
+     "cap": "**Compass:** Trap 3: swapping **push** (place people **leave**) and **pull** (place they **go to**), or listing factors without explaining **how** using **so** or **which means**!",
+     "who": "compass"
+    },
+    {
+     "id": "t4",
+     "start": 668.601,
+     "end": 679.46,
+     "cap": "**Maya:** Trap 4: calling the **informal economy** criminal or informal residents idle! Most work is legal, just untaxed, and Makoko runs active fishing and timber livelihoods.",
+     "who": "maya"
+    },
+    {
+     "id": "t5",
+     "start": 679.76,
+     "end": 695.568,
+     "cap": "**Monsoon:** Trap 5: writing 'there is traffic' without cause, effect, or evidence! Name places and dates: **Makoko 2012**, **Olusosun 2018**, **BRT 2008**, **Blue 2023**, **Red 2024**!",
+     "who": "monsoon"
+    },
+    {
+     "id": "t6",
+     "start": 695.868,
+     "end": 704.508,
+     "cap": "**Mr Lim:** Trap 6: giving only one side in a **To what extent** essay on **Eko Atlantic**, or forgetting a clear, justified judgement!",
+     "who": "mr_lim"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 705.408,
+   "end": 841.343,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 707.208,
+     "end": 713.096,
+     "cap": "**Maya:** Five quick-fire Lagos questions! Say each answer out loud before the timer ring finishes.",
+     "who": "maya"
+    },
+    {
+     "id": "q1",
+     "start": 713.396,
+     "end": 723.188,
+     "cap": "**Atlas:** Question 1: What has been Nigeria's capital since **1991**, and give two reasons Lagos's population estimates vary from **15 to over 20 million**.",
+     "who": "atlas"
+    },
+    {
+     "id": "a1",
+     "start": 727.488,
+     "end": 734.549,
+     "cap": "**Atlas:** **Abuja**! Estimates differ over **boundaries**, the old **2006** census, informal settlements, and politics!",
+     "who": "atlas"
+    },
+    {
+     "id": "q2",
+     "start": 734.849,
+     "end": 744.577,
+     "cap": "**Mr Lim:** Question 2: Birth rate is **30** per **1,000** and death rate is **8** per **1,000**. Calculate **natural increase** as a percentage!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "a2",
+     "start": 748.877,
+     "end": 756.216,
+     "cap": "**Maya:** **2.2%**! **30 − 8 = 22** per 1,000; divide by **10** for **2.2%**!",
+     "who": "maya"
+    },
+    {
+     "id": "q3",
+     "start": 756.516,
+     "end": 765.839,
+     "cap": "**Compass:** Question 3: Name the lagoon stilt settlement partly demolished in **2012**, and the dumpsite at **Ojota** covering **40 hectares**!",
+     "who": "compass"
+    },
+    {
+     "id": "a3",
+     "start": 770.139,
+     "end": 774.256,
+     "cap": "**Compass:** **Makoko** on the Lagos Lagoon, and the **Olusosun** dumpsite!",
+     "who": "compass"
+    },
+    {
+     "id": "q4",
+     "start": 774.556,
+     "end": 782.023,
+     "cap": "**Monsoon:** Question 4: Give the opening years of Lagos's first **BRT**, the **Blue Line** rail, and the **Red Line** rail!",
+     "who": "monsoon"
+    },
+    {
+     "id": "a4",
+     "start": 786.323,
+     "end": 792.829,
+     "cap": "**Maya:** **2008** for **BRT**, **2023** for the **Blue Line**, and **2024** for the **Red Line**!",
+     "who": "maya"
+    },
+    {
+     "id": "q5",
+     "start": 793.129,
+     "end": 800.34,
+     "cap": "**Mr Lim:** Question 5: Give one benefit and one criticism of **Eko Atlantic**, using **SEE plus WHO**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "a5",
+     "start": 804.64,
+     "end": 817.781,
+     "cap": "**Mr Lim:** Benefit: its **sea wall** protects **Victoria Island** and attracts investment. Criticism: an expensive **enclave** for **250,000** wealthy residents — excluding most Lagosians!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "outro",
+     "start": 818.081,
+     "end": 823.201,
+     "cap": "**Maya:** Brilliant work! Now head to **Practise** for the Quick check and exam-style Lagos questions.",
+     "who": "maya"
+    },
+    {
+     "id": "sting1",
+     "start": 823.501,
+     "end": 834.019,
+     "cap": "**Compass:** Look, Monsoon — a giant **ABUJA (1991)** star in the centre of Nigeria, and a **15–20M RANGE** label on Lagos!",
+     "who": "compass"
+    },
+    {
+     "id": "sting2",
+     "start": 834.319,
+     "end": 840.143,
+     "cap": "**Monsoon:** Fair deal! And I'll park my rain cloud strictly inside the **dedicated BRT lane**!",
+     "who": "monsoon"
+    }
+   ]
+  }
+ ],
+ "total": 841.343
+}

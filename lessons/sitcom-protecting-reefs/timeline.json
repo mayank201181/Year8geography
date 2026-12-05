@@ -1,0 +1,528 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Protecting Coral Reefs",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 58.237,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.768,
+     "cap": "Room G3, East Coast International School, Singapore. Mr Lim puts a reef-management challenge on the board.",
+     "who": "narr"
+    },
+    {
+     "id": "ban",
+     "start": 8.068,
+     "end": 14.681,
+     "cap": "**Monsoon:** Easy! To protect the Great Barrier Reef, I'll ban **every** boat, fisher, and tourist — zero humans!",
+     "who": "monsoon"
+    },
+    {
+     "id": "jobs",
+     "start": 14.981,
+     "end": 22.427,
+     "cap": "**Atlas:** Stop! Ban everyone and you threaten about **64,000 jobs** and roughly **A$6.4 billion a year**!",
+     "who": "atlas"
+    },
+    {
+     "id": "panic",
+     "start": 22.727,
+     "end": 30.983,
+     "cap": "**Compass:** WORSE! This Marine Park map has green, pink, yellow, and blue zones — with **NO KEY**! Can I fish in green or swim in pink?!",
+     "who": "compass"
+    },
+    {
+     "id": "puzzle",
+     "start": 31.283,
+     "end": 40.477,
+     "cap": "**Maya:** Here's the real puzzle: how do you protect a **344,000 km²** reef when its biggest threat comes from the **whole planet**?",
+     "who": "maya"
+    },
+    {
+     "id": "lim",
+     "start": 40.777,
+     "end": 50.356,
+     "cap": "**Mr Lim:** Today's mission: Great Barrier Reef facts and stakeholders, zoning and the toolkit, local versus global threats, and **Singapore's** reefs.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "title",
+     "start": 50.656,
+     "end": 56.437,
+     "cap": "**FIELD TRIP PANIC** — Episode 14: Protecting Coral Reefs: The Great Barrier Reef.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "gbr",
+   "title": "The Great Barrier Reef & stakeholders",
+   "short": "GBR & stakeholders",
+   "card": true,
+   "start": 58.237,
+   "end": 180.307,
+   "lines": [
+    {
+     "id": "loc",
+     "start": 60.037,
+     "end": 74.459,
+     "cap": "**Atlas:** Use **CLOCC**! The **Great Barrier Reef (GBR)** lies in the **Coral Sea**, off **north-east Queensland, Australia**, from **Cape York** to near **Bundaberg** (**~10°S–24°S**, mostly north of the **Tropic of Capricorn, 23.4°S**).",
+     "who": "atlas"
+    },
+    {
+     "id": "size",
+     "start": 74.759,
+     "end": 92.679,
+     "cap": "**Compass:** NOT one giant reef! It stretches **~2,300 km** (**46×** Singapore's 50 km width: **2,300 ÷ 50 = 46**), with **~2,900 reefs**, **~900 islands**, and **~344,000 km²** — bigger than **Italy**!",
+     "who": "compass"
+    },
+    {
+     "id": "dates",
+     "start": 92.979,
+     "end": 107.315,
+     "cap": "**Mr Lim:** Key dates: protected as a **Marine Park** in **1975** (Great Barrier Reef Marine Park Act), and listed by **UNESCO** as a **World Heritage Site** — outstanding global value — in **1981**.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "bio",
+     "start": 107.615,
+     "end": 124.681,
+     "cap": "**Maya:** Remember **SEE** (Social, Economic, Environmental)! Reefs cover **<1%** of ocean floor yet support **~25%** of marine species: **>1,500** fish, **~400** hard corals, **6 of 7** marine turtles, dugongs, sharks, whales — and shelter coasts from waves!",
+     "who": "maya"
+    },
+    {
+     "id": "econ",
+     "start": 124.981,
+     "end": 143.264,
+     "cap": "**Mr Lim:** A **2017 Deloitte** study estimated **~A$6.4 billion a year** and **~64,000 jobs**, mostly tourism. **6,400,000,000 ÷ 64,000 = A$100,000** per job — a **multiplier effect** keeping towns like **Cairns** thriving.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "culture",
+     "start": 143.564,
+     "end": 152.865,
+     "cap": "**Atlas:** Socially, **>70 groups** of **Aboriginal and Torres Strait Islander peoples** — the reef's **Traditional Owners** — have cared for this **Sea Country** for thousands of years.",
+     "who": "atlas"
+    },
+    {
+     "id": "stake",
+     "start": 153.165,
+     "end": 165.091,
+     "cap": "**Maya:** A **stakeholder** is anyone with an interest in a place: **farmers**, **fishers**, **tourism operators**, **scientists** (**AIMS**), **Traditional Owners**, **governments and GBRMPA**, plus **coal ports and shipping**.",
+     "who": "maya"
+    },
+    {
+     "id": "clash",
+     "start": 165.391,
+     "end": 179.407,
+     "cap": "**Monsoon:** Goals clash! Sugar-cane and cattle **farmers** wash fertiliser and soil onto coral. **Fishers** lose no-take access; **tour boats** risk anchor damage; **governments** juggle conservation with jobs and coal exports!",
+     "who": "monsoon"
+    }
+   ]
+  },
+  {
+   "id": "zoning",
+   "title": "Zoning the Marine Park",
+   "short": "Marine Park zones",
+   "card": true,
+   "start": 180.307,
+   "end": 269.733,
+   "lines": [
+    {
+     "id": "gbrmpa",
+     "start": 182.107,
+     "end": 195.589,
+     "cap": "**Mr Lim:** **GBRMPA** (Great Barrier Reef Marine Park Authority, 1975) and **Queensland** manage the park via **zoning**: colour-coded zones with different rules, like a town plan separating homes from factories.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "jump",
+     "start": 195.889,
+     "end": 210.417,
+     "cap": "**Maya:** In the **2004 rezoning**, **green (no-take) zones** jumped **~4.5% → ~33%** — **7.3×** bigger (**33 ÷ 4.5**)! **344,000 × 0.33 = 113,520**, about **114,000 km²** — over **150×** Singapore!",
+     "who": "maya"
+    },
+    {
+     "id": "grnpink",
+     "start": 210.717,
+     "end": 227.72,
+     "cap": "**Compass:** Read the key! **Green (Marine National Park)** = **no-take**: NO fishing or collecting, yet boating, swimming, snorkelling, and diving ARE fine! **Pink (Preservation)** = NO entry without a permit. **Green = Grab nothing; Pink = Please keep out!**",
+     "who": "compass"
+    },
+    {
+     "id": "others",
+     "start": 228.02,
+     "end": 243.828,
+     "cap": "**Atlas:** Five other colours: **Orange** (Scientific Research); **Olive green** (Buffer — open-water trolling only); **Yellow** (Conservation Park — one line, one hook); **Dark blue** (Habitat Protection — fishing OK, NO trawling); **Light blue** (General Use — trawling and shipping).",
+     "who": "atlas"
+    },
+    {
+     "id": "weiling",
+     "start": 244.128,
+     "end": 254.731,
+     "cap": "**Maya:** Test it! Wei Ling's family hire a boat. They can **snorkel** in **green, yellow, dark blue, or light blue** (not pink) — and **line-fish** in **yellow, dark blue, or light blue**, NEVER green or pink!",
+     "who": "maya"
+    },
+    {
+     "id": "why",
+     "start": 255.031,
+     "end": 268.833,
+     "cap": "**Mr Lim:** Why do no-take zones work? **Parrotfish** graze seaweed smothering coral, and bigger protected fish send larvae drifting out (**spillover**) to restock fished zones — like **Apo Island, Philippines** (1980s)!",
+     "who": "mr_lim"
+    }
+   ]
+  },
+  {
+   "id": "toolkit",
+   "title": "The rest of the management toolkit",
+   "short": "Management toolkit",
+   "card": true,
+   "start": 269.733,
+   "end": 361.805,
+   "lines": [
+    {
+     "id": "zara",
+     "start": 271.533,
+     "end": 283.629,
+     "cap": "**Maya:** Good management is a **toolkit**! Remember all six tools with **Zara Cleans Water To Restore Reefs**: **Z**oning, **C**rown-of-thorns, **W**ater-quality, **T**ourism permits, **R**estoration, **R**eef 2050 Plan!",
+     "who": "maya"
+    },
+    {
+     "id": "cots",
+     "start": 283.929,
+     "end": 296.025,
+     "cap": "**Monsoon:** Coral-eating **crown-of-thorns starfish** outbreaks strip reefs! Trained divers give each starfish a single injection of **bile salts or vinegar**, killing it while sparing coral on key tourism and larvae reefs.",
+     "who": "monsoon"
+    },
+    {
+     "id": "farms",
+     "start": 296.325,
+     "end": 314.395,
+     "cap": "**Mr Lim:** In river **catchments** (land drained by rivers), farm **run-off** (fertiliser, pesticides, soil) muddies seas and feeds plankton, boosting starfish larvae! Queensland's **2019** sugar-cane, banana, and cattle rules cut fertiliser, cover soil, and restore filtering **wetlands**.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "tour",
+     "start": 314.695,
+     "end": 330.332,
+     "cap": "**Compass:** **Tourism permits** make visitors allies! Operators hold a GBRMPA permit, tourists pay an **Environmental Management Charge**, public **moorings** prevent anchor damage, and crews report sightings via **Eye on the Reef**.",
+     "who": "compass"
+    },
+    {
+     "id": "plan",
+     "start": 330.632,
+     "end": 348.317,
+     "cap": "**Atlas:** The **Reef 2050 Long-Term Sustainability Plan** (**2015**, updated **2021**) sets joint targets, banned dumping **dredge spoil** (port mud) inside the park in **2015**, and gave **~A$443 million** (**2018**) to the Great Barrier Reef Foundation.",
+     "who": "atlas"
+    },
+    {
+     "id": "restore",
+     "start": 348.617,
+     "end": 360.905,
+     "cap": "**Maya:** Finally, **coral restoration**: ocean nurseries, **'coral IVF'** (releasing collected spawn larvae), and **heat-tolerant corals** — promising, yet tiny compared with **344,000 km²**!",
+     "who": "maya"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "title": "Is management working?",
+   "short": "Local vs global",
+   "card": true,
+   "start": 361.805,
+   "end": 490.04,
+   "lines": [
+    {
+     "id": "for",
+     "start": 363.605,
+     "end": 380.459,
+     "cap": "**Mr Lim:** Evidence it IS working: more and larger **coral trout** in green zones; starfish culling protects treated reefs; **AIMS** recorded high north and central cover in **2022**; tourism jobs continue; and the **2015** dredge-spoil ban.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "against",
+     "start": 380.759,
+     "end": 397.569,
+     "cap": "**Atlas:** Evidence it is NOT enough: **mass bleaching** struck in **1998, 2002, 2016, 2017, 2020, 2022, 2024, and 2025**! **2016** killed **~30%** of shallow coral; **2024** brought huge one-year drops; farm water-quality targets lag.",
+     "who": "atlas"
+    },
+    {
+     "id": "unesco",
+     "start": 397.869,
+     "end": 408.237,
+     "cap": "**Compass:** **UNESCO** considered listing the reef as **'World Heritage in Danger'** in **2021** — yet after Australian lobbying, it has **not** been listed so far.",
+     "who": "compass"
+    },
+    {
+     "id": "gaps",
+     "start": 408.537,
+     "end": 426.521,
+     "cap": "**Maya:** Gap maths! **1998–2016** gaps are **4** and **14** → **(4 + 14) ÷ 2 = 9 years** (**2 gaps**, not 3 events!). **2016–2024** gaps **1, 3, 2, 2** → **8 ÷ 4 = 2 years** — over **4×** as often, while fast corals need **~10 years** to recover!",
+     "who": "maya"
+    },
+    {
+     "id": "locglob",
+     "start": 426.821,
+     "end": 443.803,
+     "cap": "**Compass:** Separate **local** from **global**! **Local** (manageable in Australia): overfishing, farm run-off, starfish, anchors, dredging. **Global** (needs world action): warming seas, **ocean acidification** from CO₂, and stronger cyclones!",
+     "who": "compass"
+    },
+    {
+     "id": "bleach",
+     "start": 444.103,
+     "end": 458.695,
+     "cap": "**Monsoon:** At **≥ 1 °C** above summer max for weeks, corals expel **zooxanthellae** algae and turn white — **stressed and starving, NOT dead yet**! Cool water lets them recover, yet heat crosses green-zone lines!",
+     "who": "monsoon"
+    },
+    {
+     "id": "resil",
+     "start": 458.995,
+     "end": 475.784,
+     "cap": "**Mr Lim:** Local care builds **resilience** (ability to recover) — **'buying time'**! True **sustainable management** (meeting today's needs without harming future generations) depends on cutting global emissions, including coal and gas Australia exports.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "verdict",
+     "start": 476.084,
+     "end": 489.14,
+     "cap": "**Maya:** For 6-mark **'To what extent'**, weigh **local success** + figures, **global limits** + why, then give a **qualified verdict**: **largely successful locally, yet only partly successful overall without global climate action**!",
+     "who": "maya"
+    }
+   ]
+  },
+  {
+   "id": "singapore",
+   "title": "Protecting reefs closer to home",
+   "short": "Singapore & you",
+   "card": true,
+   "start": 490.04,
+   "end": 591.243,
+   "lines": [
+    {
+     "id": "sg",
+     "start": 491.84,
+     "end": 507.349,
+     "cap": "**Atlas:** Closer to home: **land reclamation** grew **Singapore** by ~a quarter since the 1960s, losing **~60%** of original reef — yet murky southern waters still hold **>250 hard coral species**, about a **third** of the world's total!",
+     "who": "atlas"
+    },
+    {
+     "id": "sisters",
+     "start": 507.649,
+     "end": 523.905,
+     "cap": "**Maya:** Announced by **NParks** (National Parks Board) in **2014**, **Sisters' Islands Marine Park** (**~40 hectares**) is Singapore's first marine park: **Big** and **Little Sister's** (mainly research), plus **St John's** and **Pulau Tekukor** — collecting banned, guided walks and dive trails open!",
+     "who": "maya"
+    },
+    {
+     "id": "garden",
+     "start": 524.205,
+     "end": 542.765,
+     "cap": "**Mr Lim:** **Coral gardening**: **1. Collect** broken or rescued fragments → **2. Grow** on raised **nursery** frames in clean, sunlit water → **3. Transplant** onto rock → **4. Monitor**! In **2024**, NParks launched a plan for **~100,000 corals** over ~10 years.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "maths",
+     "start": 543.065,
+     "end": 562.479,
+     "cap": "**Compass:** Survival maths: **90 ÷ 120 × 100 = 75%**. If **40 of 250** die, **210** live → **210 ÷ 250 × 100 = 84%** (not the **16%** that died!). Yet restoration is small-scale and still bleaches if seas overheat.",
+     "who": "compass"
+    },
+    {
+     "id": "reef_act",
+     "start": 562.779,
+     "end": 576.837,
+     "cap": "**Maya:** Help at **three scales**! **On the reef**: stay on trails, never touch or collect fragile coral polyps, keep fins up, pick mooring boats, wear a rash vest or reef-friendly sunscreen (**Hawaii & Palau** banned **oxybenzone**, evidence still debated).",
+     "who": "maya"
+    },
+    {
+     "id": "home_glob",
+     "start": 577.137,
+     "end": 590.343,
+     "cap": "**Monsoon:** **At home**: encourage family who eat seafood to pick **sustainably certified** fish. **Globally**: walk, take the **MRT**, switch off spare air-con to cut emissions, and join citizen science!",
+     "who": "monsoon"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 591.243,
+   "end": 680.544,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 593.043,
+     "end": 598.099,
+     "cap": "**Mr Lim:** Three memory hooks and six classic exam traps to save yourself marks.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "hooks",
+     "start": 598.399,
+     "end": 608.767,
+     "cap": "**Maya:** **Zara Cleans Water To Restore Reefs**! **Green = Grab nothing; Pink = Please keep out**! And **Park, Heritage, Zones, Plan: 75 – 81 – 04 – 15**!",
+     "who": "maya"
+    },
+    {
+     "id": "t1",
+     "start": 609.067,
+     "end": 620.693,
+     "cap": "**Atlas:** Trap 1: saying 'in Australia' or one giant reef. Apply **CLOCC**: **Coral Sea**, **north-east Queensland**, **~2,300 km**, **~2,900 reefs**!",
+     "who": "atlas"
+    },
+    {
+     "id": "t2",
+     "start": 620.993,
+     "end": 635.201,
+     "cap": "**Mr Lim:** Trap 2: unhedged numbers or naming a tool without **HOW**! Write **about A$6.4 billion/yr (2017 estimate)**, and explain how green zones boost grazers and spillover!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "t3",
+     "start": 635.501,
+     "end": 648.216,
+     "cap": "**Compass:** Trap 3: mixing **green** and **pink** zones, or saying fishing is banned everywhere! **Green** = no-take (visiting OK, ~33%); **Pink** = no entry without permit!",
+     "who": "compass"
+    },
+    {
+     "id": "t4",
+     "start": 648.516,
+     "end": 659.14,
+     "cap": "**Monsoon:** Trap 4: mixing **local** and **global** threats, or calling bleached coral dead! Bleaching is **global** (stressed, alive); fishing, run-off, and starfish are **local**!",
+     "who": "monsoon"
+    },
+    {
+     "id": "t5",
+     "start": 659.44,
+     "end": 668.357,
+     "cap": "**Maya:** Trap 5: writing a one-sided **'to what extent'** answer! Balance **local success** AND **global limits**, then give a **qualified, justified verdict**!",
+     "who": "maya"
+    },
+    {
+     "id": "t6",
+     "start": 668.657,
+     "end": 679.644,
+     "cap": "**Mr Lim:** Trap 6: blaming tourists alone while ignoring climate and farms — OR putting **Sisters' Islands** on the GBR. It is Singapore's **40-hectare** park!",
+     "who": "mr_lim"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 680.544,
+   "end": 818.847,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 682.344,
+     "end": 687.784,
+     "cap": "**Maya:** Five quick-fire questions! Say each answer out loud before the timer ring finishes.",
+     "who": "maya"
+    },
+    {
+     "id": "q1",
+     "start": 688.084,
+     "end": 695.785,
+     "cap": "**Atlas:** Question 1: Where is the Great Barrier Reef, roughly how long is it, and what did the **2017** study estimate its value and jobs at?",
+     "who": "atlas"
+    },
+    {
+     "id": "a1",
+     "start": 700.085,
+     "end": 712.565,
+     "cap": "**Maya:** **Coral Sea**, NE **Queensland, Australia**; **~2,300 km** (~2,900 reefs); **~A$6.4 billion/yr** and **~64,000 jobs**!",
+     "who": "maya"
+    },
+    {
+     "id": "q2",
+     "start": 712.865,
+     "end": 720.311,
+     "cap": "**Compass:** Question 2: How does a **green** zone differ from a **pink** zone — and what share became green in **2004**?",
+     "who": "compass"
+    },
+    {
+     "id": "a2",
+     "start": 724.611,
+     "end": 737.731,
+     "cap": "**Compass:** **Green** = no-take (no fishing, snorkelling OK); **Pink** = no entry without permit! In **2004**, green zones rose **~4.5% → ~33%**!",
+     "who": "compass"
+    },
+    {
+     "id": "q3",
+     "start": 738.031,
+     "end": 745.092,
+     "cap": "**Monsoon:** Question 3: How do divers cull **crown-of-thorns starfish**, and why do inland **farms** worsen outbreaks?",
+     "who": "monsoon"
+    },
+    {
+     "id": "a3",
+     "start": 749.392,
+     "end": 758.117,
+     "cap": "**Mr Lim:** Single injection of **bile salts or vinegar**! Farm **fertiliser run-off** feeds plankton, helping more starfish **larvae** survive!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "q4",
+     "start": 758.417,
+     "end": 764.775,
+     "cap": "**Mr Lim:** Question 4: Why can't zoning stop **mass bleaching** — and how does local management still help?",
+     "who": "mr_lim"
+    },
+    {
+     "id": "a4",
+     "start": 769.075,
+     "end": 777.501,
+     "cap": "**Maya:** Bleaching comes from **global marine heatwaves** crossing map lines — yet local care builds **resilience**, **'buying time'** to recover faster!",
+     "who": "maya"
+    },
+    {
+     "id": "q5",
+     "start": 777.801,
+     "end": 784.5,
+     "cap": "**Maya:** Question 5: Name Singapore's **first marine park** (year and size) and the **four steps** of **coral gardening**!",
+     "who": "maya"
+    },
+    {
+     "id": "a5",
+     "start": 788.8,
+     "end": 796.075,
+     "cap": "**Atlas:** **Sisters' Islands Marine Park** (**2014**, **~40 hectares**)! **Collect → Grow in nursery → Transplant → Monitor**!",
+     "who": "atlas"
+    },
+    {
+     "id": "outro",
+     "start": 796.375,
+     "end": 800.876,
+     "cap": "**Mr Lim:** Brilliant work! Now head to **Practise** for the Quick check and skill drills.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "sting1",
+     "start": 801.176,
+     "end": 808.984,
+     "cap": "**Maya:** Drop your 'BAN EVERYONE' sign, Monsoon — here's a laminated **zoning key** for Compass and an **MRT card** to cut emissions!",
+     "who": "maya"
+    },
+    {
+     "id": "sting2",
+     "start": 809.284,
+     "end": 817.647,
+     "cap": "**Compass:** Green = grab nothing, Pink = please keep out — every colour has a key! My needle is pointing straight **North** in peace!",
+     "who": "compass"
+    }
+   ]
+  }
+ ],
+ "total": 818.847
+}

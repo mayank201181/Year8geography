@@ -1,0 +1,532 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Sustainable Cities of the Future",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 56.489,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.747,
+     "cap": "Room G3, East Coast International School, Singapore. Morning of the Year 8 eco-city competition.",
+     "who": "narr"
+    },
+    {
+     "id": "zara",
+     "start": 8.047,
+     "end": 14.873,
+     "cap": "**Maya:** Look at Team Zara's model! Solar panels on every roof — and a giant underground **car park** beneath every block!",
+     "who": "maya"
+    },
+    {
+     "id": "fountain",
+     "start": 15.173,
+     "end": 20.827,
+     "cap": "**Monsoon:** Easy fix! I'll add giant desert fountains and rain straight onto our cardboard roofs!",
+     "who": "monsoon"
+    },
+    {
+     "id": "panic",
+     "start": 21.127,
+     "end": 27.463,
+     "cap": "**Compass:** STOP RAINING ON THE MODEL! No rubric?! No three pillars?! A car park is not sustainable!",
+     "who": "compass"
+    },
+    {
+     "id": "dizzy",
+     "start": 27.763,
+     "end": 33.309,
+     "cap": "**Atlas:** I'm dizzy! Everyone thinks **sustainable** just means painting buildings green and adding solar panels!",
+     "who": "atlas"
+    },
+    {
+     "id": "maya",
+     "start": 33.609,
+     "end": 41.012,
+     "cap": "**Maya:** Calm down! Judges score **eight criteria** out of **24 marks** — linked features always beat one shiny gadget.",
+     "who": "maya"
+    },
+    {
+     "id": "lim",
+     "start": 41.312,
+     "end": 48.885,
+     "cap": "**Mr Lim:** Spot on. Today we unpack **sustainability**, test **Singapore** and **Las Vegas**, and design a winning **eco-city**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "title",
+     "start": 49.185,
+     "end": 54.689,
+     "cap": "**FIELD TRIP PANIC** — Episode 17: Sustainable Cities of the Future.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "pillars",
+   "title": "What makes a city sustainable?",
+   "short": "Three pillars",
+   "card": true,
+   "start": 56.489,
+   "end": 184.96,
+   "lines": [
+    {
+     "id": "motorway",
+     "start": 58.289,
+     "end": 70.343,
+     "cap": "**Mr Lim:** A city builds a huge motorway into its centre. Traffic clears for two years, then jams return worse and child asthma rises — faster roads tempt more drivers!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "brundtland",
+     "start": 70.643,
+     "end": 83.805,
+     "cap": "**Atlas:** The **1987 Brundtland Report**, Our Common Future, defined sustainable development as **development that meets the needs of the present without compromising the ability of future generations to meet their own needs.**",
+     "who": "atlas"
+    },
+    {
+     "id": "see",
+     "start": 84.105,
+     "end": 97.716,
+     "cap": "**Maya:** Remember **SEE** — the **three pillars**: **Social** (health, fairness, affordable homes, schools), **Economic** (jobs, transit, low costs), and **Environmental** (clean air, low carbon, parks, recycling).",
+     "who": "maya"
+    },
+    {
+     "id": "venn",
+     "start": 98.016,
+     "end": 109.771,
+     "cap": "**Mr Lim:** Social plus economic is **equitable**; social plus environmental is **bearable**; economic plus environmental is **viable**. Only **all three** at once is **sustainable**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "cities",
+     "start": 110.071,
+     "end": 123.489,
+     "cap": "**Atlas:** About **57%** of people lived in urban areas in **2023**. Cities cover just **2–3%** of Earth's land, yet UN estimates say they produce roughly **70%** of global **CO₂** emissions!",
+     "who": "atlas"
+    },
+    {
+     "id": "footprint",
+     "start": 123.789,
+     "end": 138.488,
+     "cap": "**Compass:** Your **ecological footprint** is the land and sea needed to supply what you use and absorb waste, in **global hectares (gha)** per person. Earth's **biocapacity** is **1.5–1.6 gha**.",
+     "who": "compass"
+    },
+    {
+     "id": "earths",
+     "start": 138.788,
+     "end": 152.057,
+     "cap": "**Mr Lim:** **Earths needed = footprint ÷ biocapacity**. Humanity uses about **1.7 Earths** a year (Global Footprint Network) — living on credit, with rich nations using far more than poorer ones.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "calc",
+     "start": 152.357,
+     "end": 166.843,
+     "cap": "**Maya:** Country X averages **5.4 gha**: **5.4 ÷ 1.6 = 3.375**, about **3.4 Earths**! Country Y at **4.0 gha** needs **4.0 ÷ 1.6 = 2.5 Earths**.",
+     "who": "maya"
+    },
+    {
+     "id": "solar",
+     "start": 167.143,
+     "end": 184.06,
+     "cap": "**Mr Lim:** For a 3-mark **explain** answer — a solar farm on a closed rubbish tip — hit SEE: **environmental** (cuts CO₂, reuses damaged land), **economic** (free sunlight cuts bills), **social** (cleaner air and jobs)!",
+     "who": "mr_lim"
+    }
+   ]
+  },
+  {
+   "id": "singapore",
+   "title": "Sustainable success: Singapore",
+   "short": "Singapore",
+   "card": true,
+   "start": 184.96,
+   "end": 329.9,
+   "lines": [
+    {
+     "id": "rain",
+     "start": 186.76,
+     "end": 201.501,
+     "cap": "**Monsoon:** Singapore gets over **2,000 mm** of rain yearly — triple London's **600 mm**! Yet **6.0 million** people (2024) share **735 km²** (**8,000/km²**) with no big rivers or lakes!",
+     "who": "monsoon"
+    },
+    {
+     "id": "taps1",
+     "start": 201.801,
+     "end": 221.855,
+     "cap": "**Mr Lim:** **PUB** runs the **Four National Taps**. Tap 1, **Local catchment**: **17 reservoirs** (two-thirds of Singapore) plus **Marina Barrage (2008)** to store rain and curb floods. Tap 2, **Imported water** from **Johor** (**1962 agreement** to **2061**).",
+     "who": "mr_lim"
+    },
+    {
+     "id": "taps2",
+     "start": 222.155,
+     "end": 240.501,
+     "cap": "**Maya:** Two weather-proof taps! **NEWater** (2003) cleans used water with **microfiltration**, **reverse osmosis** and **UV light** — **up to about 40%** of demand (**55% by 2060**). **Desalination** cleans seawater for **up to about 25%**, using heavy energy.",
+     "who": "maya"
+    },
+    {
+     "id": "watercalc",
+     "start": 240.801,
+     "end": 256.588,
+     "cap": "**Compass:** Singapore uses **440 million gallons** daily (PUB). Up to **40%** NEWater is **0.4 × 440 = 176 million gallons**; up to **25%** desalination is **110 million gallons**!",
+     "who": "compass"
+    },
+    {
+     "id": "transport",
+     "start": 256.888,
+     "end": 276.259,
+     "cap": "**Mr Lim:** **ERP** (**Electronic Road Pricing**, **1998**; satellite **ERP 2.0**) charges drivers at peak gantries. A **COE** is a **10-year** bidding right to own a car — often over **S$100,000** — funding fast **MRT and buses**.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "hdb",
+     "start": 276.559,
+     "end": 288.633,
+     "cap": "**Atlas:** Around **80%** of residents live in **HDB** flats in planned new towns with schools, clinics, hawker centres and an **MRT** nearby — smart high density shortens trips and spares nature!",
+     "who": "atlas"
+    },
+    {
+     "id": "greenplan",
+     "start": 288.933,
+     "end": 303.568,
+     "cap": "**Maya:** **City in Nature** links over **300 km** of park connectors, skyrise greenery and **Gardens by the Bay**. The **2021 Singapore Green Plan 2030** has **five pillars**, targeting **1 million more trees** and less landfill.",
+     "who": "maya"
+    },
+    {
+     "id": "tengah",
+     "start": 303.868,
+     "end": 316.455,
+     "cap": "**Mr Lim:** In the west sits **Tengah**, Singapore's **Forest Town**: a wide forest corridor, a **car-free town centre** with traffic underground, and **centralised cooling** instead of separate air-conditioners.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "limits",
+     "start": 316.755,
+     "end": 329.0,
+     "cap": "**Atlas:** Weaknesses? Singapore still imports most food, gets about **95%** of its electricity from imported natural gas, and desalination uses heavy power. Successful, yes — not finished!",
+     "who": "atlas"
+    }
+   ]
+  },
+  {
+   "id": "vegas",
+   "title": "A city in the desert: Las Vegas",
+   "short": "Las Vegas",
+   "card": true,
+   "start": 329.9,
+   "end": 456.407,
+   "lines": [
+    {
+     "id": "desert",
+     "start": 331.7,
+     "end": 345.439,
+     "cap": "**Atlas:** Now **Las Vegas**, in southern Nevada's **Mojave Desert**: just **100 mm** of rain a year and July days over **40 °C** — fast **evaporation** — yet pools, fountains and **40 million** visitors yearly!",
+     "who": "atlas"
+    },
+    {
+     "id": "growth",
+     "start": 345.739,
+     "end": 365.216,
+     "cap": "**Mr Lim:** Cheap land, tourism and zero state income tax sparked **urban sprawl** — spread-out, car-heavy suburbs. Clark County soared from **270,000** (1970) to **740,000** (1990) and **2.27 million** (2020)!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "pct",
+     "start": 365.516,
+     "end": 379.319,
+     "cap": "**Maya:** Percentage increase from **1990 (740,000)** to **2020 (2,270,000)**: increase **1,530,000** divided by the **old** value **740,000** × 100 ≈ **207%** — roughly tripled!",
+     "who": "maya"
+    },
+    {
+     "id": "mead",
+     "start": 379.619,
+     "end": 395.619,
+     "cap": "**Compass:** About **90%** comes from **Lake Mead**, behind the **1936 Hoover Dam** on the **Colorado River** — shared by **7 US states and Mexico** (Nevada's share: **300,000 acre-feet**; **10%** groundwater).",
+     "who": "compass"
+    },
+    {
+     "id": "drought",
+     "start": 395.919,
+     "end": 412.26,
+     "cap": "**Monsoon:** Long drought triggered a **2021** shortage, and in **July 2022 Lake Mead hit a record low** — a quarter full, with a white mineral **bathtub ring**! Engineers built a deep **third intake (2015)** and low-lake pumps (**2020**).",
+     "who": "monsoon"
+    },
+    {
+     "id": "loop",
+     "start": 412.56,
+     "end": 425.147,
+     "cap": "**Maya:** Look at the water loop! **Indoor** water (showers, sinks, toilets) is treated and returned to Lake Mead via the **Las Vegas Wash**, earning **return-flow credits**. **Outdoor** lawn water **evaporates** and is **lost forever**!",
+     "who": "maya"
+    },
+    {
+     "id": "save",
+     "start": 425.447,
+     "end": 442.449,
+     "cap": "**Mr Lim:** So Southern Nevada pays **turf-removal rebates** for **xeriscaping** — drought-tolerant desert plants. In **2021**, a Nevada law banned Colorado River water on **non-functional turf** (unused grass) by late **2026**, plus fines.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "verdict",
+     "start": 442.749,
+     "end": 455.507,
+     "cap": "**Atlas:** Verdict? Las Vegas uses less river water than in the early 2000s despite huge growth — yet still relies on one shrinking river, sprawl and desert heat: **more sustainable than before, still at serious risk**.",
+     "who": "atlas"
+    }
+   ]
+  },
+  {
+   "id": "ecocity",
+   "title": "Designing an eco-city",
+   "short": "Eco-city design",
+   "card": true,
+   "start": 456.407,
+   "end": 599.427,
+   "lines": [
+    {
+     "id": "zara",
+     "start": 458.207,
+     "end": 472.521,
+     "cap": "**Maya:** Back to Team Zara versus Team Ravi! An **eco-city** keeps its footprint tiny with renewables, reused water and waste, and easy transit. Ravi's **compact city** links homes to trams and shops — beating solar panels over car parks!",
+     "who": "maya"
+    },
+    {
+     "id": "criteria",
+     "start": 472.821,
+     "end": 484.981,
+     "cap": "**Compass:** Judges score **eight criteria**: **Transport, Energy, Water, Waste, Housing, Green space, Community and Economy** — **The Eagle Watches Wild Herons Grow Calm Everywhere**!",
+     "who": "compass"
+    },
+    {
+     "id": "cutaway",
+     "start": 485.281,
+     "end": 503.009,
+     "cap": "**Mr Lim:** In a model eco-city, insulated mid-rise homes with **solar roofs**, green roofs and rainwater tanks surround a **car-free centre**, a **tram or BRT loop**, cycle lanes, a **green corridor**, wind turbines, waste-to-energy and a flood-soaking **wetland park**.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "curitiba",
+     "start": 503.309,
+     "end": 518.904,
+     "cap": "**Atlas:** First, **Curitiba, Brazil** (**1.8 million**): from the **1970s** it pioneered **bus rapid transit (BRT)** — dedicated lanes and pay-before-boarding **tube stations**, copied by **Bogotá** — plus the **Green Exchange** and floodplain parks.",
+     "who": "atlas"
+    },
+    {
+     "id": "copenhagen",
+     "start": 519.204,
+     "end": 534.607,
+     "cap": "**Maya:** Second, **Copenhagen, Denmark**: cycle superhighways carry roughly **half** of work and study trips by bike! **District heating** warms homes, and **CopenHill** tops a waste-to-energy plant with a ski slope — yet it missed its **2025** carbon-neutral goal.",
+     "who": "maya"
+    },
+    {
+     "id": "vauban",
+     "start": 534.907,
+     "end": 552.4,
+     "cap": "**Compass:** Third, **Vauban, Freiburg, Germany**: built from the late **1990s** for **5,000** people on old army barracks — a **brownfield site**! **Passivhaus** and solar homes make surplus power, cars park at the edge, and a tram reaches town.",
+     "who": "compass"
+    },
+    {
+     "id": "masdar",
+     "start": 552.7,
+     "end": 571.793,
+     "cap": "**Mr Lim:** Fourth, **Masdar City, Abu Dhabi** (**2006**, planned **50,000**): shaded streets, a **wind tower** and solar power — yet **scaled back** after the **2008 financial crisis** with far fewer residents. Improving existing cities helps far more people!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "rubric",
+     "start": 572.093,
+     "end": 587.475,
+     "cap": "**Compass:** Competition rubric: eight criteria scored **0 to 3** (**24 marks** max) — **0** missing, **1** vague, **2** explained how and why, **3** detailed, linked, backed by a real example and a trade-off!",
+     "who": "compass"
+    },
+    {
+     "id": "scorecalc",
+     "start": 587.775,
+     "end": 598.527,
+     "cap": "**Maya:** Team Mei scores 3, 2, 3, 1, 2, 3, 2, 2 — **18 out of 24**, so **18 ÷ 24 × 100 = 75%**! Fix their weakest score, **Waste (1)**, first with recycling and composting!",
+     "who": "maya"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 599.427,
+   "end": 689.261,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 601.227,
+     "end": 605.685,
+     "cap": "**Mr Lim:** Before judging — three memory hooks and six classic exam traps.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "hooks",
+     "start": 605.985,
+     "end": 620.556,
+     "cap": "**Maya:** **SEE** (Social, Economic, Environmental)! **Lovely Ice-cold New Drinks** (Local catchment, Imported, NEWater, Desalination)! And **The Eagle Watches Wild Herons Grow Calm Everywhere** for the eight eco-city criteria!",
+     "who": "maya"
+    },
+    {
+     "id": "t1",
+     "start": 620.856,
+     "end": 630.2,
+     "cap": "**Atlas:** Trap 1: dropping **future generations** from Brundtland (1987), or writing only about nature — always cover **all three SEE pillars**!",
+     "who": "atlas"
+    },
+    {
+     "id": "t2",
+     "start": 630.5,
+     "end": 643.577,
+     "cap": "**Monsoon:** Trap 2: thinking rainy cities can't run short, or saying 'NEWater supplies 40%' — say **can meet up to about 40% of current demand** (desalination up to **25%**)!",
+     "who": "monsoon"
+    },
+    {
+     "id": "t3",
+     "start": 643.877,
+     "end": 655.973,
+     "cap": "**Compass:** Trap 3: mixing up **ERP** and **COE**! **ERP** charges drivers on busy roads at peak times; **COE** is the 10-year bidding certificate to **own** a car.",
+     "who": "compass"
+    },
+    {
+     "id": "t4",
+     "start": 656.273,
+     "end": 667.708,
+     "cap": "**Maya:** Trap 4: claiming shorter showers save the most water in Las Vegas! Explain **WHY** lawn removal wins: indoor water returns for **return-flow credits**, while outdoor water **evaporates**!",
+     "who": "maya"
+    },
+    {
+     "id": "t5",
+     "start": 668.008,
+     "end": 678.035,
+     "cap": "**Mr Lim:** Trap 5: dividing by the **new** value in percentage increase — always divide by **old**! And on **evaluate** questions, weigh **both sides** then judge.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "t6",
+     "start": 678.335,
+     "end": 688.361,
+     "cap": "**Atlas:** Trap 6: thinking solar panels alone win, calling **Masdar** a finished zero-carbon city, or forgetting real examples like **Curitiba**, **Copenhagen** or **Vauban**!",
+     "who": "atlas"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 689.261,
+   "end": 825.921,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 691.061,
+     "end": 696.501,
+     "cap": "**Maya:** Five quick-fire questions! Say each answer out loud before the timer ring finishes.",
+     "who": "maya"
+    },
+    {
+     "id": "q1",
+     "start": 696.801,
+     "end": 703.905,
+     "cap": "**Mr Lim:** Question 1: Which two groups are in the **1987 Brundtland** definition, and what are the **three pillars**?",
+     "who": "mr_lim"
+    },
+    {
+     "id": "a1",
+     "start": 708.205,
+     "end": 714.541,
+     "cap": "**Maya:** The **present** and **future generations** — across **Social, Economic and Environmental (SEE)**!",
+     "who": "maya"
+    },
+    {
+     "id": "q2",
+     "start": 714.841,
+     "end": 720.175,
+     "cap": "**Atlas:** Question 2: Name Singapore's **Four National Taps**, and how much demand **NEWater** can meet.",
+     "who": "atlas"
+    },
+    {
+     "id": "a2",
+     "start": 724.475,
+     "end": 733.733,
+     "cap": "**Atlas:** **Local catchment**, **Imported water** (Johor, to **2061**), **NEWater** (**up to about 40%**) and **Desalination** (up to **25%**)!",
+     "who": "atlas"
+    },
+    {
+     "id": "q3",
+     "start": 734.033,
+     "end": 738.727,
+     "cap": "**Compass:** Question 3: How do **ERP** and **COE** differ in Singapore?",
+     "who": "compass"
+    },
+    {
+     "id": "a3",
+     "start": 743.027,
+     "end": 753.757,
+     "cap": "**Compass:** **ERP** (1998) charges drivers at peak times on busy roads; **COE** is a 10-year bidding certificate needed to **own** a car!",
+     "who": "compass"
+    },
+    {
+     "id": "q4",
+     "start": 754.057,
+     "end": 760.159,
+     "cap": "**Monsoon:** Question 4: Why does removing lawns save more water in **Las Vegas** than shorter showers?",
+     "who": "monsoon"
+    },
+    {
+     "id": "a4",
+     "start": 764.459,
+     "end": 772.523,
+     "cap": "**Maya:** Indoor water returns to **Lake Mead** for **return-flow credits**, while outdoor water **evaporates** in the Mojave Desert heat and is lost!",
+     "who": "maya"
+    },
+    {
+     "id": "q5",
+     "start": 772.823,
+     "end": 785.324,
+     "cap": "**Mr Lim:** Question 5: Country Y has a **4.0 gha** footprint and **1.6 gha** biocapacity. How many Earths — and which Brazilian city pioneered **BRT**?",
+     "who": "mr_lim"
+    },
+    {
+     "id": "a5",
+     "start": 789.624,
+     "end": 801.336,
+     "cap": "**Mr Lim:** **4.0 ÷ 1.6 = 2.5 Earths** — and **Curitiba, Brazil** pioneered bus rapid transit in the 1970s!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "outro",
+     "start": 801.636,
+     "end": 807.567,
+     "cap": "**Mr Lim:** Brilliant work! Now head to **Practise** for the Quick check, flashcards and eco-city drills.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "sting1",
+     "start": 807.867,
+     "end": 815.248,
+     "cap": "**Maya:** Good news, Monsoon — we swapped your desert fountain for a **wetland park**, and Room G3 scored **21 out of 24**!",
+     "who": "maya"
+    },
+    {
+     "id": "sting2",
+     "start": 815.548,
+     "end": 824.721,
+     "cap": "**Monsoon:** Twenty-one out of twenty-four — **87.5%**! And Compass didn't faint once… wait, why is he guarding my watering can?!",
+     "who": "monsoon"
+    }
+   ]
+  }
+ ],
+ "total": 825.921
+}

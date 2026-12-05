@@ -1,0 +1,535 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Coral Reefs & Their Threats",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 52.2,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.024,
+     "cap": "Room G3, East Coast International School, Singapore. Minutes before a boat trip to Singapore's Southern Islands.",
+     "who": "narr"
+    },
+    {
+     "id": "water",
+     "start": 8.324,
+     "end": 13.977,
+     "cap": "**Monsoon:** Snorkel packed, watering can full! I can't wait to water those colourful **coral plants**!",
+     "who": "monsoon"
+    },
+    {
+     "id": "animal",
+     "start": 14.277,
+     "end": 21.701,
+     "cap": "**Maya:** Stop, Monsoon! Coral looks like colourful rocks and plants, yet it is an **animal** — and still gets most of its food from **sunlight**!",
+     "who": "maya"
+    },
+    {
+     "id": "mud",
+     "start": 22.001,
+     "end": 27.847,
+     "cap": "**Atlas:** And drop that watering can! Pouring fresh, muddy water on coral is the fastest way to stress a reef!",
+     "who": "atlas"
+    },
+    {
+     "id": "panic",
+     "start": 28.147,
+     "end": 35.421,
+     "cap": "**Compass:** Wait — a rock-building animal that needs sunshine?! Did anyone bring the reef types and growth-conditions checklist?!",
+     "who": "compass"
+    },
+    {
+     "id": "lim",
+     "start": 35.721,
+     "end": 45.3,
+     "cap": "**Mr Lim:** Right here. Today: how tiny animals build giant reefs, where they grow, why they matter from Singapore to Australia, and what threatens them.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "title",
+     "start": 45.6,
+     "end": 50.4,
+     "cap": "**FIELD TRIP PANIC** — Episode 13: Coral Reefs & Their Threats.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "polyps",
+   "title": "What is a coral reef?",
+   "short": "Polyps & reef types",
+   "card": true,
+   "start": 52.2,
+   "end": 148.775,
+   "lines": [
+    {
+     "id": "polyp",
+     "start": 54.0,
+     "end": 68.763,
+     "cap": "**Mr Lim:** A **coral reef** is limestone built by tiny soft animals called **polyps**, millimetres wide and related to jellyfish. Stinging **tentacles** around each **mouth** catch tiny drifting animals (**zooplankton**) at night.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "cup",
+     "start": 69.063,
+     "end": 81.009,
+     "cap": "**Maya:** Each polyp takes dissolved calcium and carbonate from sea water to build a hard **calcium carbonate** (limestone) cup. Joined in a **colony**, new polyps build on old skeletons for millennia.",
+     "who": "maya"
+    },
+    {
+     "id": "slow",
+     "start": 81.309,
+     "end": 94.664,
+     "cap": "**Compass:** Reefs grow slowly! At **4 mm a year**, **1 metre (1,000 mm)** takes **1,000 ÷ 4 = 250 years** — so damage takes ages to repair!",
+     "who": "compass"
+    },
+    {
+     "id": "zoox",
+     "start": 94.964,
+     "end": 110.281,
+     "cap": "**Maya:** Inside coral tissue live microscopic algae called **zooxanthellae**. They **photosynthesise** (make food from sunlight), giving up to **90%** of coral's food and colour; coral gives shelter and CO₂ — both benefit, called **symbiosis**!",
+     "who": "maya"
+    },
+    {
+     "id": "types",
+     "start": 110.581,
+     "end": 124.64,
+     "cap": "**Atlas:** Three types! **Fringing reefs** hug the shore (Red Sea; Singapore). **Barrier reefs** sit offshore behind a wide, sheltered **lagoon** (Great Barrier Reef; Belize). **Atolls** ring a lagoon with **no central island** (Maldives; Bikini).",
+     "who": "atlas"
+    },
+    {
+     "id": "darwin",
+     "start": 124.94,
+     "end": 138.913,
+     "cap": "**Mr Lim:** In **1842**, **Darwin** linked all three via **subsidence** (sinking) — **F → B → A** backwards! A **fringing reef** rings a volcano; as it sinks, coral grows upwards into a **barrier reef**, then an **atoll**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "drill",
+     "start": 139.213,
+     "end": 147.875,
+     "cap": "**Atlas:** Proof came in the **1950s**: drill holes on **Enewetak Atoll** cut through **over 1,000 metres** of reef limestone before reaching volcanic rock!",
+     "who": "atlas"
+    }
+   ]
+  },
+  {
+   "id": "where",
+   "title": "Where coral reefs grow",
+   "short": "Where reefs grow",
+   "card": true,
+   "start": 148.775,
+   "end": 264.465,
+   "lines": [
+    {
+     "id": "cond1",
+     "start": 150.575,
+     "end": 166.191,
+     "cap": "**Maya:** Corals are fussy — remember **Wear Clean Swim Suits**! **Warm** (**18–29 °C**, best **23–29 °C**), **Clear** (low **sediment** mud), **Shallow & sunlit** (top **25 m**), and **Salty** (**32–42 parts per thousand**).",
+     "who": "maya"
+    },
+    {
+     "id": "cond2",
+     "start": 166.491,
+     "end": 177.904,
+     "cap": "**Mr Lim:** Add two more: **clean water** low in nutrients (extra fertiliser or sewage feeds coral-smothering seaweed) and a **hard surface** like rock so young polyps can attach.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "sites",
+     "start": 178.204,
+     "end": 196.252,
+     "cap": "**Compass:** Compare three survey sites! **Site A** (24–29 °C, clear, 10 m) is ideal! **Site B** hits **14 °C** in winter — below 18 °C, too cold! **Site C** is muddy by a river — blocks light and lowers **salinity** (saltiness)!",
+     "who": "compass"
+    },
+    {
+     "id": "clocc",
+     "start": 196.552,
+     "end": 209.139,
+     "cap": "**Atlas:** Using **CLOCC** (continents, latitude, oceans, countries, compass), most reefs lie between **30°N and 30°S** — especially the **Indian Ocean**, western **Pacific Ocean**, and **Caribbean Sea**.",
+     "who": "atlas"
+    },
+    {
+     "id": "gaps",
+     "start": 209.439,
+     "end": 220.745,
+     "cap": "**Monsoon:** Yet gaps appear! Cold currents — the **Humboldt** off Peru and **Benguela** off Namibia — chill western coasts, while muddy rivers like the **Amazon** and **Ganges** pour fresh water out!",
+     "who": "monsoon"
+    },
+    {
+     "id": "bermuda",
+     "start": 221.045,
+     "end": 233.696,
+     "cap": "**Compass:** Spot the **anomaly**: **Bermuda** at **32°N** still grows coral! The warm **Gulf Stream** keeps winter seas above 18 °C — water temperature beats latitude!",
+     "who": "compass"
+    },
+    {
+     "id": "triangle",
+     "start": 233.996,
+     "end": 246.327,
+     "cap": "**Atlas:** The **Coral Triangle** — **Indonesia, Malaysia, the Philippines, Papua New Guinea, Timor-Leste, Solomon Islands** — holds roughly **three-quarters** of hard coral species (about **600**): the 'Amazon of the seas'!",
+     "who": "atlas"
+    },
+    {
+     "id": "sg",
+     "start": 246.627,
+     "end": 263.565,
+     "cap": "**Mr Lim:** At **1°N** lies **Singapore**. Reclamation buried roughly **60%** of original reef, yet **over 250 hard coral species** survive on fringing reefs around **Pulau Hantu**, **Kusu Island**, and the **Sisters' Islands**!",
+     "who": "mr_lim"
+    }
+   ]
+  },
+  {
+   "id": "value",
+   "title": "Why reefs matter",
+   "short": "Why reefs matter",
+   "card": true,
+   "start": 264.465,
+   "end": 362.384,
+   "lines": [
+    {
+     "id": "bio",
+     "start": 266.265,
+     "end": 277.38,
+     "cap": "**Atlas:** Reefs cover **less than 1%** of the sea floor, yet support about **25%** of all marine species! Their caves and branches form an underwater city — the 'rainforests of the sea'.",
+     "who": "atlas"
+    },
+    {
+     "id": "web",
+     "start": 277.68,
+     "end": 293.509,
+     "cap": "**Mr Lim:** In reef **food webs**, sunlight powers **producers** (food-makers: zooxanthellae, seaweed, phytoplankton). Energy flows to **parrotfish**, **sea urchins**, and **butterflyfish**, then predators like **groupers**, **moray eels**, and **reef sharks**.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "parrot",
+     "start": 293.809,
+     "end": 303.857,
+     "cap": "**Maya:** Remove one link and trouble follows! Overfish **parrotfish** and seaweed smothers coral. Parrotfish also crunch coral with beak-like teeth into fine **white beach sand**!",
+     "who": "maya"
+    },
+    {
+     "id": "facts",
+     "start": 304.157,
+     "end": 315.357,
+     "cap": "**Maya:** Roughly **half a billion people** rely on reefs — remember **FACTS**: **F**ood, **A**nimals (biodiversity), **C**oastal protection, **T**ourism and jobs, and **S**cience and medicine!",
+     "who": "maya"
+    },
+    {
+     "id": "waves",
+     "start": 315.657,
+     "end": 332.148,
+     "cap": "**Monsoon:** Watch my **400-unit** storm wave hit a healthy reef! It absorbs up to **97%** of wave energy — just **3%** gets through: **0.03 × 400 = 12 units** reaching beaches and low **Maldives** islands!",
+     "who": "monsoon"
+    },
+    {
+     "id": "jobsmed",
+     "start": 332.448,
+     "end": 349.259,
+     "cap": "**Mr Lim:** Back exam answers with figures! Australia's **Great Barrier Reef** (2,300 km long, World Heritage since 1981) supported roughly **64,000 jobs** (2017). And scientists made a painkiller from **cone-snail venom**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "simp",
+     "start": 349.559,
+     "end": 361.484,
+     "cap": "**Maya:** In Singapore, **Sisters' Islands Marine Park** opened in **2014** — **40 hectares** protecting coral, giant clams, and young fish, with intertidal walks, dive trails, and coral nurseries!",
+     "who": "maya"
+    }
+   ]
+  },
+  {
+   "id": "bleaching",
+   "title": "Coral bleaching & climate change",
+   "short": "Bleaching & CO₂",
+   "card": true,
+   "start": 362.384,
+   "end": 477.839,
+   "lines": [
+    {
+     "id": "what",
+     "start": 364.184,
+     "end": 374.957,
+     "cap": "**Maya:** **Coral bleaching** happens when stressed coral expels its zooxanthellae, revealing white limestone through clear tissue. It is NOT chemical bleach, and **bleached coral is NOT yet dead!**",
+     "who": "maya"
+    },
+    {
+     "id": "heat",
+     "start": 375.257,
+     "end": 392.58,
+     "cap": "**Mr Lim:** Use **HEAT**! **H**otter sea water (a **marine heatwave**, **≥ 1 °C** above summer max for weeks) damages the algae; polyps **E**xpel them; **A**lgae gone cuts up to **90%** of food; **T**ime decides — cool fast to recover, stay hot to starve.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "dhw",
+     "start": 392.88,
+     "end": 411.653,
+     "cap": "**Compass:** **Degree Heating Weeks (DHW)** adds **(°C above summer max × weeks)** for ≥ 1 °C weeks. Above 29 °C: **1 °C × 3 (3)** plus **2 °C × 2 (4)** = **7 DHW** — over **4** (bleaching), under **8** (widespread death)!",
+     "who": "compass"
+    },
+    {
+     "id": "gbr",
+     "start": 411.953,
+     "end": 428.039,
+     "cap": "**Atlas:** Great Barrier Reef mass bleaching struck in **1998, 2002**, **2016** (roughly **30%** of shallow corals died), **2017**, **2020**, **2022** (even during a cooler **La Niña** year!), **2024**, and **2025**.",
+     "who": "atlas"
+    },
+    {
+     "id": "global",
+     "start": 428.339,
+     "end": 443.037,
+     "cap": "**Mr Lim:** In **April 2024**, **NOAA** and **ICRI** declared the **fourth global bleaching event** — by **2025**, bleaching-level heat had reached **over 80%** of world reef area.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "pct",
+     "start": 443.337,
+     "end": 457.524,
+     "cap": "**Maya:** Exam maths alert! Coral cover dropping **40% → 26%** is **14 percentage points** (40 − 26), NOT a 14% drop! **Percentage decrease = 14 ÷ 40 × 100 = 35%**!",
+     "who": "maya"
+    },
+    {
+     "id": "acid",
+     "start": 457.824,
+     "end": 476.939,
+     "cap": "**Monsoon:** CO₂'s second blow is **ocean acidification**! Sea water absorbs a **quarter** of human CO₂, making weak **carbonic acid**. pH fell **8.2 → 8.1** (still alkaline, yet **30%** more acidity) — less **carbonate**, weaker skeletons!",
+     "who": "monsoon"
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "title": "Local threats & combined stresses",
+   "short": "Local threats",
+   "card": true,
+   "start": 477.839,
+   "end": 563.425,
+   "lines": [
+    {
+     "id": "land",
+     "start": 479.639,
+     "end": 489.943,
+     "cap": "**Maya:** Warming is **global**, yet many **local** threats start inland! Rain washes soil and fertiliser off sugar-cane and cattle farms beside the Great Barrier Reef into **river plumes**.",
+     "who": "maya"
+    },
+    {
+     "id": "runoff",
+     "start": 490.243,
+     "end": 502.467,
+     "cap": "**Mr Lim:** Trace cause, process, effect! **Sediment** clouds the sea, blocking sunlight for zooxanthellae and smothering polyps. **Fertiliser** feeds fast-growing **seaweed** that shades coral.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "cots",
+     "start": 502.767,
+     "end": 513.54,
+     "cap": "**Atlas:** Nutrients also feed plankton eaten by spiny **crown-of-thorns starfish** larvae! They are **native** Indo-Pacific species — not invasive — yet outbreaks of thousands strip whole reefs!",
+     "who": "atlas"
+    },
+    {
+     "id": "fish",
+     "start": 513.84,
+     "end": 531.312,
+     "cap": "**Compass:** **Overfishing** removes grazers like parrotfish. Illegal **blast fishing** (homemade bombs in parts of South-East Asia: Indonesia, the Philippines, Sabah) smashes coral into **rubble**, and **cyanide fishing** squirts poison for live fish!",
+     "who": "compass"
+    },
+    {
+     "id": "coast",
+     "start": 531.612,
+     "end": 544.049,
+     "cap": "**Monsoon:** Add **sewage** (nutrients and disease), **dredging and reclamation** (stirring mud and burying reefs, as in Singapore), and **careless tourism** — anchors, kicking coral, and some sunscreens!",
+     "who": "monsoon"
+    },
+    {
+     "id": "sort",
+     "start": 544.349,
+     "end": 562.525,
+     "cap": "**Mr Lim:** Sort cleanly: **local human** (blast fishing, sewage, anchors), **global human** (heatwaves, acidification), and **natural** (cyclones, native starfish, El Niño). **Combined stresses** cut recovery — reefs need local care and global emission cuts!",
+     "who": "mr_lim"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 563.425,
+   "end": 641.74,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 565.225,
+     "end": 571.092,
+     "cap": "**Mr Lim:** Before our ferry to Sisters' Islands — four memory hooks and six classic exam traps.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "hooks",
+     "start": 571.392,
+     "end": 577.536,
+     "cap": "**Maya:** **F → B → A** (Fringing, Barrier, Atoll)! **Wear Clean Swim Suits**! **FACTS** for reef value! And **HEAT** for bleaching!",
+     "who": "maya"
+    },
+    {
+     "id": "t1",
+     "start": 577.836,
+     "end": 583.916,
+     "cap": "**Maya:** Trap 1: calling coral a plant or rock. Coral is an **animal** (a polyp colony) with algae inside!",
+     "who": "maya"
+    },
+    {
+     "id": "t2",
+     "start": 584.216,
+     "end": 594.819,
+     "cap": "**Compass:** Trap 2: swapping fringing and barrier reefs, or putting an island inside an atoll. Barrier = wide **lagoon**; atoll = **no central island**!",
+     "who": "compass"
+    },
+    {
+     "id": "t3",
+     "start": 595.119,
+     "end": 607.044,
+     "cap": "**Atlas:** Trap 3: saying reefs grow 'on the Equator' or dropping units. Remember **CLOCC** (**30°N–30°S**, named oceans) and **18–29 °C**!",
+     "who": "atlas"
+    },
+    {
+     "id": "t4",
+     "start": 607.344,
+     "end": 615.621,
+     "cap": "**Monsoon:** Trap 4: saying bleached coral is dead, or caused by bleach. It is **heat-stressed and alive** — cool water lets it recover!",
+     "who": "monsoon"
+    },
+    {
+     "id": "t5",
+     "start": 615.921,
+     "end": 630.705,
+     "cap": "**Maya:** Trap 5: mixing **percentage points** and **percentage change** (40% → 26% = 14 points, **35% decrease**!), or calling acidified oceans acidic (**pH 8.1**, still alkaline).",
+     "who": "maya"
+    },
+    {
+     "id": "t6",
+     "start": 631.005,
+     "end": 640.84,
+     "cap": "**Mr Lim:** Trap 6: writing vague 'pollution' without **cause → process → effect**. Name **sediment**, **fertiliser**, or **sewage** and explain how it harms coral!",
+     "who": "mr_lim"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 641.74,
+   "end": 773.152,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 643.54,
+     "end": 648.98,
+     "cap": "**Maya:** Five quick-fire questions! Say each answer out loud before the timer ring finishes.",
+     "who": "maya"
+    },
+    {
+     "id": "q1",
+     "start": 649.28,
+     "end": 656.875,
+     "cap": "**Mr Lim:** Question 1: What kind of living thing is a coral polyp, and what are the microscopic algae inside its tissue called?",
+     "who": "mr_lim"
+    },
+    {
+     "id": "a1",
+     "start": 661.175,
+     "end": 668.065,
+     "cap": "**Maya:** **An animal**, and **zooxanthellae**! Their **symbiotic** partnership gives up to **90%** of coral's food and colour!",
+     "who": "maya"
+    },
+    {
+     "id": "q2",
+     "start": 668.365,
+     "end": 674.467,
+     "cap": "**Atlas:** Question 2: Put Darwin's three reef types in order as a volcano sinks — and which has **no central island**?",
+     "who": "atlas"
+    },
+    {
+     "id": "a2",
+     "start": 678.767,
+     "end": 684.313,
+     "cap": "**Compass:** **Fringing → barrier → atoll** (**F → B → A**)! The **atoll** has no central island left!",
+     "who": "compass"
+    },
+    {
+     "id": "q3",
+     "start": 684.613,
+     "end": 693.595,
+     "cap": "**Compass:** Question 3: Name the cold current off western South America, and the warm current giving **Bermuda** reefs at **32°N**.",
+     "who": "compass"
+    },
+    {
+     "id": "a3",
+     "start": 697.895,
+     "end": 705.063,
+     "cap": "**Atlas:** Cold **Humboldt (Peru) Current** off South America, and warm **Gulf Stream** keeping Bermuda above 18 °C!",
+     "who": "atlas"
+    },
+    {
+     "id": "q4",
+     "start": 705.363,
+     "end": 718.568,
+     "cap": "**Mr Lim:** Question 4: Above a **29 °C** summer max, water stays at **30 °C** for 3 weeks and **31 °C** for 2 weeks. Find **DHW** — and is bleached coral dead?",
+     "who": "mr_lim"
+    },
+    {
+     "id": "a4",
+     "start": 722.868,
+     "end": 732.788,
+     "cap": "**Maya:** **7 DHW** (**1×3 + 2×2 = 7**) — and **NO!** Bleached coral is stressed, **not yet dead**, and can recover if water cools fast!",
+     "who": "maya"
+    },
+    {
+     "id": "q5",
+     "start": 733.088,
+     "end": 739.36,
+     "cap": "**Monsoon:** Question 5: Give **two ways** fertiliser washed off inland farms damages an offshore coral reef!",
+     "who": "monsoon"
+    },
+    {
+     "id": "a5",
+     "start": 743.66,
+     "end": 751.276,
+     "cap": "**Mr Lim:** Feeds fast-growing **seaweed** that shades coral, AND feeds plankton eaten by **crown-of-thorns starfish** larvae!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "outro",
+     "start": 751.576,
+     "end": 756.077,
+     "cap": "**Mr Lim:** Brilliant work! Now head to **Practise** for the Quick check and skill drills.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "sting1",
+     "start": 756.377,
+     "end": 762.436,
+     "cap": "**Maya:** Before we board for Sisters' Islands, Monsoon — swap your watering can for this snorkel mask and sun hat!",
+     "who": "maya"
+    },
+    {
+     "id": "sting2",
+     "start": 762.736,
+     "end": 771.952,
+     "cap": "**Monsoon:** Deal! Zero fresh muddy rain today — just **warm, clear, shallow, salty** seas for Singapore's 250-plus coral species!",
+     "who": "monsoon"
+    }
+   ]
+  }
+ ],
+ "total": 773.152
+}

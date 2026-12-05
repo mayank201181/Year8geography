@@ -1,0 +1,563 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Studying Demography",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 61.503,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.213,
+     "cap": "Room G3, East Coast International School, Singapore. Year 8 is about to count the nation.",
+     "who": "narr"
+    },
+    {
+     "id": "mystery",
+     "start": 7.513,
+     "end": 15.663,
+     "cap": "**Maya:** Wait — Singapore's **Census 2020** counted roughly **4 million residents**, yet my family never got a form or a visit! How?!",
+     "who": "maya"
+    },
+    {
+     "id": "panic",
+     "start": 15.963,
+     "end": 23.685,
+     "cap": "**Compass:** NO FORM?! Did they skip Room G3?! Without headcounts, how can planners build schools or MRT lines?!",
+     "who": "compass"
+    },
+    {
+     "id": "rain",
+     "start": 23.985,
+     "end": 29.511,
+     "cap": "**Monsoon:** Easy! I'll rain on the playground so everyone dashes inside — instant headcount!",
+     "who": "monsoon"
+    },
+    {
+     "id": "atlas",
+     "start": 29.811,
+     "end": 35.293,
+     "cap": "**Atlas:** Stop raining indoors, Monsoon! Yesterday you thought a **population pyramid** was in Egypt!",
+     "who": "atlas"
+    },
+    {
+     "id": "crack",
+     "start": 35.593,
+     "end": 43.337,
+     "cap": "**Maya:** Cracked it! Singapore uses a **register-based census** — birth, death, ID, and address records plus a large sample survey!",
+     "who": "maya"
+    },
+    {
+     "id": "lim",
+     "start": 43.637,
+     "end": 55.051,
+     "cap": "**Mr Lim:** Spot on. That's **demography** — counting people, charting their ages, and seeing who supports whom: censuses, class surveys, pyramids, and dependency ratios.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "title",
+     "start": 55.351,
+     "end": 59.703,
+     "cap": "**FIELD TRIP PANIC** — Episode 4: Studying Demography.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "census",
+   "title": "Demography & the census",
+   "short": "Demography & census",
+   "card": true,
+   "start": 61.503,
+   "end": 178.367,
+   "lines": [
+    {
+     "id": "def",
+     "start": 63.303,
+     "end": 77.02,
+     "cap": "**Mr Lim:** **Demography** studies human populations — size, structure, and change from **births, deaths, and migration**: **(births − deaths) + (immigrants − emigrants)**.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "count",
+     "start": 77.32,
+     "end": 91.613,
+     "cap": "**Compass:** A **census** counts everyone on a fixed date, usually every **10 years**. Think **COUNT**: **C**ompulsory, **O**fficial, **U**niversal, **N**ationwide, **T**imed — recording age, sex, language, job, and housing, not just heads!",
+     "who": "compass"
+    },
+    {
+     "id": "why",
+     "start": 91.913,
+     "end": 102.9,
+     "cap": "**Maya:** Governments run one to **plan services** (schools, hospitals, HDB flats, eldercare), **share funds** fairly, **spot trends** like ageing, and set a **baseline** between each census.",
+     "who": "maya"
+    },
+    {
+     "id": "three",
+     "start": 103.2,
+     "end": 115.531,
+     "cap": "**Atlas:** Three sources: a **full census** is complete yet costly and dates over 10 years; a **sample survey** is quicker yet may miss groups; **administrative records** are cheap and current yet only hold form fields.",
+     "who": "atlas"
+    },
+    {
+     "id": "sample",
+     "start": 115.831,
+     "end": 129.868,
+     "cap": "**Mr Lim:** Fair **sampling**: **random** (equal chance), **systematic** (regular steps — **1 in 8** of **48,000** is **6,000**, or **12.5%**), and **stratified** (matching age or region shares).",
+     "who": "mr_lim"
+    },
+    {
+     "id": "bias",
+     "start": 130.168,
+     "end": 139.469,
+     "cap": "**Maya:** Watch the trap! A **bigger** sample isn't always better — asking thousands at a single MRT station at rush hour is huge, yet still **biased**!",
+     "who": "maya"
+    },
+    {
+     "id": "sg2020",
+     "start": 139.769,
+     "end": 157.945,
+     "cap": "**Atlas:** **SingStat** runs a census every 10 years since **1970** (**register-based** since **2000**). Census 2020 (~**150k** households) found **4.04M residents**, **median age** up from **37** to **41.5**!",
+     "who": "atlas"
+    },
+    {
+     "id": "limits",
+     "start": 158.245,
+     "end": 177.467,
+     "cap": "**Compass:** Limits: **undercounting** (homeless, undocumented, remote/conflict zones), wrong answers, 10-yr lag, cost — **Nigeria** had no census since **2006** (~**220–230M** uncertain)!",
+     "who": "compass"
+    }
+   ]
+  },
+  {
+   "id": "classcensus",
+   "title": "Running a class census",
+   "short": "Class census",
+   "card": true,
+   "start": 178.367,
+   "end": 289.812,
+   "lines": [
+    {
+     "id": "prim",
+     "start": 180.167,
+     "end": 188.807,
+     "cap": "**Mr Lim:** A class census is **primary data** — collected yourself — unlike **secondary data** published by others, like Census 2020.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "chaos",
+     "start": 189.107,
+     "end": 200.712,
+     "cap": "**Maya:** Class 8C (**28** students) tried an open question: 'How do you get to school?' Wei Ling: 'MRT, then walk.' Arjun: 'Mostly bus, sometimes Dad.' Zara: 'It depends.' Uncountable!",
+     "who": "maya"
+    },
+    {
+     "id": "closed",
+     "start": 201.012,
+     "end": 214.004,
+     "cap": "**Compass:** Use a **closed question**: 'What is your **main** (longest) way to school?' Non-overlapping boxes covering everyone, one tick each, and NO **leading questions** like 'Don't you agree cars are bad?'",
+     "who": "compass"
+    },
+    {
+     "id": "ethics",
+     "start": 214.304,
+     "end": 229.237,
+     "cap": "**Mr Lim:** Collect **ethically**: ask **consent**, allow skipping, keep it **anonymous** (no names), skip sensitive topics (address, income, health), and store safely — following Singapore's **Personal Data Protection Act (2012)**.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "tally",
+     "start": 229.537,
+     "end": 244.812,
+     "cap": "**Maya:** Use **five-bar gates** to tally a **frequency table**. In 8C (**28**): MRT **9** (**32.1%**), Bus **7** (**25.0%**), Car **6** (**21.4%**), School bus **4** (**14.3%**), Walk/cycle **2** (**7.1%**) — **99.9%**!",
+     "who": "maya"
+    },
+    {
+     "id": "charts",
+     "start": 245.112,
+     "end": 258.403,
+     "cap": "**Monsoon:** Pick the chart: **bar chart** for categories (with gaps), **pie chart** for shares (**angle = frequency ÷ total × 360°**), and **histogram** for continuous data like height (no gaps!).",
+     "who": "monsoon"
+    },
+    {
+     "id": "analyse",
+     "start": 258.703,
+     "end": 275.428,
+     "cap": "**Mr Lim:** Analyse with **TEA**: **16 of 28 (57%)** take MRT or bus, supporting 8C's hypothesis! For 8C's siblings (0: 6, 1: 12, 2: 7, 3: 3): **mode = 1**, **median = 1**, **mean = 35 ÷ 28 = 1.25**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "eval",
+     "start": 275.728,
+     "end": 288.912,
+     "cap": "**Maya:** Marcus claims '32% of Singapore's students take the MRT!' Wrong — **28** students on one day (maybe rainy!) can't represent Singapore. Survey more classes, different days, with a **stratified sample**.",
+     "who": "maya"
+    }
+   ]
+  },
+  {
+   "id": "pyramids",
+   "title": "Population pyramids",
+   "short": "Population pyramids",
+   "card": true,
+   "start": 289.812,
+   "end": 431.808,
+   "lines": [
+    {
+     "id": "anat",
+     "start": 291.612,
+     "end": 305.265,
+     "cap": "**Atlas:** A **population pyramid** puts two horizontal bar charts back to back — **males** left, **females** right (check labels!). Each bar is a **cohort** (usually 5-year bands; ours uses 10-year). Check the axis: **%** or **numbers**!",
+     "who": "atlas"
+    },
+    {
+     "id": "read",
+     "start": 305.565,
+     "end": 321.501,
+     "cap": "**Compass:** **Base–Sides–Top = Births–Deaths–Lifespan**! Wide **base** = high **birth rate**; steep **sides** = higher **death rate**; wide **top** = long **life expectancy** — wider on the female side as women live longer on average!",
+     "who": "compass"
+    },
+    {
+     "id": "exp",
+     "start": 321.801,
+     "end": 333.3,
+     "cap": "**Atlas:** Shape 1: **Expansive (youthful)** — wide base, pointed top ('prams at the bottom'). **Niger** has about **half under 15** and **6–7 children per woman** (early 2020s) — needing schools and healthcare!",
+     "who": "atlas"
+    },
+    {
+     "id": "con",
+     "start": 333.6,
+     "end": 354.869,
+     "cap": "**Mr Lim:** Shape 2: **Constrictive (ageing)** — narrow base, wide top. **Japan**: ~**29% 65+**, falling since ~**2010**. **Singapore** resident **TFR** (~**2.1** replaces): ~**0.97** (2023)!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "stat",
+     "start": 355.169,
+     "end": 365.516,
+     "cap": "**Maya:** Shape 3: **Stationary (column-like)** — bars keep similar widths up to old age, showing low birth and death rates and little change, roughly like some northern European countries.",
+     "who": "maya"
+    },
+    {
+     "id": "cohorts",
+     "start": 365.816,
+     "end": 378.829,
+     "cap": "**Maya:** Adding cohorts? Count **BOTH** sexes! On Niger-type, under 20 is 0–9 (**17.5 + 17 = 34.5%**) plus 10–19 (**12 + 12 = 24%**) = **58.5%**! On Japan-type, 70+ is **13% + 10% = 23%**!",
+     "who": "maya"
+    },
+    {
+     "id": "desc",
+     "start": 379.129,
+     "end": 396.985,
+     "cap": "**Mr Lim:** To **describe** Japan-type (**NO reasons!**): narrow base (**3.5%** each sex at 0–9), widest at **40–59** (**7%** each), wide top (**6.5%** women vs **3.5%** men at 80+).",
+     "who": "mr_lim"
+    },
+    {
+     "id": "bulge",
+     "start": 397.285,
+     "end": 412.688,
+     "cap": "**Atlas:** **Bulges** come from baby booms (post-war Japan and Singapore) or **immigration** — **Qatar** has a huge male bulge aged **20–49** from migrant workers, and Singapore's total pyramid bulges more at 25–45 than its resident one!",
+     "who": "atlas"
+    },
+    {
+     "id": "notch",
+     "start": 412.988,
+     "end": 430.908,
+     "cap": "**Monsoon:** **Notches** show war, famine (**China 1959–61**), emigration, or birth dips — Japan's **1966 'Fire Horse'** year saw a quarter fewer births! And **ageing** doesn't always mean shrinking — Singapore can still grow via immigration!",
+     "who": "monsoon"
+    }
+   ]
+  },
+  {
+   "id": "dependency",
+   "title": "Calculating dependency ratio",
+   "short": "Dependency ratio",
+   "card": true,
+   "start": 431.808,
+   "end": 529.513,
+   "lines": [
+    {
+     "id": "groups",
+     "start": 433.608,
+     "end": 443.997,
+     "cap": "**Mr Lim:** Demographers split populations into **young dependants** (**0–14**), **working age** (**15–64**, economically active), and **elderly dependants** (**65+**).",
+     "who": "mr_lim"
+    },
+    {
+     "id": "form",
+     "start": 444.297,
+     "end": 459.977,
+     "cap": "**Compass:** **Y + O over W, times 100**: **(0–14 + 65+) ÷ (15–64) × 100** = dependants per **100** workers! Works with numbers or percentages — and is **NOT a percentage** of everyone!",
+     "who": "compass"
+    },
+    {
+     "id": "split",
+     "start": 460.277,
+     "end": 472.843,
+     "cap": "**Maya:** Split it into the **young dependency ratio** — **(0–14) ÷ (15–64) × 100** — and the **old-age dependency ratio** — **(65+) ÷ (15–64) × 100**.",
+     "who": "maya"
+    },
+    {
+     "id": "niger",
+     "start": 473.143,
+     "end": 485.537,
+     "cap": "**Atlas:** Around 2023, **Niger** is **49%** young, **48%** working age, **3%** elderly: **(49 + 3) ÷ 48 × 100 ≈ 108.3** (~**108**) — **above 100** means more dependants than workers!",
+     "who": "atlas"
+    },
+    {
+     "id": "japan",
+     "start": 485.837,
+     "end": 503.139,
+     "cap": "**Mr Lim:** **Japan** (2023) is **11%** young, **60%** working age, **29%** elderly: **(11 + 29) ÷ 60 × 100 ≈ 67** overall — and its **old-age** ratio alone is **29 ÷ 60 × 100 ≈ 48**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "town",
+     "start": 503.439,
+     "end": 514.681,
+     "cap": "**Maya:** With numbers: **3,000** young, **10,000** working age, **2,000** elderly. Dependants = **5,000**; **5,000 ÷ 10,000 × 100 = 50** — one dependant per two workers!",
+     "who": "maya"
+    },
+    {
+     "id": "trap",
+     "start": 514.981,
+     "end": 528.613,
+     "cap": "**Compass:** Never divide by the **total** (5,000 ÷ 15,000 × 100 = 33.3 — **WRONG!**), and never forget **× 100** (writing 1.08 instead of **108**)!",
+     "who": "compass"
+    }
+   ]
+  },
+  {
+   "id": "ageing",
+   "title": "Youthful vs ageing futures",
+   "short": "Ageing & dividend",
+   "card": true,
+   "start": 529.513,
+   "end": 611.687,
+   "lines": [
+    {
+     "id": "who",
+     "start": 531.313,
+     "end": 540.721,
+     "cap": "**Maya:** Niger's ratio (**~108**) beats Japan's (**~67**). Does Japan have it easier? No — **WHO** the dependants are changes everything!",
+     "who": "maya"
+    },
+    {
+     "id": "diff",
+     "start": 541.021,
+     "end": 553.8,
+     "cap": "**Atlas:** Niger's dependants are mostly **children** — pressure on schools, vaccinations, maternity care, and later jobs, **yet** they become workers! Japan's are mostly **elderly** — rising pension, hospital, and care costs as the workforce shrinks!",
+     "who": "atlas"
+    },
+    {
+     "id": "sg",
+     "start": 554.1,
+     "end": 575.455,
+     "cap": "**Mr Lim:** **Singapore's old-age support ratio** fell from **>10 (1970)** to **~4 (2020s)**. Responses: retirement age **63→64 (2026)→65 (2030)**, eldercare, and working-age immigrants!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "lim",
+     "start": 575.755,
+     "end": 589.344,
+     "cap": "**Compass:** Three **limitations**: not all **15–64s** work (students, carers, unemployed); many **over-65s** work (and some children in poorer countries); and it ignores **wealth**!",
+     "who": "compass"
+    },
+    {
+     "id": "div",
+     "start": 589.644,
+     "end": 601.612,
+     "cap": "**Maya:** Finally, the **demographic dividend**: when birth rates fall, a big working-age generation supports fewer dependants. With education and jobs, economies surge — as in **East Asia** and **Singapore**!",
+     "who": "maya"
+    },
+    {
+     "id": "flip",
+     "start": 601.912,
+     "end": 610.787,
+     "cap": "**Monsoon:** Decades later, that big generation retires and lives longer, lifting the ratio again — which is why Singapore plans ahead today!",
+     "who": "monsoon"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 611.687,
+   "end": 680.167,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 613.487,
+     "end": 617.903,
+     "cap": "**Mr Lim:** Before the quiz — four memory hooks and six classic exam traps!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "hooks",
+     "start": 618.203,
+     "end": 628.144,
+     "cap": "**Maya:** **COUNT** for a census! **Base–Sides–Top = Births–Deaths–Lifespan**! **Prams at the bottom, pensions at the top**! And **Y + O over W, times 100**!",
+     "who": "maya"
+    },
+    {
+     "id": "t1",
+     "start": 628.444,
+     "end": 640.668,
+     "cap": "**Compass:** Trap 1: dividing by the **total population** instead of 15–64, or forgetting **× 100** (writing 1.08 instead of 108)!",
+     "who": "compass"
+    },
+    {
+     "id": "t2",
+     "start": 640.968,
+     "end": 646.856,
+     "cap": "**Atlas:** Trap 2: adding only **one side** of a pyramid — add **males AND females** — or mixing up left and right!",
+     "who": "atlas"
+    },
+    {
+     "id": "t3",
+     "start": 647.156,
+     "end": 654.601,
+     "cap": "**Compass:** Trap 3: comparing a pyramid in **millions** with one in **percentages** as if they shared a scale — check the axis!",
+     "who": "compass"
+    },
+    {
+     "id": "t4",
+     "start": 654.901,
+     "end": 661.493,
+     "cap": "**Mr Lim:** Trap 4: describing a pyramid without **quoting figures**, or giving **reasons** when asked to **describe**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "t5",
+     "start": 661.793,
+     "end": 671.479,
+     "cap": "**Monsoon:** Trap 5: thinking a high dependency ratio always means old people — Niger is ~108 from **children** — or calling it a percentage!",
+     "who": "monsoon"
+    },
+    {
+     "id": "t6",
+     "start": 671.779,
+     "end": 679.267,
+     "cap": "**Maya:** Trap 6: claiming one class survey proves what all of Singapore does, or assuming bigger biased samples beat fair ones!",
+     "who": "maya"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 680.167,
+   "end": 822.587,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 681.967,
+     "end": 687.407,
+     "cap": "**Maya:** Five quick-fire questions! Say each answer out loud before the timer ring finishes.",
+     "who": "maya"
+    },
+    {
+     "id": "q1",
+     "start": 687.707,
+     "end": 696.944,
+     "cap": "**Mr Lim:** Question 1: Name Singapore's 2020 census method combining records with a survey — and roughly how many residents did it count?",
+     "who": "mr_lim"
+    },
+    {
+     "id": "a1",
+     "start": 701.244,
+     "end": 709.884,
+     "cap": "**Atlas:** A **register-based census** (records + ~150,000 surveyed households), counting about **4.04 million residents**!",
+     "who": "atlas"
+    },
+    {
+     "id": "q2",
+     "start": 710.184,
+     "end": 719.08,
+     "cap": "**Maya:** Question 2: A new town has **48,000 households**. A systematic sample picks **1 in 8**. How many households, and what percentage?",
+     "who": "maya"
+    },
+    {
+     "id": "a2",
+     "start": 723.38,
+     "end": 730.228,
+     "cap": "**Compass:** **6,000 households** (48,000 ÷ 8), which is **12.5%**!",
+     "who": "compass"
+    },
+    {
+     "id": "q3",
+     "start": 730.528,
+     "end": 736.949,
+     "cap": "**Atlas:** Question 3: Give the one-word shape of an ageing pyramid like Japan or Singapore — and what does the **base** show?",
+     "who": "atlas"
+    },
+    {
+     "id": "a3",
+     "start": 741.249,
+     "end": 748.439,
+     "cap": "**Maya:** **Constrictive** — and the **base** shows the **birth rate** (Base–Sides–Top = Births–Deaths–Lifespan)!",
+     "who": "maya"
+    },
+    {
+     "id": "q4",
+     "start": 748.739,
+     "end": 763.181,
+     "cap": "**Compass:** Question 4: A town has **2,400** aged 0–14, **8,000** aged 15–64, and **2,000** aged 65+. Calculate its **dependency ratio**!",
+     "who": "compass"
+    },
+    {
+     "id": "a4",
+     "start": 767.481,
+     "end": 774.692,
+     "cap": "**Mr Lim:** **55**! Dependants = 2,400 + 2,000 = **4,400**; **4,400 ÷ 8,000 × 100 = 55**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "q5",
+     "start": 774.992,
+     "end": 783.931,
+     "cap": "**Monsoon:** Question 5: Niger's ratio (~108) beats Japan's (~67). Why are their planning challenges so different?",
+     "who": "monsoon"
+    },
+    {
+     "id": "a5",
+     "start": 788.231,
+     "end": 798.556,
+     "cap": "**Maya:** Niger's dependants are mostly **children** (schools, future jobs — becoming workers), whereas Japan's are mostly **elderly** (pensions and care as the workforce shrinks)!",
+     "who": "maya"
+    },
+    {
+     "id": "outro",
+     "start": 798.856,
+     "end": 803.357,
+     "cap": "**Mr Lim:** Brilliant work! Now head to **Practise** for the Quick check and skill drills.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "sting1",
+     "start": 803.657,
+     "end": 813.3,
+     "cap": "**Monsoon:** Good news, Compass! Rainy headcount of Room G3 complete: five cast members, **100%** soggy, zero pyramids from Egypt!",
+     "who": "monsoon"
+    },
+    {
+     "id": "sting2",
+     "start": 813.6,
+     "end": 821.387,
+     "cap": "**Compass:** That fails **COUNT**, breaks ethics, AND rusts my dial! Next time, use a **closed question** — indoors, with an umbrella!",
+     "who": "compass"
+    }
+   ]
+  }
+ ],
+ "total": 822.587
+}

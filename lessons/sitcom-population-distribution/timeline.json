@@ -1,0 +1,605 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Where Do People Live?",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 62.463,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.515,
+     "cap": "Room G3, East Coast International School, Singapore. Year 8 is mapping all **8.1 billion** people on Earth.",
+     "who": "narr"
+    },
+    {
+     "id": "butter",
+     "start": 8.815,
+     "end": 15.364,
+     "cap": "**Monsoon:** Easy! Spread everyone evenly like butter on toast — I'll rain on every square kilometre equally!",
+     "who": "monsoon"
+    },
+    {
+     "id": "land",
+     "start": 15.664,
+     "end": 22.469,
+     "cap": "**Atlas:** Drop a blindfold pin on random **land** — boom, empty Sahara! Most land is desert, ice, mountain, or forest.",
+     "who": "atlas"
+    },
+    {
+     "id": "person",
+     "start": 22.769,
+     "end": 30.087,
+     "cap": "**Maya:** Drop a pin on a random **person** instead — you'll probably land in **Asia**, home to **59%** of humanity!",
+     "who": "maya"
+    },
+    {
+     "id": "panic",
+     "start": 30.387,
+     "end": 39.411,
+     "cap": "**Compass:** STOP! Someone shaded Mongolia dark brown without checking the **choropleth key**! It's only **2.2 people per km²**!",
+     "who": "compass"
+    },
+    {
+     "id": "lumpy",
+     "start": 39.711,
+     "end": 47.732,
+     "cap": "**Maya:** Humanity isn't buttered evenly — we're **lumpy**! Crowded into river valleys, coasts, and cities, leaving huge regions almost empty.",
+     "who": "maya"
+    },
+    {
+     "id": "lim",
+     "start": 48.032,
+     "end": 56.245,
+     "cap": "**Mr Lim:** Today we'll describe world **distribution**, calculate **density**, and explain **why** using **physical** and **human** factors.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "title",
+     "start": 56.545,
+     "end": 60.663,
+     "cap": "**FIELD TRIP PANIC** — Episode 2: Where Do People Live?",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "How people are spread out",
+   "short": "World pattern",
+   "card": true,
+   "start": 62.463,
+   "end": 169.152,
+   "lines": [
+    {
+     "id": "def",
+     "start": 64.263,
+     "end": 72.049,
+     "cap": "**Mr Lim:** **Population distribution** is the way people are spread across an area. Globally, that pattern is strikingly **uneven**.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "dense",
+     "start": 72.349,
+     "end": 86.387,
+     "cap": "**Atlas:** **Densely populated** regions pack many people per km²: **East Asia** (eastern China, Japan, South Korea), **South Asia** (Ganges valley, Bangladesh), **Europe**, and **north-east USA** (Boston to Washington DC).",
+     "who": "atlas"
+    },
+    {
+     "id": "small",
+     "start": 86.687,
+     "end": 93.855,
+     "cap": "**Atlas:** Smaller dense clusters include Egypt's **Nile valley**, **Java**, **West Africa** (southern Nigeria), and **south-east Brazil**.",
+     "who": "atlas"
+    },
+    {
+     "id": "sparse",
+     "start": 94.155,
+     "end": 108.427,
+     "cap": "**Monsoon:** **Sparsely populated** areas have few people per km²: the **Sahara**, **northern Canada**, **Siberia**, the **Amazon**, **Himalayas**, **Mongolia**, **Australia's Outback**, and **Antarctica** — zero permanent residents!",
+     "who": "monsoon"
+    },
+    {
+     "id": "table",
+     "start": 108.727,
+     "end": 123.468,
+     "cap": "**Maya:** 2024 shares: **Asia 59%**, **Africa 18%**, **Europe 9%**, **Latin America & Caribbean 8%**, **Northern America 5%**, **Oceania 1%**. Africa plus Europe = **27%**; outside Asia = **100 − 59 = 41%**!",
+     "who": "maya"
+    },
+    {
+     "id": "asia",
+     "start": 123.768,
+     "end": 139.107,
+     "cap": "**Mr Lim:** Three big patterns! First, **Asia dominates**: **India** (~**1.44 billion**, passing China in **2023**) and **China** (~**1.41 billion**) hold over a third of Earth's **8.1 billion** people.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "north",
+     "start": 139.407,
+     "end": 145.38,
+     "cap": "**Atlas:** Second, roughly **90%** live in the **Northern Hemisphere**, because most land sits north of the Equator!",
+     "who": "atlas"
+    },
+    {
+     "id": "coast",
+     "start": 145.68,
+     "end": 154.555,
+     "cap": "**Maya:** Third, roughly **40%** live within **100 km** of the coast, and big clusters follow rivers like the **Nile**, **Ganges**, and **Yangtze**.",
+     "who": "maya"
+    },
+    {
+     "id": "clocc",
+     "start": 154.855,
+     "end": 168.252,
+     "cap": "**Compass:** **Describe** means **WHERE**, not why! Use **CLOCC** — Continents, Latitude, Oceans, Countries, Compass — quote figures, and name an **anomaly** like the dense **Nile** inside the Sahara!",
+     "who": "compass"
+    }
+   ]
+  },
+  {
+   "id": "density",
+   "title": "Population density & maps",
+   "short": "Density & maps",
+   "card": true,
+   "start": 169.152,
+   "end": 293.676,
+   "lines": [
+    {
+     "id": "hook",
+     "start": 170.952,
+     "end": 180.872,
+     "cap": "**Maya:** **Bangladesh** has **173 million** people; **Canada** has **41 million**. To compare crowding fairly across different-sized countries, you need **area**!",
+     "who": "maya"
+    },
+    {
+     "id": "formula",
+     "start": 181.172,
+     "end": 192.201,
+     "cap": "**Mr Lim:** **Population density** is the average number of people per km²: **total population ÷ area (km²)**. Units are always **people per km²**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "diff",
+     "start": 192.501,
+     "end": 200.587,
+     "cap": "**Compass:** **Distribution** is **where** people live — the pattern. **Density** is **how many** per km² — a number. Never confuse them!",
+     "who": "compass"
+    },
+    {
+     "id": "bang",
+     "start": 200.887,
+     "end": 216.012,
+     "cap": "**Maya:** **Bangladesh**: **173,000,000 ÷ 148,000** → cancel three zeros → **1,169** (~**1,170**) **people per km²**! **Canada** (41M ÷ 9.98M km²) is just **4.1 per km²**!",
+     "who": "maya"
+    },
+    {
+     "id": "sg",
+     "start": 216.312,
+     "end": 232.355,
+     "cap": "**Mr Lim:** **Singapore** packs **6.0 million** onto **735 km²** — about **8,160 per km²**! Yet it's wealthy and well run: high density does **NOT** mean poverty or over-population!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "world",
+     "start": 232.655,
+     "end": 248.676,
+     "cap": "**Atlas:** Scale check: **UK** ~**280**, **Egypt** ~**110**, **world average** (ex-Antarctica) ~**60**, **Australia** ~**3.5**, and **Mongolia** (3.5M ÷ 1.564M) is **2.2 per km²** — the most sparsely populated sovereign country, nearly half in **Ulaanbaatar**!",
+     "who": "atlas"
+    },
+    {
+     "id": "hide",
+     "start": 248.976,
+     "end": 260.347,
+     "cap": "**Maya:** Watch out — national **averages hide extremes**! Canada's 4.1 hides crowded Toronto and empty Arctic islands; Egypt's 110 hides the packed Nile beside desert!",
+     "who": "maya"
+    },
+    {
+     "id": "choro",
+     "start": 260.647,
+     "end": 282.044,
+     "cap": "**Compass:** A **choropleth map** shades classes — darker = denser, one colour family, no overlap! On our island, port **D** (600,000 ÷ 50 = **12,000**) is darkest, **B** (45,000 ÷ 150 = **300**) is pale-mid, and mountain **F** (**5**) is palest!",
+     "who": "compass"
+    },
+    {
+     "id": "dot",
+     "start": 282.344,
+     "end": 292.776,
+     "cap": "**Mr Lim:** Choropleths colour a whole district one flat shade. A **dot map** — one dot per fixed number of people — shows where people truly cluster inside each border.",
+     "who": "mr_lim"
+    }
+   ]
+  },
+  {
+   "id": "physical",
+   "title": "Physical factors",
+   "short": "Physical factors",
+   "card": true,
+   "start": 293.676,
+   "end": 399.277,
+   "lines": [
+    {
+     "id": "def",
+     "start": 295.476,
+     "end": 303.604,
+     "cap": "**Mr Lim:** **Physical factors** are natural features that attract people (**positive** → dense) or discourage them (**negative** → sparse).",
+     "who": "mr_lim"
+    },
+    {
+     "id": "mnem",
+     "start": 303.904,
+     "end": 311.072,
+     "cap": "**Maya:** Use **Really Cold Weather Stops Rice Harvests**: **R**elief, **C**limate, **W**ater supply, **S**oil, natural **R**esources, and **H**azards!",
+     "who": "maya"
+    },
+    {
+     "id": "relief",
+     "start": 311.372,
+     "end": 319.713,
+     "cap": "**Atlas:** **Relief** is the height and shape of the land. Flat lowlands are easy to farm and build on; steep **Himalayas** have thin soil, thin air, and bitter cold!",
+     "who": "atlas"
+    },
+    {
+     "id": "lapse",
+     "start": 320.013,
+     "end": 337.101,
+     "cap": "**Maya:** By the **lapse rate**, temperature drops **6.5 °C** per **1,000 m** climbed! A valley at **500 m** is **25 °C**; a pass at **3,500 m** (+3,000 m) drops **19.5 °C** to **5.5 °C** — and Everest hits **8,849 m**!",
+     "who": "maya"
+    },
+    {
+     "id": "clim",
+     "start": 337.401,
+     "end": 353.145,
+     "cap": "**Monsoon:** **Climate** and **water** decide crops! Europe's mild rain feeds millions; the **Sahara** gets under **250 mm** a year and tops **40 °C** — life hugs **oases**, while **Siberia**, **northern Canada**, and **Mongolia** stay sparse!",
+     "who": "monsoon"
+    },
+    {
+     "id": "soil",
+     "start": 353.445,
+     "end": 363.301,
+     "cap": "**Mr Lim:** Flood plains and deltas like the **Nile** and **Ganges** have deep **alluvium** — fine, fertile silt dropped by flooding rivers — making prime farmland.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "amazon",
+     "start": 363.601,
+     "end": 374.673,
+     "cap": "**Maya:** Myth buster! **Amazon** rainforest soil isn't rich — heavy rain washes nutrients out (**leaching**), and dense forest plus diseases like malaria historically kept it sparse!",
+     "who": "maya"
+    },
+    {
+     "id": "res",
+     "start": 374.973,
+     "end": 383.144,
+     "cap": "**Atlas:** **Natural resources** like gold, coal, or oil still pull workers into harsh areas — like **Kalgoorlie's** gold mines in Western Australia.",
+     "who": "atlas"
+    },
+    {
+     "id": "trade",
+     "start": 383.444,
+     "end": 398.377,
+     "cap": "**Monsoon:** And factors **combine**! **Bangladesh** faces serious monsoon floods and cyclones, YET its flat, fertile **Ganges–Brahmaputra delta** grows rice and supports ~**1,170 people per km²**!",
+     "who": "monsoon"
+    }
+   ]
+  },
+  {
+   "id": "human",
+   "title": "Human factors & Singapore",
+   "short": "Human factors",
+   "card": true,
+   "start": 399.277,
+   "end": 505.56,
+   "lines": [
+    {
+     "id": "sg60",
+     "start": 401.077,
+     "end": 411.253,
+     "cap": "**Maya:** In the **1960s**, **Punggol** and **Tampines** were farms and kampongs. Today each houses over **100,000** people — rocks and climate didn't change, **people** did!",
+     "who": "maya"
+    },
+    {
+     "id": "mnem",
+     "start": 411.553,
+     "end": 425.548,
+     "cap": "**Mr Lim:** **Human factors** are economic, social, and political features made by people. Remember **Jolly Trains Stop People Heading Places**: **J**obs, **T**ransport, **S**ervices, **P**olitical stability, **H**istory, and **P**lanning!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "reclaim",
+     "start": 425.848,
+     "end": 437.389,
+     "cap": "**Atlas:** Through **land reclamation** — filling sea with sand, soil, or rock — **Singapore** grew from ~**580 km²** in the 1960s to ~**735 km²** for **6.0 million** people!",
+     "who": "atlas"
+    },
+    {
+     "id": "hdb",
+     "start": 437.689,
+     "end": 450.937,
+     "cap": "**Mr Lim:** Set up in **1960**, the **Housing & Development Board (HDB)** houses **over three-quarters** of resident households in high-rise **new towns** — Tampines, Punggol, Woodlands, and **Tengah**.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "town",
+     "start": 451.237,
+     "end": 463.525,
+     "cap": "**Compass:** Each HDB new town bundles **human factors**: an **MRT** and bus interchange to city jobs, a **town centre** with shops and clinics, plus schools and parks within walking distance!",
+     "who": "compass"
+    },
+    {
+     "id": "pct",
+     "start": 463.825,
+     "end": 478.481,
+     "cap": "**Maya:** Quick **percentage change**! A town grows from **120,000** to **150,000** after an MRT opens: **30,000 ÷ original 120,000 = 0.25** → a **25% increase**!",
+     "who": "maya"
+    },
+    {
+     "id": "world",
+     "start": 478.781,
+     "end": 492.008,
+     "cap": "**Atlas:** Globally, jobs built **Kalgoorlie** (gold) and **Fort McMurray** (oil sands, Canada); Brazil built inland capital **Brasília** (**1960**), and Indonesia is building **Nusantara** on Borneo to relieve crowded **Java**!",
+     "who": "atlas"
+    },
+    {
+     "id": "rich",
+     "start": 492.308,
+     "end": 504.66,
+     "cap": "**Mr Lim:** Historic ports like **London** and **Singapore** keep growing on trade. In **richer, urban** countries human factors matter more; in **poorer, rural** countries soil and water still matter most.",
+     "who": "mr_lim"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "title": "Explaining a distribution",
+   "short": "Case studies",
+   "card": true,
+   "start": 505.56,
+   "end": 628.335,
+   "lines": [
+    {
+     "id": "both",
+     "start": 507.36,
+     "end": 516.896,
+     "cap": "**Mr Lim:** To **explain** a distribution, combine **physical AND human** factors, develop each with **so…**, and think across **global, national, and local scales**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "egypt",
+     "start": 517.196,
+     "end": 531.297,
+     "cap": "**Atlas:** **Egypt**: **Cairo** gets just **25 mm** of rain a year, so **95%** of Egyptians live on **5%** of the land — the **Nile valley and delta** (**Cairo, Alexandria**), with water, **alluvium**, and capital jobs!",
+     "who": "atlas"
+    },
+    {
+     "id": "egmath",
+     "start": 531.597,
+     "end": 547.0,
+     "cap": "**Maya:** Look what the average hides! Egypt averages **110M ÷ 1M = 110 per km²**. Yet **104.5M** live on **50,000 km²** along the Nile: **2,090 per km²** — **19 times** higher!",
+     "who": "maya"
+    },
+    {
+     "id": "aus",
+     "start": 547.3,
+     "end": 559.289,
+     "cap": "**Atlas:** **Australia** has **27 million** on **7.7 million km²**, yet **85%** live within **50 km** of the coast — **Brisbane, Sydney, Melbourne, Adelaide**, plus **Perth**!",
+     "who": "atlas"
+    },
+    {
+     "id": "auswhy",
+     "start": 559.589,
+     "end": 572.219,
+     "cap": "**Compass:** **Physical**: the arid **Outback** lacks reliable rain while coasts are milder and wetter. **Human**: European settlers founded ports like **Sydney**, which now hold most jobs and services!",
+     "who": "compass"
+    },
+    {
+     "id": "scale",
+     "start": 572.519,
+     "end": 589.393,
+     "cap": "**Mr Lim:** **Brazil** packs its south-east coast (**São Paulo, Rio de Janeiro**) while the **Amazon** stays sparse — hence **Brasília (1960)**. Locally in Singapore, **Central Catchment Nature Reserve**, military land, and **Pulau Ubin** stay empty by **planning**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "snow",
+     "start": 589.693,
+     "end": 600.04,
+     "cap": "**Maya:** That's **cumulative causation** — a snowball! Physical advantages start a town; ports, roads, and jobs pile on, so later generations move there for **human** reasons!",
+     "who": "maya"
+    },
+    {
+     "id": "tech",
+     "start": 600.34,
+     "end": 615.081,
+     "cap": "**Monsoon:** **Technology** shifts the balance! **Aswan High Dam (1970)**, **air conditioning**, and **desalination** (seawater into drinking water for **Dubai** and Singapore's **Four National Taps**) — yet water still limits **Las Vegas**!",
+     "who": "monsoon"
+    },
+    {
+     "id": "peel",
+     "start": 615.381,
+     "end": 627.435,
+     "cap": "**Mr Lim:** For 6-mark answers, use **PEEL** — **Point, Evidence (place + figure), Explain (so…), Link** — include physical **and** human factors, and finish with a **judgement**!",
+     "who": "mr_lim"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 628.335,
+   "end": 711.769,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 630.135,
+     "end": 634.615,
+     "cap": "**Mr Lim:** Four memory hooks and six classic exam traps before our quiz!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "hooks",
+     "start": 634.915,
+     "end": 646.093,
+     "cap": "**Maya:** **CLOCC** for maps! **Really Cold Weather Stops Rice Harvests** for physical! **Jolly Trains Stop People Heading Places** for human! **PEEL + Judgement** for 6-mark answers!",
+     "who": "maya"
+    },
+    {
+     "id": "t1",
+     "start": 646.393,
+     "end": 656.591,
+     "cap": "**Compass:** Trap 1: dividing **area by population**, or forgetting units! Always **population ÷ area**, units **people per km²**!",
+     "who": "compass"
+    },
+    {
+     "id": "t2",
+     "start": 656.891,
+     "end": 669.136,
+     "cap": "**Atlas:** Trap 2: confusing **distribution** and **density**, or thinking dense = poor! Distribution = **where**; density = **per km²**; **Singapore** (~8,160) is dense AND wealthy!",
+     "who": "atlas"
+    },
+    {
+     "id": "t3",
+     "start": 669.436,
+     "end": 680.956,
+     "cap": "**Maya:** Trap 3: trusting a national average blindly! **Egypt** averages **110**, yet the Nile strip is **2,090 per km²** while the Sahara is nearly empty!",
+     "who": "maya"
+    },
+    {
+     "id": "t4",
+     "start": 681.256,
+     "end": 692.819,
+     "cap": "**Compass:** Trap 4: explaining **why** if the question says **describe**, or writing vague lines! **Describe = where**, with named places, figures, and **CLOCC**!",
+     "who": "compass"
+    },
+    {
+     "id": "t5",
+     "start": 693.119,
+     "end": 702.953,
+     "cap": "**Monsoon:** Trap 5: giving only physical factors, or listing words without **so…**! Mix **physical AND human** factors, explain how each works, and add a **judgement**!",
+     "who": "monsoon"
+    },
+    {
+     "id": "t6",
+     "start": 703.253,
+     "end": 710.869,
+     "cap": "**Mr Lim:** Trap 6: dividing by the **new** value in percentage change! Always divide change by the **original** value!",
+     "who": "mr_lim"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 711.769,
+   "end": 845.741,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 713.569,
+     "end": 719.009,
+     "cap": "**Maya:** Five quick-fire questions! Say each answer out loud before the timer ring finishes.",
+     "who": "maya"
+    },
+    {
+     "id": "q1",
+     "start": 719.309,
+     "end": 726.264,
+     "cap": "**Atlas:** Question 1: Roughly what percentage of people live in **Asia**, and which hemisphere holds roughly **90%** of humanity?",
+     "who": "atlas"
+    },
+    {
+     "id": "a1",
+     "start": 730.564,
+     "end": 736.431,
+     "cap": "**Maya:** About **59%** live in **Asia**, and roughly **90%** live in the **Northern Hemisphere**!",
+     "who": "maya"
+    },
+    {
+     "id": "q2",
+     "start": 736.731,
+     "end": 747.12,
+     "cap": "**Compass:** Question 2: District B has **45,000** people in **150 km²**. Calculate its **population density**, with units!",
+     "who": "compass"
+    },
+    {
+     "id": "a2",
+     "start": 751.42,
+     "end": 759.996,
+     "cap": "**Compass:** **300 people per km²**! **45,000 ÷ 150 = 300** — never drop **people per km²**!",
+     "who": "compass"
+    },
+    {
+     "id": "q3",
+     "start": 760.296,
+     "end": 771.261,
+     "cap": "**Monsoon:** Question 3: A valley at **1,000 m** is **20 °C**. Temperature drops **6.5 °C** per **1,000 m**. Estimate a peak at **5,000 m**!",
+     "who": "monsoon"
+    },
+    {
+     "id": "a3",
+     "start": 775.561,
+     "end": 783.519,
+     "cap": "**Maya:** **−6 °C**! Gain **4,000 m** → drop **4 × 6.5 = 26 °C** → **20 − 26 = −6 °C**!",
+     "who": "maya"
+    },
+    {
+     "id": "q4",
+     "start": 783.819,
+     "end": 792.459,
+     "cap": "**Mr Lim:** Question 4: Name the fine, fertile river silt left by floods, and Singapore's **1960** public-housing agency!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "a4",
+     "start": 796.759,
+     "end": 802.028,
+     "cap": "**Mr Lim:** **Alluvium** (fertile silt) and the **Housing & Development Board (HDB)**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "q5",
+     "start": 802.328,
+     "end": 810.819,
+     "cap": "**Atlas:** Question 5: In **Egypt**, what share of people live on what share of the land — and why do **85%** of Australians live near the coast?",
+     "who": "atlas"
+    },
+    {
+     "id": "a5",
+     "start": 815.119,
+     "end": 824.484,
+     "cap": "**Maya:** Egypt: **95%** on **5%** along the Nile! Australia: **arid** Outback (physical) vs coastal ports with **jobs and services** (human)!",
+     "who": "maya"
+    },
+    {
+     "id": "outro",
+     "start": 824.784,
+     "end": 829.285,
+     "cap": "**Mr Lim:** Brilliant work! Now head to **Practise** for the Quick check and skill drills.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "sting1",
+     "start": 829.585,
+     "end": 836.007,
+     "cap": "**Maya:** Here's your toast, Monsoon — all the butter piled in one corner, just like East Asia and the Nile valley!",
+     "who": "maya"
+    },
+    {
+     "id": "sting2",
+     "start": 836.307,
+     "end": 844.541,
+     "cap": "**Monsoon:** Zero butter in the Sahara?! Fine — I'll rain on Bangladesh's rice fields instead, AFTER checking the choropleth key!",
+     "who": "monsoon"
+    }
+   ]
+  }
+ ],
+ "total": 845.741
+}

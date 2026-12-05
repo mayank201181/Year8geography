@@ -1,0 +1,584 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Geographer's Toolkit",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 59.177,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.149,
+     "cap": "Room G3, East Coast International School, Singapore. Ten minutes before Year 8 fieldwork.",
+     "who": "narr"
+    },
+    {
+     "id": "text",
+     "start": 7.449,
+     "end": 13.7,
+     "cap": "**Maya:** Problem! Wei Ling texted Arjun: 'Meet me at the church on the map.' Only there are **three churches** on it!",
+     "who": "maya"
+    },
+    {
+     "id": "panic",
+     "start": 14.0,
+     "end": 21.467,
+     "cap": "**Compass:** NO GRID REFERENCE?! No North arrow?! No key?! We'll lose Arjun in the wood in square **4520**!",
+     "who": "compass"
+    },
+    {
+     "id": "rain",
+     "start": 21.767,
+     "end": 26.247,
+     "cap": "**Monsoon:** Easy! I'll rain on the map until only the waterproof church survives!",
+     "who": "monsoon"
+    },
+    {
+     "id": "dizzy",
+     "start": 26.547,
+     "end": 32.648,
+     "cap": "**Atlas:** Stop raining indoors, Monsoon! Yesterday you made me dizzy by claiming latitude runs north to south!",
+     "who": "atlas"
+    },
+    {
+     "id": "maya",
+     "start": 32.948,
+     "end": 41.268,
+     "cap": "**Maya:** Relax. Using only numbers, we can pinpoint Wei Ling's exact church to within **100 metres**: **463217**.",
+     "who": "maya"
+    },
+    {
+     "id": "lim",
+     "start": 41.568,
+     "end": 52.747,
+     "cap": "**Mr Lim:** Spot on. Every unit this year — population, deserts, coasts, cities — uses this **Geographer's Toolkit**: grids, coordinates, scale, graphs, and exam data.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "title",
+     "start": 53.047,
+     "end": 57.377,
+     "cap": "**FIELD TRIP PANIC** — Episode 1: The Geographer's Toolkit.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "gridref",
+   "title": "Grid references & compass",
+   "short": "Grid & compass",
+   "card": true,
+   "start": 59.177,
+   "end": 161.493,
+   "lines": [
+    {
+     "id": "os",
+     "start": 60.977,
+     "end": 73.628,
+     "cap": "**Mr Lim:** Always read the **key** first on an **Ordnance Survey (OS)** map — church, school, campsite, woodland, river, road, bridge. Each blue grid square is **1 km × 1 km**.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "axes",
+     "start": 73.928,
+     "end": 82.781,
+     "cap": "**Compass:** **Eastings** are vertical lines numbered along the bottom, increasing east. **Northings** are horizontal lines up the side, increasing north.",
+     "who": "compass"
+    },
+    {
+     "id": "rule",
+     "start": 83.081,
+     "end": 89.524,
+     "cap": "**Compass:** Eastings always go first: **along the corridor, then up the stairs** — just like (x, y) in maths!",
+     "who": "compass"
+    },
+    {
+     "id": "four",
+     "start": 89.824,
+     "end": 100.235,
+     "cap": "**Maya:** A **4-figure grid reference** names a 1 km square by its **bottom-left corner**: church **4621**, campsite **4823**, woodland **4520**.",
+     "who": "maya"
+    },
+    {
+     "id": "six",
+     "start": 100.535,
+     "end": 113.932,
+     "cap": "**Mr Lim:** For a single building, use **6 figures**. Split each edge into **10 tenths** (100 m each). The church is **3 tenths** across (**463**) and **7 tenths** up (**217**): **463217**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "school",
+     "start": 114.232,
+     "end": 126.285,
+     "cap": "**Maya:** The school in **4722** is halfway across (**5**) and **4** up: **475224**. Use **4 figures** for areas like woods, and **6 figures** to pin a point within **100 m**!",
+     "who": "maya"
+    },
+    {
+     "id": "comp",
+     "start": 126.585,
+     "end": 141.519,
+     "cap": "**Compass:** Next, the **8-point compass**: N, NE, E, SE, S, SW, W, NW — clockwise with **Naughty Elephants Squirt Water**. North is the top unless a North arrow says otherwise.",
+     "who": "compass"
+    },
+    {
+     "id": "from",
+     "start": 141.819,
+     "end": 151.909,
+     "cap": "**Maya:** Directions always go **from** one place **to** another: the campsite at 482236 is **north-east** of the church, so the church is **south-west** of the campsite.",
+     "who": "maya"
+    },
+    {
+     "id": "sg",
+     "start": 152.209,
+     "end": 160.593,
+     "cap": "**Mr Lim:** In Singapore, **OneMap** uses the **SVY21** national grid — eastings and northings measured in metres.",
+     "who": "mr_lim"
+    }
+   ]
+  },
+  {
+   "id": "latlon",
+   "title": "Latitude & longitude",
+   "short": "Lat & lon",
+   "card": true,
+   "start": 161.493,
+   "end": 293.996,
+   "lines": [
+    {
+     "id": "need",
+     "start": 163.293,
+     "end": 171.507,
+     "cap": "**Atlas:** Grid references fit one map. To locate anywhere on Earth — ships, planes, or your phone's GPS — we use a **global grid** in **degrees (°)**.",
+     "who": "atlas"
+    },
+    {
+     "id": "latlon",
+     "start": 171.807,
+     "end": 185.268,
+     "cap": "**Atlas:** **LATitude lies FLAT**! **Parallels** run east–west, measuring north or south of the Equator (**0°–90°N/S**). **LONGitude is LONG**: **meridians** run pole to pole, east or west (**0°–180°E/W**).",
+     "who": "atlas"
+    },
+    {
+     "id": "lines",
+     "start": 185.568,
+     "end": 203.509,
+     "cap": "**Mr Lim:** Six key lines: **Equator (0°)**, **Tropics of Cancer (23.5°N)** and **Capricorn (23.5°S)**, **Arctic (66.5°N)** and **Antarctic (66.5°S) Circles**, and the **Prime Meridian (0°)** through **Greenwich** (1884).",
+     "who": "mr_lim"
+    },
+    {
+     "id": "tilt",
+     "start": 203.809,
+     "end": 216.375,
+     "cap": "**Maya:** Earth tilts **23.5°**! That sets where the midday Sun hits overhead — the Tropics — and **90° − 23.5° = 66.5°**, where 24-hour polar daylight begins.",
+     "who": "maya"
+    },
+    {
+     "id": "write",
+     "start": 216.675,
+     "end": 233.059,
+     "cap": "**Atlas:** Write **latitude first, then longitude**, with letters! **Singapore** is about **1°N, 104°E** (1° = **60 minutes**). **London** is **51.5°N, 0°**; **Sydney** **34°S, 151°E**; **Cairo** **30°N, 31°E**.",
+     "who": "atlas"
+    },
+    {
+     "id": "dist",
+     "start": 233.359,
+     "end": 251.833,
+     "cap": "**Maya:** Parallels stay evenly spaced, so **1° of latitude ≈ 111 km**! Equator to Tropic of Cancer is **23.5 × 111 ≈ 2,600 km** — and Singapore is just 140–150 km north, so no winter!",
+     "who": "maya"
+    },
+    {
+     "id": "pq",
+     "start": 252.133,
+     "end": 268.539,
+     "cap": "**Mr Lim:** From Singapore (1°N, 104°E), **Place P** (1°N, 30°E) is 74° away (≈ **8,200 km**), while **Place Q** (40°N, 104°E) is 39° north (≈ **4,300 km**). **Q is closer!**",
+     "who": "mr_lim"
+    },
+    {
+     "id": "poles",
+     "start": 268.839,
+     "end": 278.524,
+     "cap": "**Compass:** Warning! **1° of longitude** is 111 km **only at the Equator** — meridians meet at the poles, shrinking it to **zero**!",
+     "who": "compass"
+    },
+    {
+     "id": "time",
+     "start": 278.824,
+     "end": 293.096,
+     "cap": "**Atlas:** Earth turns **360° in 24 hours**, so **15° = 1 hour**. At 104°E, Singapore would naturally be +7 hours, yet since **1982** its clocks use **UTC+8**.",
+     "who": "atlas"
+    }
+   ]
+  },
+  {
+   "id": "scale",
+   "title": "Scale & distance",
+   "short": "Scale & distance",
+   "card": true,
+   "start": 293.996,
+   "end": 396.501,
+   "lines": [
+    {
+     "id": "ratio",
+     "start": 295.796,
+     "end": 316.212,
+     "cap": "**Mr Lim:** Since **100,000 cm = 1 km**, a **1:50 000** ratio scale means **1 cm = 0.5 km** (2 cm = 1 km), and **1:25 000** means **1 cm = 0.25 km** (4 cm = 1 km).",
+     "who": "mr_lim"
+    },
+    {
+     "id": "larger",
+     "start": 316.512,
+     "end": 328.587,
+     "cap": "**Compass:** **1:25 000** is the **larger scale**! OS **Explorer** (1:25 000) shows more detail over less ground, while OS **Landranger** (1:50 000) zooms out wider.",
+     "who": "compass"
+    },
+    {
+     "id": "hike",
+     "start": 328.887,
+     "end": 342.561,
+     "cap": "**Maya:** Priya's hike is **7 cm**. At **1:50 000**, that's **7 × 0.5 = 3.5 km** — a real hike! At **1:25 000**, the same 7 cm is only **1.75 km**.",
+     "who": "maya"
+    },
+    {
+     "id": "linebar",
+     "start": 342.861,
+     "end": 353.485,
+     "cap": "**Compass:** A **line scale** bar is marked directly in kilometres. Even if a photocopier enlarges or shrinks the map, the bar stretches too, so it stays accurate!",
+     "who": "compass"
+    },
+    {
+     "id": "winding",
+     "start": 353.785,
+     "end": 364.431,
+     "cap": "**Mr Lim:** For a **straight-line distance**, use a ruler: A to B measures **4 cm**, which at 1:50 000 is **2.0 km**. But roads and rivers bend!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "paper",
+     "start": 364.731,
+     "end": 380.453,
+     "cap": "**Maya:** Use the **paper-edge method** or string! Mark A on paper, pivot at each bend, and add the stretches: **2.0 + 1.5 + 2.5 = 6.0 cm** → **3.0 km** by road, **1.0 km further** than the straight line!",
+     "who": "maya"
+    },
+    {
+     "id": "check",
+     "start": 380.753,
+     "end": 395.601,
+     "cap": "**Monsoon:** Sanity check: each OS square is **1 km**, and ALWAYS write **units** (km or m)! At 1:50 000, Singapore's **50 km** width would need a map **100 cm** — a full metre wide!",
+     "who": "monsoon"
+    }
+   ]
+  },
+  {
+   "id": "graphs",
+   "title": "Reading graphs & charts",
+   "short": "Graphs & charts",
+   "card": true,
+   "start": 396.501,
+   "end": 505.088,
+   "lines": [
+    {
+     "id": "jcurve",
+     "start": 398.301,
+     "end": 414.557,
+     "cap": "**Atlas:** World population took **123 years** from **1 billion (1804)** to **2 billion (1927)**, yet just **11 years** from **7 billion (2011)** to **8 billion (2022)** — a steep **J-curve** as growth builds on itself.",
+     "who": "atlas"
+    },
+    {
+     "id": "pick1",
+     "start": 414.857,
+     "end": 428.511,
+     "cap": "**Mr Lim:** Match graph to data: **bar** for categories, **line** for change over time, **pie** for parts (**1% = 3.6°**), and **scatter** for relationships — **correlation** does NOT prove cause!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "clim",
+     "start": 428.811,
+     "end": 439.179,
+     "cap": "**Monsoon:** My favourite: a **climate graph** combines **bars** for monthly rainfall (mm) with a **line** for temperature (°C) — one axis on each side!",
+     "who": "monsoon"
+    },
+    {
+     "id": "maps",
+     "start": 439.479,
+     "end": 454.497,
+     "cap": "**Maya:** A **choropleth map** shades areas by value — darker usually means higher, like Singapore planning areas, though it hides local differences. A **proportional symbol map** sizes circles by value, like daily MRT passengers. **Read the key first!**",
+     "who": "maya"
+    },
+    {
+     "id": "ruler",
+     "start": 454.797,
+     "end": 462.989,
+     "cap": "**Compass:** Always read graphs with a **ruler** — up from the x-axis, across to the y-axis — and check what **one small square** is worth!",
+     "who": "compass"
+    },
+    {
+     "id": "calc",
+     "start": 463.289,
+     "end": 480.697,
+     "cap": "**Mr Lim:** Key calculations: **range** is highest minus lowest; **mean** is total divided by count; **rate** is change divided by time. From 7 to 8 billion in 11 years: **1,000 million ÷ 11 ≈ 91 million per year**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "pct",
+     "start": 480.997,
+     "end": 494.437,
+     "cap": "**Maya:** For **percentage change**, divide by the **old** value: **(new − old) ÷ old × 100**. From 4 to 6 billion is **2 ÷ 4 × 100 = 50%**; from 3 to 8 billion is **5 ÷ 3 × 100 = 166.7%**!",
+     "who": "maya"
+    },
+    {
+     "id": "axis",
+     "start": 494.737,
+     "end": 504.188,
+     "cap": "**Maya:** And watch for a **cut-off y-axis**! Starting at **6 billion** instead of **0** makes the same rise look like a steep cliff — always check where axes start!",
+     "who": "maya"
+    }
+   ]
+  },
+  {
+   "id": "patterns",
+   "title": "Describing patterns & data",
+   "short": "TEA, CLOCC & data",
+   "card": true,
+   "start": 505.088,
+   "end": 621.504,
+   "lines": [
+    {
+     "id": "ped",
+     "start": 506.888,
+     "end": 521.587,
+     "cap": "**Maya:** Year 8 fieldwork counted pedestrians at six sites from an MRT station: **120, 95, 70, 88, 40, 25** (range **95**). Marcus writes, 'It goes down' — **1 mark at most**!",
+     "who": "maya"
+    },
+    {
+     "id": "tea",
+     "start": 521.887,
+     "end": 539.039,
+     "cap": "**Mr Lim:** Siti scores 3 marks using **TEA**: **Trend** — numbers fall with distance from the MRT; **Evidence** — **120** at Site 1 to **25** at Site 6; **Anomaly** — Site 4 jumps to **88**, above Site 3's **70**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "dist",
+     "start": 539.339,
+     "end": 550.603,
+     "cap": "**Atlas:** Map **distributions** show how things spread: **clustered** (grouped), **linear** (along a river, road, or coast), **dispersed** (spread evenly), **dense** (crowded), or **sparse** (very few).",
+     "who": "atlas"
+    },
+    {
+     "id": "snow",
+     "start": 550.903,
+     "end": 559.116,
+     "cap": "**Atlas:** In **1854**, doctor **John Snow** mapped Soho cholera deaths as dots — they **clustered** around the **Broad Street** pump, solving the outbreak!",
+     "who": "atlas"
+    },
+    {
+     "id": "clocc",
+     "start": 559.416,
+     "end": 578.019,
+     "cap": "**Maya:** For map patterns, tick **CLOCC**: **C**ontinents, **L**ines of latitude, **O**ceans, **C**ountries, **C**ompass! Hot deserts sit **15°–30° N/S** — **Sahara**, Arabian, Thar, Australian, west-coast **Atacama** (Pacific) and **Namib** (Atlantic) — none in Europe or on the Equator!",
+     "who": "maya"
+    },
+    {
+     "id": "data",
+     "start": 578.319,
+     "end": 593.636,
+     "cap": "**Mr Lim:** **Primary data** is collected by you (counts, surveys, field sketches — trusted method, smaller sample). **Secondary data** comes from others (Singapore Census 2020, UN data, OneMap — wider scale, may be outdated).",
+     "who": "mr_lim"
+    },
+    {
+     "id": "cmd1",
+     "start": 593.936,
+     "end": 610.128,
+     "cap": "**Compass:** Obey **command words**! **Identify/State**: short fact. **Describe**: patterns and figures — **NO reasons**! Give reasons only for **Explain** (because…) or **Suggest** (like a bus stop or hawker centre at Site 4).",
+     "who": "compass"
+    },
+    {
+     "id": "cmd2",
+     "start": 610.428,
+     "end": 620.604,
+     "cap": "**Maya:** **Compare** needs similarities and differences using whereas or higher than; **Evaluate** or **To what extent** weighs both sides before making a justified judgement!",
+     "who": "maya"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 621.504,
+   "end": 707.243,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 623.304,
+     "end": 628.467,
+     "cap": "**Mr Lim:** Before fieldwork starts — five memory hooks and six classic exam traps.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "hooks",
+     "start": 628.767,
+     "end": 638.708,
+     "cap": "**Maya:** **Along the corridor, up the stairs**! **Naughty Elephants Squirt Water**! **LATitude lies FLAT; LONGitude is LONG**! **TEA** for graphs, and **CLOCC** for maps!",
+     "who": "maya"
+    },
+    {
+     "id": "t1",
+     "start": 639.008,
+     "end": 649.76,
+     "cap": "**Compass:** Trap 1: writing northings before eastings, using the top-right corner, or giving 4 figures when asked for 6. Eastings first, **bottom-left corner**!",
+     "who": "compass"
+    },
+    {
+     "id": "t2",
+     "start": 650.06,
+     "end": 662.028,
+     "cap": "**Atlas:** Trap 2: forgetting **N/S or E/W** after degrees — write **1°N, 104°E** — or assuming 1° of longitude is 111 km everywhere!",
+     "who": "atlas"
+    },
+    {
+     "id": "t3",
+     "start": 662.328,
+     "end": 678.285,
+     "cap": "**Compass:** Trap 3: reading **1:50 000** as 50 km, or calling it larger scale than 1:25 000. It's **0.5 km per cm**, and **1:25 000** is the **larger scale**!",
+     "who": "compass"
+    },
+    {
+     "id": "t4",
+     "start": 678.585,
+     "end": 688.655,
+     "cap": "**Maya:** Trap 4: measuring a winding road with a straight ruler, or dropping **units**! Use the **paper-edge method** and write **km, m, mm, or °C**.",
+     "who": "maya"
+    },
+    {
+     "id": "t5",
+     "start": 688.955,
+     "end": 698.384,
+     "cap": "**Monsoon:** Trap 5: dividing by the **new** value in percentage change, or ignoring what one small square is worth. Always divide by the **old** value!",
+     "who": "monsoon"
+    },
+    {
+     "id": "t6",
+     "start": 698.684,
+     "end": 706.343,
+     "cap": "**Mr Lim:** Trap 6: explaining **why** when the question says **describe**, or describing a graph without quoting a single figure!",
+     "who": "mr_lim"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 707.243,
+   "end": 842.196,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 709.043,
+     "end": 714.483,
+     "cap": "**Maya:** Five quick-fire questions! Say each answer out loud before the timer ring finishes.",
+     "who": "maya"
+    },
+    {
+     "id": "q1",
+     "start": 714.783,
+     "end": 723.209,
+     "cap": "**Compass:** Question 1: A church in **4621** is 3 tenths across and 7 tenths up. Give its **6-figure grid reference**!",
+     "who": "compass"
+    },
+    {
+     "id": "a1",
+     "start": 727.509,
+     "end": 734.976,
+     "cap": "**Maya:** **463217**! Along the corridor (**463**), then up the stairs (**217**) — within 100 metres!",
+     "who": "maya"
+    },
+    {
+     "id": "q2",
+     "start": 735.276,
+     "end": 741.463,
+     "cap": "**Atlas:** Question 2: Give **Singapore's** approximate coordinates, and name **0° longitude** through Greenwich.",
+     "who": "atlas"
+    },
+    {
+     "id": "a2",
+     "start": 745.763,
+     "end": 751.181,
+     "cap": "**Atlas:** About **1°N, 104°E** — with N and E — and the **Prime Meridian**!",
+     "who": "atlas"
+    },
+    {
+     "id": "q3",
+     "start": 751.481,
+     "end": 760.996,
+     "cap": "**Mr Lim:** Question 3: On a **1:50 000** map, two villages are **9 cm** apart straight-line. How many km apart are they?",
+     "who": "mr_lim"
+    },
+    {
+     "id": "a3",
+     "start": 765.296,
+     "end": 777.989,
+     "cap": "**Compass:** **4.5 km**! At 1:50 000, 1 cm = 0.5 km, so 9 × 0.5 = **4.5 km**!",
+     "who": "compass"
+    },
+    {
+     "id": "q4",
+     "start": 778.289,
+     "end": 787.463,
+     "cap": "**Maya:** Question 4: World population grew from **5 billion** (1987) to **8 billion** (2022). What's the **percentage increase**?",
+     "who": "maya"
+    },
+    {
+     "id": "a4",
+     "start": 791.763,
+     "end": 801.725,
+     "cap": "**Mr Lim:** **60%**! Change is 3 billion; divide by the **old** value 5 → 0.6 × 100 = **60%**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "q5",
+     "start": 802.025,
+     "end": 810.516,
+     "cap": "**Monsoon:** Question 5: What do **TEA** and **CLOCC** stand for — and do you give reasons when asked to **describe**?",
+     "who": "monsoon"
+    },
+    {
+     "id": "a5",
+     "start": 814.816,
+     "end": 822.837,
+     "cap": "**Maya:** **Trend, Evidence, Anomaly**; **Continents, Lines of latitude, Oceans, Countries, Compass** — and **NO reasons** for describe!",
+     "who": "maya"
+    },
+    {
+     "id": "outro",
+     "start": 823.137,
+     "end": 827.639,
+     "cap": "**Mr Lim:** Brilliant work! Now head to **Practise** for the Quick check and skill drills.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "sting1",
+     "start": 827.939,
+     "end": 833.997,
+     "cap": "**Maya:** Before we leave Room G3, Compass — I got you a **waterproof** North-arrow sticker and a spare map key.",
+     "who": "maya"
+    },
+    {
+     "id": "sting2",
+     "start": 834.297,
+     "end": 840.996,
+     "cap": "**Compass:** Waterproof?! In case Monsoon forgets he's indoors again — I'm pointing straight **North** with pure joy!",
+     "who": "compass"
+    }
+   ]
+  }
+ ],
+ "total": 842.196
+}

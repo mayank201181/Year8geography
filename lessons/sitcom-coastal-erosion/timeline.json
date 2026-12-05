@@ -1,0 +1,577 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Waves, Weathering & Erosion",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 64.233,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.149,
+     "cap": "Room G3, East Coast International School, Singapore. Five minutes before coastal fieldwork.",
+     "who": "narr"
+    },
+    {
+     "id": "puzzle",
+     "start": 7.449,
+     "end": 18.137,
+     "cap": "**Maya:** Puzzle! Singapore grew from **580 km²** in the 1960s to **735 km²** today — roughly a quarter more land, with **no volcano**!",
+     "who": "maya"
+    },
+    {
+     "id": "splash",
+     "start": 18.437,
+     "end": 23.941,
+     "cap": "**Monsoon:** Easy! Watch me blow Atlantic-sized **destructive waves** across our lab tank right now!",
+     "who": "monsoon"
+    },
+    {
+     "id": "panic",
+     "start": 24.241,
+     "end": 29.596,
+     "cap": "**Compass:** STOP SPLASHING MY BRASS DIAL! You didn't even check the **fetch** or **prevailing wind**!",
+     "who": "compass"
+    },
+    {
+     "id": "reclaim",
+     "start": 29.896,
+     "end": 41.224,
+     "cap": "**Atlas:** That extra land is **reclaimed land** — sand and rock piled into shallow sea. Across a sheltered **20 km** strait, waves stay small, yet rising seas still threaten low coasts.",
+     "who": "atlas"
+    },
+    {
+     "id": "trap",
+     "start": 41.524,
+     "end": 48.308,
+     "cap": "**Maya:** And mix up **weathering** and **erosion** on the test, and you'll lose marks faster than a boulder clay cliff at **Holderness**!",
+     "who": "maya"
+    },
+    {
+     "id": "lim",
+     "start": 48.608,
+     "end": 57.141,
+     "cap": "**Mr Lim:** Spot on. Today we trace **cause, process, effect**: waves, weathering in place, four erosion processes, and mass movement.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "title",
+     "start": 57.441,
+     "end": 62.433,
+     "cap": "**FIELD TRIP PANIC** — Episode 11: Waves, Weathering & Erosion.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "coasts",
+   "title": "What is a coast?",
+   "short": "Coastal system",
+   "card": true,
+   "start": 64.233,
+   "end": 168.425,
+   "lines": [
+    {
+     "id": "def",
+     "start": 66.033,
+     "end": 74.609,
+     "cap": "**Mr Lim:** A **coast** is the zone where land meets sea — never a fixed line, shifting twice daily with the **tides** and changing over years.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "zones",
+     "start": 74.909,
+     "end": 86.109,
+     "cap": "**Compass:** Four zones: **backshore** (above normal high tide — cliffs and dunes), **foreshore** (between high and low tide), **nearshore** (where waves break), and deeper **offshore**!",
+     "who": "compass"
+    },
+    {
+     "id": "sys",
+     "start": 86.409,
+     "end": 99.593,
+     "cap": "**Atlas:** A coast works as a **system**: **inputs** (wave, wind, tidal energy, sediment, sea walls) drive **processes** (weathering, erosion, mass movement, transport, deposition) to shape **outputs** (cliffs, beaches).",
+     "who": "atlas"
+    },
+    {
+     "id": "classify",
+     "start": 99.893,
+     "end": 109.963,
+     "cap": "**Maya:** Classify them: a river carrying sand is an **input**, waves wearing rock is a **process**, and a beach is an **output**. Change one input and outputs shift down-coast!",
+     "who": "maya"
+    },
+    {
+     "id": "why",
+     "start": 110.263,
+     "end": 123.873,
+     "cap": "**Atlas:** Roughly **40%** of people live within **100 km** of a coast — Lagos, Mumbai, Jakarta, Singapore — **80%** of world trade sails by sea, and mangroves and reefs act as natural defences.",
+     "who": "atlas"
+    },
+    {
+     "id": "sgcalc",
+     "start": 124.173,
+     "end": 141.752,
+     "cap": "**Mr Lim:** Singapore's growth: **735 − 580 = 155 km²** added. Divide by original 1960s area: **155 ÷ 580 × 100 ≈ 27%** — roughly a quarter more land!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "sgplaces",
+     "start": 142.052,
+     "end": 152.377,
+     "cap": "**Maya:** Marina Bay, much of **Changi Airport**, **East Coast Park**, and **Jurong Island** (seven islands joined) all sit on reclaimed land — about a fifth of today's Singapore was sea!",
+     "who": "maya"
+    },
+    {
+     "id": "rise",
+     "start": 152.677,
+     "end": 167.525,
+     "cap": "**Monsoon:** Low artificial coasts need sea walls! Sea levels could rise up to **1 m by 2100** — costing an estimated **S$100 billion or more**, with ideas like a proposed **Long Island** off East Coast.",
+     "who": "monsoon"
+    }
+   ]
+  },
+  {
+   "id": "waves",
+   "title": "Waves, swash & backwash",
+   "short": "Waves & fetch",
+   "card": true,
+   "start": 168.425,
+   "end": 280.043,
+   "lines": [
+    {
+     "id": "form",
+     "start": 170.225,
+     "end": 182.769,
+     "cap": "**Monsoon:** Wind blowing over sea drags water by **friction** into waves! Wave size depends on **wind speed**, **duration** (how long it blows), and **fetch** — the distance of open water wind blows over.",
+     "who": "monsoon"
+    },
+    {
+     "id": "fetch",
+     "start": 183.069,
+     "end": 195.933,
+     "cap": "**Atlas:** Compare **Beach A** in Cornwall facing thousands of kilometres of Atlantic Ocean with **Beach B** in Singapore looking **20 km** across the strait. Same wind, bigger waves at Beach A — long **fetch**!",
+     "who": "atlas"
+    },
+    {
+     "id": "orbit",
+     "start": 196.233,
+     "end": 204.66,
+     "cap": "**Maya:** Out at sea, water moves mainly in **circles (orbits)** — a floating ball bobs up and down while the **energy** travels forward, not the water!",
+     "who": "maya"
+    },
+    {
+     "id": "break",
+     "start": 204.96,
+     "end": 216.075,
+     "cap": "**Mr Lim:** Why do waves break? In shallow water, **friction** with the seabed slows the wave's base. The top keeps going faster, so the wave steepens, leans forward, and topples over!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "swash",
+     "start": 216.375,
+     "end": 223.543,
+     "cap": "**Compass:** After breaking, **swash** is water rushing **up** the beach, and **backwash** is water running back **down** under **gravity**!",
+     "who": "compass"
+    },
+    {
+     "id": "const",
+     "start": 223.843,
+     "end": 235.469,
+     "cap": "**Maya:** **Constructive waves** are low and long — about **6–8 a minute**. They spill gently with **strong swash** and weak backwash (soaking into sand), depositing sediment to **build** wide, gentle beaches.",
+     "who": "maya"
+    },
+    {
+     "id": "dest",
+     "start": 235.769,
+     "end": 247.183,
+     "cap": "**Monsoon:** **Destructive waves** are tall and steep — about **10–14 a minute**. They plunge down with weak swash and **strong backwash**, dragging sand offshore to **erode** steep, narrow beaches!",
+     "who": "monsoon"
+    },
+    {
+     "id": "count",
+     "start": 247.483,
+     "end": 261.392,
+     "cap": "**Mr Lim:** Frequency is waves divided by minutes. Wei Ling counts **21 in 3 minutes**: **7 per minute** — constructive! In a storm, Arjun counts **36 in 3 minutes**: **12 per minute** — destructive!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "wind",
+     "start": 261.692,
+     "end": 279.143,
+     "cap": "**Compass:** **Prevailing wind** blows most often from the **south-west** in the UK. Singapore follows **north-east** (Dec–Mar) and **south-west** (Jun–Sep) monsoons plus **Sumatra squalls**, sheltered by Malaysia, Sumatra, and the **Riau Islands**!",
+     "who": "compass"
+    }
+   ]
+  },
+  {
+   "id": "weathering",
+   "title": "Weathering: breaking in place",
+   "short": "Weathering",
+   "card": true,
+   "start": 280.043,
+   "end": 384.491,
+   "lines": [
+    {
+     "id": "grave",
+     "start": 281.843,
+     "end": 291.891,
+     "cap": "**Atlas:** In a British churchyard, an **1850 limestone** gravestone is worn smooth while an **1850 granite** stone beside it stays sharp — no waves at all! That's **weathering**.",
+     "who": "atlas"
+    },
+    {
+     "id": "diff",
+     "start": 292.191,
+     "end": 302.324,
+     "cap": "**Maya:** Learn this first: **weathering** breaks rock down **in place** (in situ) — nothing carries it away. **Erosion** wears rock away **and removes** it by waves, rivers, wind, or ice.",
+     "who": "maya"
+    },
+    {
+     "id": "mcb",
+     "start": 302.624,
+     "end": 312.352,
+     "cap": "**Mr Lim:** Weathering prepares rock for erosion. Remember all three types with **MCB — My Cliff's Breaking**: **Mechanical**, **Chemical**, and **Biological**.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "ft",
+     "start": 312.652,
+     "end": 328.716,
+     "cap": "**Compass:** **Mechanical weathering** keeps chemistry unchanged. In **freeze–thaw**, water in a crack freezes below **0 °C**, **expanding about 9%** to widen it; melting above **0 °C** lets water seep deeper until rock splits!",
+     "who": "compass"
+    },
+    {
+     "id": "ftdata",
+     "start": 329.016,
+     "end": 343.843,
+     "cap": "**Maya:** Trap! Freeze–thaw needs temperatures swinging **above AND below 0 °C**. On a 7-day log, Days 1, 3, 5, and 6 cross zero — **4 days**. Day 4 (**−6 to −1 °C**) never thaws, and sea-level Singapore never freezes!",
+     "who": "maya"
+    },
+    {
+     "id": "salt",
+     "start": 344.143,
+     "end": 355.449,
+     "cap": "**Monsoon:** Warm coasts get **salt weathering** (salt crystallisation)! Sea spray evaporates inside cracks and pores, and growing **salt crystals** press outwards until rock crumbles!",
+     "who": "monsoon"
+    },
+    {
+     "id": "chem",
+     "start": 355.749,
+     "end": 371.813,
+     "cap": "**Mr Lim:** **Chemical weathering** — **carbonation**: rainwater absorbs carbon dioxide to make weak **carbonic acid**, dissolving **calcium carbonate** in **limestone and chalk** (Dorset, Dover). Fastest in **warm, wet climates** like Singapore!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "bio",
+     "start": 372.113,
+     "end": 383.591,
+     "cap": "**Atlas:** **Biological weathering**: living things break rock — plant **roots** prise cracks open, **burrowing animals** and rock-boring shellfish (**piddocks**) weaken cliffs, and lichens release weak acids.",
+     "who": "atlas"
+    }
+   ]
+  },
+  {
+   "id": "erosion",
+   "title": "Coastal erosion processes",
+   "short": "4 erosion types",
+   "card": true,
+   "start": 384.491,
+   "end": 496.064,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 386.291,
+     "end": 399.581,
+     "cap": "**Atlas:** **Holderness** (60 km along the North Sea) loses roughly **1–2 m a year** — around **29 villages** lost since Roman times. **Land's End** faces the Atlantic yet barely changes. Why? **Rock type!**",
+     "who": "atlas"
+    },
+    {
+     "id": "rock",
+     "start": 399.881,
+     "end": 413.129,
+     "cap": "**Mr Lim:** Holderness is soft **boulder clay** left by glaciers; Land's End is hard **granite**, with **chalk and limestone** in between. All kinds of rock erode — granite just erodes very slowly along cracks.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "haas",
+     "start": 413.429,
+     "end": 422.795,
+     "cap": "**Maya:** Remember the **four erosion processes** with **HAAS — Hungry Animals Attack Sandcastles**: **Hydraulic action, Abrasion, Attrition, Solution**!",
+     "who": "maya"
+    },
+    {
+     "id": "haab",
+     "start": 423.095,
+     "end": 440.161,
+     "cap": "**Monsoon:** **1. Hydraulic action**: water force slams cliffs and **compresses air** in cracks until it bursts out! **2. Abrasion** (corrasion): waves hurl sand and pebbles like sandpaper — a wave twice as tall carries **4× the energy**!",
+     "who": "monsoon"
+    },
+    {
+     "id": "atso",
+     "start": 440.461,
+     "end": 454.051,
+     "cap": "**Maya:** **3. Attrition**: rocks knock into **each other**, growing smaller and rounder — **aTTrition = Two rocks Touching**, wearing down the **load**, NOT the cliff! **4. Solution** (corrosion): seawater **dissolves** chalk and limestone.",
+     "who": "maya"
+    },
+    {
+     "id": "factors",
+     "start": 454.351,
+     "end": 465.721,
+     "cap": "**Compass:** Seven factors speed erosion: weak rock, cracks, strong waves, long fetch, narrow beaches, storms, and human sea walls up-coast starving beaches down-coast!",
+     "who": "compass"
+    },
+    {
+     "id": "rate",
+     "start": 466.021,
+     "end": 482.619,
+     "cap": "**Mr Lim:** **Rate of retreat = distance lost ÷ time**. A house was **52 m** from the cliff in **1994** and **22 m** in **2024**: **30 m ÷ 30 years = 1 m per year**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "pred",
+     "start": 482.919,
+     "end": 495.164,
+     "cap": "**Maya:** At **1 m per year**, **22 m** left points to around **2046** — a rough estimate only! One storm or slump can strip several metres overnight, and rising seas may speed it up.",
+     "who": "maya"
+    }
+   ]
+  },
+  {
+   "id": "mass",
+   "title": "Mass movement & cliff collapse",
+   "short": "Mass movement",
+   "card": true,
+   "start": 496.064,
+   "end": 576.361,
+   "lines": [
+    {
+     "id": "holbeck",
+     "start": 497.864,
+     "end": 508.189,
+     "cap": "**Atlas:** In **June 1993**, **Holbeck Hall Hotel** stood on a boulder clay cliff in Scarborough. After heavy rain, a huge curved slab slid away and the seaward half collapsed!",
+     "who": "atlas"
+    },
+    {
+     "id": "def",
+     "start": 508.489,
+     "end": 517.577,
+     "cap": "**Mr Lim:** Waves didn't pull the hotel down — **gravity** did! **Mass movement** is the downhill movement of rock, soil, or clay under **gravity**.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "types",
+     "start": 517.877,
+     "end": 531.275,
+     "cap": "**Compass:** Three types: **rockfall** (blocks drop freely off steep jointed rock, like Dorset's **Jurassic Coast**), **slumping** (**rotational slip** on a **curved** plane), and **sliding** down a **straight** seawards layer!",
+     "who": "compass"
+    },
+    {
+     "id": "sat",
+     "start": 531.575,
+     "end": 541.964,
+     "cap": "**Monsoon:** Why do wet clay cliffs fail? Rain makes clay **heavier**; trapped water acts as a lubricant, **reducing friction**; and waves erode the cliff **toe**, removing support!",
+     "who": "monsoon"
+    },
+    {
+     "id": "cycle",
+     "start": 542.264,
+     "end": 552.397,
+     "cap": "**Mr Lim:** Gravity beats friction, so the block slumps and tilts back, leaving a steep bare **scarp**. Waves then wash away the slumped toe, and the cycle repeats!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "mean",
+     "start": 552.697,
+     "end": 566.863,
+     "cap": "**Maya:** Watch what a mean can hide! Ten yearly losses — **1, 1, 0, 2, 9, 1, 0, 1, 2, 1 m** — average **1.8 m per year** (**18 ÷ 10**), yet ONE year lost **9 m** — half the total — in a single slump!",
+     "who": "maya"
+    },
+    {
+     "id": "chain",
+     "start": 567.163,
+     "end": 575.461,
+     "cap": "**Mr Lim:** Remember the golden coastal chain: **weathering weakens** the top → **waves erode** the toe → **gravity brings the cliff down**!",
+     "who": "mr_lim"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 576.361,
+   "end": 652.991,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 578.161,
+     "end": 583.793,
+     "cap": "**Mr Lim:** Before fieldwork starts — four coastal memory hooks and six classic exam traps!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "hooks",
+     "start": 584.093,
+     "end": 595.229,
+     "cap": "**Maya:** **MCB — My Cliff's Breaking**! **Constructive = Swash Strong; Destructive = Drags it back**! **HAAS — Hungry Animals Attack Sandcastles**! And **aTTrition = Two rocks Touching**!",
+     "who": "maya"
+    },
+    {
+     "id": "t1",
+     "start": 595.529,
+     "end": 602.911,
+     "cap": "**Compass:** Trap 1: calling freeze–thaw or carbonation 'erosion'! **Weathering** happens **in place**; **erosion** removes rock!",
+     "who": "compass"
+    },
+    {
+     "id": "t2",
+     "start": 603.211,
+     "end": 610.869,
+     "cap": "**Maya:** Trap 2: saying **attrition** erodes the cliff! Attrition wears down the **load** (rock hits rock); **abrasion** scrapes the cliff!",
+     "who": "maya"
+    },
+    {
+     "id": "t3",
+     "start": 611.169,
+     "end": 620.428,
+     "cap": "**Monsoon:** Trap 3: saying **hydraulic action** dissolves rock! Dissolving minerals is **solution**; hydraulic action is water force plus **compressed air**!",
+     "who": "monsoon"
+    },
+    {
+     "id": "t4",
+     "start": 620.728,
+     "end": 631.8,
+     "cap": "**Compass:** Trap 4: swapping swash and backwash, or saying longer **fetch** means stronger wind! Fetch is **distance** of open water, and constructive = **strong swash**!",
+     "who": "compass"
+    },
+    {
+     "id": "t5",
+     "start": 632.1,
+     "end": 640.697,
+     "cap": "**Atlas:** Trap 5: saying freeze–thaw works anywhere freezing! Temperatures must swing **above AND below 0 °C** — permanent ice never thaws!",
+     "who": "atlas"
+    },
+    {
+     "id": "t6",
+     "start": 640.997,
+     "end": 652.091,
+     "cap": "**Mr Lim:** Trap 6: flipping retreat calculations or dropping units — **distance ÷ time** in **m per year** — and **gravity**, not waves, drives mass movement!",
+     "who": "mr_lim"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 652.991,
+   "end": 784.765,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 654.791,
+     "end": 660.231,
+     "cap": "**Maya:** Five quick-fire questions! Say each answer out loud before the timer ring finishes.",
+     "who": "maya"
+    },
+    {
+     "id": "q1",
+     "start": 660.531,
+     "end": 668.04,
+     "cap": "**Compass:** Question 1: Wei Ling counts **21 waves** in **3 minutes**. How many per minute — and **constructive** or **destructive**?",
+     "who": "compass"
+    },
+    {
+     "id": "a1",
+     "start": 672.34,
+     "end": 679.785,
+     "cap": "**Maya:** **7 waves per minute** (21 ÷ 3 = 7) — in the 6–8 range, so **constructive waves** with strong swash!",
+     "who": "maya"
+    },
+    {
+     "id": "q2",
+     "start": 680.085,
+     "end": 687.979,
+     "cap": "**Atlas:** Question 2: Why won't **freeze–thaw** happen between **−6 °C and −1 °C** all day — and is it weathering or erosion?",
+     "who": "atlas"
+    },
+    {
+     "id": "a2",
+     "start": 692.279,
+     "end": 698.551,
+     "cap": "**Atlas:** It never warms above **0 °C** to **thaw**! And it's **mechanical weathering**, breaking rock **in place**.",
+     "who": "atlas"
+    },
+    {
+     "id": "q3",
+     "start": 698.851,
+     "end": 705.4,
+     "cap": "**Monsoon:** Question 3: Name all **four erosion processes** — and which one wears down the **pebbles**, not the cliff?",
+     "who": "monsoon"
+    },
+    {
+     "id": "a3",
+     "start": 709.7,
+     "end": 716.74,
+     "cap": "**Maya:** **Hydraulic action, abrasion, attrition, and solution** (HAAS)! **Attrition** wears down pebbles hitting each other.",
+     "who": "maya"
+    },
+    {
+     "id": "q4",
+     "start": 717.04,
+     "end": 727.963,
+     "cap": "**Mr Lim:** Question 4: A road was **80 m** from the cliff in **2004** and **56 m** in **2016**. Find the average **rate of retreat**.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "a4",
+     "start": 732.263,
+     "end": 740.604,
+     "cap": "**Compass:** **2 m per year**! Distance lost **24 m** divided by **12 years** = **2 m per year** — units included!",
+     "who": "compass"
+    },
+    {
+     "id": "q5",
+     "start": 740.904,
+     "end": 749.011,
+     "cap": "**Maya:** Question 5: What force drives **mass movement**, and what **curved-plane** process hit Holbeck Hall Hotel in June 1993?",
+     "who": "maya"
+    },
+    {
+     "id": "a5",
+     "start": 753.311,
+     "end": 758.58,
+     "cap": "**Mr Lim:** **Gravity**! And **slumping** — a **rotational slip** in saturated boulder clay!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "outro",
+     "start": 758.88,
+     "end": 764.021,
+     "cap": "**Mr Lim:** Brilliant work! Now head to **Practise** for the Quick check and coastal skill drills.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "sting1",
+     "start": 764.321,
+     "end": 774.625,
+     "cap": "**Maya:** Before we leave Room G3, Monsoon — here's a tiny sandcastle bucket and a **20 cm ruler**. Stick to a 20 cm fetch and **constructive waves**!",
+     "who": "maya"
+    },
+    {
+     "id": "sting2",
+     "start": 774.925,
+     "end": 783.565,
+     "cap": "**Monsoon:** Six gentle constructive waves a minute?! Deal — I'll build Room G3 the widest, gentlest sandcastle beach in Singapore!",
+     "who": "monsoon"
+    }
+   ]
+  }
+ ],
+ "total": 784.765
+}

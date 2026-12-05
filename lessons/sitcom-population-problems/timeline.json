@@ -1,0 +1,584 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Over-, under-population & policies",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 60.991,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.875,
+     "cap": "Room G3, East Coast International School, Singapore. Year 8 asks: is the world too full — or too old?",
+     "who": "narr"
+    },
+    {
+     "id": "claim",
+     "start": 8.175,
+     "end": 16.473,
+     "cap": "**Monsoon:** Easy! **Singapore** packs **8,000 people/km²**; **Niger** has **20**. So Singapore must be over-populated!",
+     "who": "monsoon"
+    },
+    {
+     "id": "panic",
+     "start": 16.773,
+     "end": 22.917,
+     "cap": "**Compass:** STOP! You skipped **resources** and **technology**! Density alone never proves over-population!",
+     "who": "compass"
+    },
+    {
+     "id": "maya",
+     "start": 23.217,
+     "end": 29.745,
+     "cap": "**Maya:** Right! Singapore has food, jobs, and **NEWater**, while droughts and poor soils leave Niger short of food.",
+     "who": "maya"
+    },
+    {
+     "id": "pizza",
+     "start": 30.045,
+     "end": 36.381,
+     "cap": "**Atlas:** Picture a shared **pizza**: too few wastes slices, too many leaves everyone hungry. Better tech is a **bigger oven**!",
+     "who": "atlas"
+    },
+    {
+     "id": "mon2",
+     "start": 36.681,
+     "end": 43.977,
+     "cap": "**Monsoon:** Sparse countries short of food, while Japan sells more adult nappies than baby nappies? My cloud is spinning!",
+     "who": "monsoon"
+    },
+    {
+     "id": "lim",
+     "start": 44.277,
+     "end": 52.832,
+     "cap": "**Mr Lim:** Today we tackle **optimum population**, **ageing vs youthful** nations, **policies**, and **China's One-Child Policy**.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "title",
+     "start": 53.132,
+     "end": 59.191,
+     "cap": "**FIELD TRIP PANIC** — Episode 6: Over-population, Under-population & Policies.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "balance",
+   "title": "Over-, under- & optimum population",
+   "short": "People & resources",
+   "card": true,
+   "start": 60.991,
+   "end": 173.611,
+   "lines": [
+    {
+     "id": "def",
+     "start": 62.791,
+     "end": 71.409,
+     "cap": "**Mr Lim:** Geographers weigh **people** against **resources** (food, water, energy, land, jobs) and **technology** — not headcount alone.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "sgni",
+     "start": 71.709,
+     "end": 84.125,
+     "cap": "**Maya:** **High density ≠ over-population!** **Singapore** (~**8,000/km²**) imports over **90%** of its food and makes **NEWater**; **Niger** (~**20/km²**) faces drought and poor soils.",
+     "who": "maya"
+    },
+    {
+     "id": "seesaw",
+     "start": 84.425,
+     "end": 94.836,
+     "cap": "**Atlas:** **Over-population** = too many people for resources (shortages, crowding). **Under-population** = too few to use rich resources, like **Canada** and **Australia**.",
+     "who": "atlas"
+    },
+    {
+     "id": "opt",
+     "start": 95.136,
+     "end": 104.949,
+     "cap": "**Mr Lim:** **Optimum population** gives the **highest standard of living per person**. **Carrying capacity** is the largest population supported **sustainably**.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "curve",
+     "start": 105.249,
+     "end": 114.807,
+     "cap": "**Maya:** On the hump curve, **optimum** is the peak! Better tech — irrigation, high-yield seeds, desalination, trade — shifts it **up and right**; drought or war lowers it.",
+     "who": "maya"
+    },
+    {
+     "id": "valley",
+     "start": 115.107,
+     "end": 129.4,
+     "cap": "**Compass:** Carrying capacity = **900 tonnes ÷ 0.25 tonnes = 3,600 people**. With **4,200**, this valley is **600 over** on food alone unless it trades or boosts yields!",
+     "who": "compass"
+    },
+    {
+     "id": "malthus",
+     "start": 129.7,
+     "end": 141.54,
+     "cap": "**Atlas:** **Thomas Malthus (1798)** warned people double **geometrically** (1 to **16** in 100 yrs) while food rises **arithmetically** (1 to **5**) — until famine, disease, or war act as **checks**.",
+     "who": "atlas"
+    },
+    {
+     "id": "boserup",
+     "start": 141.84,
+     "end": 154.149,
+     "cap": "**Maya:** **Ester Boserup (1965)** replied: 'Necessity is the mother of invention'! The 1960s **Green Revolution** raised harvests — **Malthus = Misery; Boserup = Brains**!",
+     "who": "maya"
+    },
+    {
+     "id": "co2",
+     "start": 154.449,
+     "end": 172.711,
+     "cap": "**Mr Lim:** **Consumption** matters too! Around 2022, one person in the **USA** averaged **14–15 tonnes** of CO₂/yr vs **0.1** in **Niger** (>100× less). Impact = **numbers × consumption × technology**.",
+     "who": "mr_lim"
+    }
+   ]
+  },
+  {
+   "id": "ages",
+   "title": "Ageing & youthful populations",
+   "short": "Ageing & youthful",
+   "card": true,
+   "start": 173.611,
+   "end": 296.257,
+   "lines": [
+    {
+     "id": "nappies",
+     "start": 175.411,
+     "end": 183.453,
+     "cap": "**Monsoon:** In **Japan**, adult nappies have been reported to outsell baby nappies! In **Niger**, about **half** of all people are under **15**!",
+     "who": "monsoon"
+    },
+    {
+     "id": "defs",
+     "start": 183.753,
+     "end": 195.743,
+     "cap": "**Mr Lim:** An **ageing population** has a rising share aged **65+** (low births, long life). A **youthful population** has a large share **under 15** (high births).",
+     "who": "mr_lim"
+    },
+    {
+     "id": "bars",
+     "start": 196.043,
+     "end": 212.192,
+     "cap": "**Atlas:** **Japan** (2024): **29%** 65+, **11%** under 15, fertility **1.2**, shrinking since ~**2010**. **Niger**: **49%** under 15, **3%** 65+, fertility **6**, could double by ~**2050**!",
+     "who": "atlas"
+    },
+    {
+     "id": "ageprob",
+     "start": 212.492,
+     "end": 223.82,
+     "cap": "**Maya:** Ageing problems — the **3 Ps**: **Pensions** (fewer workers funding retirees), **Patients** (rising hospital and care costs), and fewer **Producers** (shrinking workforce).",
+     "who": "maya"
+    },
+    {
+     "id": "ageopp",
+     "start": 224.12,
+     "end": 233.357,
+     "cap": "**Mr Lim:** Opportunities too! Older people volunteer, help with grandchildren, and power the **silver economy** — healthcare, travel, and assistive tech.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "resp",
+     "start": 233.657,
+     "end": 252.751,
+     "cap": "**Atlas:** **Japan** supports work past 65, opened **2019 visas**, and trials **care robots**. **Singapore** (1 in 5 aged 65+, **1 in 4 by 2030**) lifts retirement/re-employment to **64 & 69 (2026)**, uses **CPF**, and elder **HDB** flats.",
+     "who": "atlas"
+    },
+    {
+     "id": "youth",
+     "start": 253.051,
+     "end": 264.229,
+     "cap": "**Monsoon:** Youthful problems — **SJF**: **Schools** stretched, future **Jobs** needed (or migration rises), and rising **Food**, water, and mother-and-baby healthcare!",
+     "who": "monsoon"
+    },
+    {
+     "id": "div",
+     "start": 264.529,
+     "end": 276.753,
+     "cap": "**Maya:** The upside? A **demographic dividend** — fast growth when many workers support few dependants, if educated and employed! **Nigeria** (>220m) has booming **Lagos** tech and music.",
+     "who": "maya"
+    },
+    {
+     "id": "depratio",
+     "start": 277.053,
+     "end": 295.357,
+     "cap": "**Compass:** **Dependency ratio = (0–14 + 65+) ÷ 15–64 × 100**! **Japan**: **40 ÷ 60 × 100 ≈ 67** (elderly). **Niger**: **52 ÷ 48 × 100 ≈ 108** (children). Explain why with **PEEL**!",
+     "who": "compass"
+    }
+   ]
+  },
+  {
+   "id": "policies",
+   "title": "Pro- & anti-natalist policies",
+   "short": "Population policies",
+   "card": true,
+   "start": 296.257,
+   "end": 422.403,
+   "lines": [
+    {
+     "id": "types",
+     "start": 298.057,
+     "end": 308.511,
+     "cap": "**Mr Lim:** **Anti-natalist** reduces births; **pro-natalist** promotes births (**natal** = birth); **immigration policy** controls who moves in.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "tfr",
+     "start": 308.811,
+     "end": 317.92,
+     "cap": "**Maya:** **Total fertility rate (TFR)** is the average children per woman. **Replacement level** is about **2.1** to keep a population stable long term.",
+     "who": "maya"
+    },
+    {
+     "id": "sgstop",
+     "start": 318.22,
+     "end": 332.62,
+     "cap": "**Atlas:** **Singapore's** U-turn! TFR dropped from **5.8** (1960) to **3.1** (1970). **'Girl or boy, two is enough'** (**Stop at Two**) used **disincentives**: higher delivery fees and lower school priority.",
+     "who": "atlas"
+    },
+    {
+     "id": "sgpro",
+     "start": 332.92,
+     "end": 344.909,
+     "cap": "**Maya:** It worked too well! By 1980 TFR hit **1.8** — below **2.1**! So **1987** flipped to **'Have Three or More (if you can afford it)'**, and **2001** added the **Baby Bonus**!",
+     "who": "maya"
+    },
+    {
+     "id": "sginc",
+     "start": 345.209,
+     "end": 361.295,
+     "cap": "**Mr Lim:** **Incentives** include cash gifts (~**S$11,000** for 1st/2nd, **S$13,000** from 3rd, since 2023), **Child Development Account** top-ups, childcare subsidies, paternity leave, and **HDB** priority.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "sgpct",
+     "start": 361.595,
+     "end": 381.477,
+     "cap": "**Compass:** **% change = (new − old) ÷ old × 100**! **3.1 → 1.8** (1970–80) = **−41.9%**! Even with the Baby Bonus, **1.6 → 0.97** (2000–23) fell **39.4%**!",
+     "who": "compass"
+    },
+    {
+     "id": "imm",
+     "start": 381.777,
+     "end": 392.295,
+     "cap": "**Atlas:** With births so low, **Singapore** relies on **immigration**: roughly **3 in 10** people living here are non-residents (2024), plus new citizens and PRs.",
+     "who": "atlas"
+    },
+    {
+     "id": "frin",
+     "start": 392.595,
+     "end": 411.027,
+     "cap": "**Maya:** **France's** allowances, tax cuts, and subsidised crèches kept TFR near **2.0** in 2010 (now ~**1.6–1.7**). **India** began planning in **1952**: **1975–77** coercion sparked backlash, yet **Kerala** hit replacement by ~**1990** via girls' education — India is now ~**2.0**!",
+     "who": "maya"
+    },
+    {
+     "id": "why",
+     "start": 411.327,
+     "end": 421.503,
+     "cap": "**Mr Lim:** Policies work best **with** education and healthcare. Cash hardly outweighs housing, school costs, and careers — and coercion breaks trust and rights.",
+     "who": "mr_lim"
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "title": "China's One-Child Policy",
+   "short": "One-Child Policy",
+   "card": true,
+   "start": 422.403,
+   "end": 529.389,
+   "lines": [
+    {
+     "id": "start",
+     "start": 424.203,
+     "end": 435.424,
+     "cap": "**Atlas:** By **1980**, **China** neared **1 billion** people. Fearing stalled growth, leaders announced the **One-Child Policy** in **1979**, nationwide **1980–2015**.",
+     "who": "atlas"
+    },
+    {
+     "id": "before",
+     "start": 435.724,
+     "end": 446.199,
+     "cap": "**Maya:** Key clue! Fertility had **already** plunged from ~**6** (1970) to **under 3** (1979) under voluntary **'Later, Longer, Fewer'** — before 1980!",
+     "who": "maya"
+    },
+    {
+     "id": "rules",
+     "start": 446.499,
+     "end": 459.96,
+     "cap": "**Mr Lim:** One-child families got **incentives** (bonuses, housing, school and health priority). Extra children brought **penalties** — fines, lost jobs, and in some areas forced abortions and sterilisations.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "except",
+     "start": 460.26,
+     "end": 470.756,
+     "cap": "**Maya:** There were big **exceptions**: many **rural** families got a second child if the first was a girl, many **ethnic minorities** were exempt, and later two only-children could have two.",
+     "who": "maya"
+    },
+    {
+     "id": "gender",
+     "start": 471.056,
+     "end": 489.936,
+     "cap": "**Compass:** Son preference plus scans warped the **sex ratio at birth** (**boys ÷ girls × 100**): **11,800 ÷ 10,000 × 100 = 118** (2010 census) vs **105** naturally — ~**35 million** more males by 2020!",
+     "who": "compass"
+    },
+    {
+     "id": "f421",
+     "start": 490.236,
+     "end": 499.303,
+     "cap": "**Monsoon:** Meet the **4-2-1 problem**: **4 grandparents**, **2 parents**, **1 only child** — one adult supporting **6 older relatives** alone!",
+     "who": "monsoon"
+    },
+    {
+     "id": "uturn",
+     "start": 499.603,
+     "end": 513.853,
+     "cap": "**Atlas:** Fast ageing (**15%** 65+ in 2024)! China tried **two children (2016)**, **three (2021)**, and a **2025** subsidy (~**3,600 yuan**/yr under three) — yet TFR sits at **1.0–1.2**!",
+     "who": "atlas"
+    },
+    {
+     "id": "shrink",
+     "start": 514.153,
+     "end": 528.489,
+     "cap": "**Mr Lim:** Population **fell in 2022, 2023 & 2024** — first fall in six decades — as **India** overtook China in **2023**. Fewer future parents means reverse **population momentum**!",
+     "who": "mr_lim"
+    }
+   ]
+  },
+  {
+   "id": "judge",
+   "title": "Judging the One-Child debate",
+   "short": "Weigh & judge",
+   "card": true,
+   "start": 529.389,
+   "end": 590.037,
+   "lines": [
+    {
+     "id": "ask",
+     "start": 531.189,
+     "end": 541.856,
+     "cap": "**Mr Lim:** 6-mark debate: **'To what extent was China's One-Child Policy a success?'** Pick **criteria** first: aim met, human cost, and fairer alternatives.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "for1",
+     "start": 542.156,
+     "end": 551.863,
+     "cap": "**Atlas:** **Case FOR:** Low births for **35 years**; leaders claimed ~**400 million** births prevented (disputed), easing pressure on food, water, jobs, and housing.",
+     "who": "atlas"
+    },
+    {
+     "id": "for2",
+     "start": 552.163,
+     "end": 559.181,
+     "cap": "**Atlas:** Smaller families also meant more investment per child — including better **education for only-child girls** in cities.",
+     "who": "atlas"
+    },
+    {
+     "id": "ag1",
+     "start": 559.481,
+     "end": 572.473,
+     "cap": "**Maya:** **Case AGAINST:** Fertility was already plunging under **'Later, Longer, Fewer'**. Forced abortions and sterilisations breached **human rights**, alongside the **118** sex ratio and unregistered children.",
+     "who": "maya"
+    },
+    {
+     "id": "ag2",
+     "start": 572.773,
+     "end": 579.792,
+     "cap": "**Maya:** Long term, it caused **4-2-1**, rapid ageing, and fewer workers — while **Thailand** and **Kerala** cut births **voluntarily**!",
+     "who": "maya"
+    },
+    {
+     "id": "verdict",
+     "start": 580.092,
+     "end": 589.137,
+     "cap": "**Mr Lim:** **Verdict:** A **limited success** — it met its narrow aim, but human cost and ageing outweigh it, especially since voluntary methods worked.",
+     "who": "mr_lim"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 590.037,
+   "end": 665.856,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 591.837,
+     "end": 596.253,
+     "cap": "**Mr Lim:** Four memory hooks and six classic exam traps before the quiz!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "hooks",
+     "start": 596.553,
+     "end": 608.564,
+     "cap": "**Maya:** **Malthus = Misery, Boserup = Brains**! Ageing: **3 Ps** (Pensions, Patients, fewer Producers)! Youthful: **SJF** (Schools, Jobs, Food)! **PRO = PROmote, ANTI = against**!",
+     "who": "maya"
+    },
+    {
+     "id": "t1",
+     "start": 608.864,
+     "end": 616.907,
+     "cap": "**Compass:** Trap 1: saying over-population just means 'too many people' — always compare people with **resources and technology**!",
+     "who": "compass"
+    },
+    {
+     "id": "t2",
+     "start": 617.207,
+     "end": 626.935,
+     "cap": "**Compass:** Trap 2: flipping the **dependency ratio** or dropping **× 100**! Always **(0–14 + 65+) ÷ 15–64 × 100**.",
+     "who": "compass"
+    },
+    {
+     "id": "t3",
+     "start": 627.235,
+     "end": 636.024,
+     "cap": "**Maya:** Trap 3: listing ageing problems without explaining **why**, or skipping named stats like **Japan (29% aged 65+)**!",
+     "who": "maya"
+    },
+    {
+     "id": "t4",
+     "start": 636.324,
+     "end": 645.561,
+     "cap": "**Monsoon:** Trap 4: mixing **pro-** and **anti-natalist**, or dropping the **minus sign** on a percentage fall! **Baby Bonus = pro-natalist**!",
+     "who": "monsoon"
+    },
+    {
+     "id": "t5",
+     "start": 645.861,
+     "end": 656.507,
+     "cap": "**Atlas:** Trap 5: wrong China dates or claiming zero exceptions! Nationwide **1980**, two-child **2016**, three-child **2021**, fell **2022**.",
+     "who": "atlas"
+    },
+    {
+     "id": "t6",
+     "start": 656.807,
+     "end": 664.956,
+     "cap": "**Mr Lim:** Trap 6: writing a one-sided **'to what extent'** answer or skipping your final judgement! Weigh **both sides**, then judge.",
+     "who": "mr_lim"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 665.856,
+   "end": 800.361,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 667.656,
+     "end": 672.84,
+     "cap": "**Maya:** Five quick-fire questions! Say each answer out loud before the timer finishes.",
+     "who": "maya"
+    },
+    {
+     "id": "q1",
+     "start": 673.14,
+     "end": 683.849,
+     "cap": "**Compass:** Q1: An island grows **1,500 tonnes** of grain/yr; each person needs **0.3 tonnes**. What is its **carrying capacity**?",
+     "who": "compass"
+    },
+    {
+     "id": "a1",
+     "start": 688.149,
+     "end": 697.451,
+     "cap": "**Maya:** **5,000 people**! **1,500 ÷ 0.3 = 5,000** — with 4,000 residents, it's below capacity!",
+     "who": "maya"
+    },
+    {
+     "id": "q2",
+     "start": 697.751,
+     "end": 706.412,
+     "cap": "**Mr Lim:** Q2: Give the **dependency ratio** formula — and how **Japan (67)** differs from **Niger (108)**.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "a2",
+     "start": 710.712,
+     "end": 721.08,
+     "cap": "**Atlas:** **(0–14 + 65+) ÷ 15–64 × 100**! In **Japan**, dependants are mostly **elderly (29% 65+)**; in **Niger**, mostly **children (49% under 15)**!",
+     "who": "atlas"
+    },
+    {
+     "id": "q3",
+     "start": 721.38,
+     "end": 727.844,
+     "cap": "**Maya:** Q3: Classify Singapore's **'Stop at Two'** and **Baby Bonus** — and state **replacement level** fertility!",
+     "who": "maya"
+    },
+    {
+     "id": "a3",
+     "start": 732.144,
+     "end": 739.888,
+     "cap": "**Mr Lim:** **Stop at Two** = **anti-natalist**; **Baby Bonus** = **pro-natalist**; replacement level ≈ **2.1**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "q4",
+     "start": 740.188,
+     "end": 747.655,
+     "cap": "**Atlas:** Q4: What year did China switch to **two children** — and how many older relatives sit above the child in a **4-2-1** family?",
+     "who": "atlas"
+    },
+    {
+     "id": "a4",
+     "start": 751.955,
+     "end": 757.224,
+     "cap": "**Monsoon:** **2016**! And **6 older relatives** — **2 parents** plus **4 grandparents**!",
+     "who": "monsoon"
+    },
+    {
+     "id": "q5",
+     "start": 757.524,
+     "end": 767.06,
+     "cap": "**Monsoon:** Q5: Is **Singapore** over-populated just because it has 8,000/km² — and who said **'Necessity is the mother of invention'**?",
+     "who": "monsoon"
+    },
+    {
+     "id": "a5",
+     "start": 771.36,
+     "end": 779.211,
+     "cap": "**Maya:** **No!** Compare people with **resources and technology** — and **Ester Boserup (1965)** said it (**Boserup = Brains**)!",
+     "who": "maya"
+    },
+    {
+     "id": "outro",
+     "start": 779.511,
+     "end": 784.012,
+     "cap": "**Mr Lim:** Brilliant work! Now head to **Practise** for the Quick check and skill drills.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "sting1",
+     "start": 784.312,
+     "end": 792.184,
+     "cap": "**Maya:** Monsoon, I got you a giant **pizza** box stamped **Resources × Technology**, so you stop calling Singapore over-populated!",
+     "who": "maya"
+    },
+    {
+     "id": "sting2",
+     "start": 792.484,
+     "end": 799.161,
+     "cap": "**Monsoon:** Extra cheese?! Five cast, ten slices — Room G3 has officially reached **optimum pizza**!",
+     "who": "monsoon"
+    }
+   ]
+  }
+ ],
+ "total": 800.361
+}

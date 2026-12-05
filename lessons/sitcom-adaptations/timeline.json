@@ -1,0 +1,528 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Plant & Animal Adaptations",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 58.344,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.552,
+     "cap": "Room G3, East Coast International School, Singapore. Extreme Environments week.",
+     "who": "narr"
+    },
+    {
+     "id": "myth",
+     "start": 6.852,
+     "end": 14.255,
+     "cap": "**Monsoon:** Easy topic! Camels carry **100 litres of water** in their humps, and polar bears chase penguins across the ice!",
+     "who": "monsoon"
+    },
+    {
+     "id": "dizzy",
+     "start": 14.555,
+     "end": 22.448,
+     "cap": "**Atlas:** Stop! You're making me dizzy! **Polar bears** live in the **Arctic** up north, and **emperor penguins** live in **Antarctica** down south — they never meet!",
+     "who": "atlas"
+    },
+    {
+     "id": "panic",
+     "start": 22.748,
+     "end": 30.791,
+     "cap": "**Compass:** WORSE! Monsoon named humps without saying **how** they work! Every exam answer needs **feature, how, challenge, survival**!",
+     "who": "compass"
+    },
+    {
+     "id": "foxes",
+     "start": 31.091,
+     "end": 41.779,
+     "cap": "**Maya:** Look at these two foxes: the Sahara's **fennec fox** has **15 cm** ears, while the **Arctic fox** has tiny rounded ears hidden in fur. Same family — opposite ears!",
+     "who": "maya"
+    },
+    {
+     "id": "lim",
+     "start": 42.079,
+     "end": 51.316,
+     "cap": "**Mr Lim:** Today we bust the myths and see how life survives Earth's harshest **extreme environments**: **deserts**, **polar regions**, and **high mountains**.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "title",
+     "start": 51.616,
+     "end": 56.544,
+     "cap": "**FIELD TRIP PANIC** — Episode 9: Plant & Animal Adaptations.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "basics",
+   "title": "What is an adaptation?",
+   "short": "3 types & ears",
+   "card": true,
+   "start": 58.344,
+   "end": 160.508,
+   "lines": [
+    {
+     "id": "ears",
+     "start": 60.144,
+     "end": 74.715,
+     "cap": "**Maya:** Thin fox ears full of blood vessels act like radiators! The **fennec fox's** **15 cm** ears give a big **surface area** to **lose heat** and hear prey under sand; the **Arctic fox's** small ears keep heat in!",
+     "who": "maya"
+    },
+    {
+     "id": "def",
+     "start": 75.015,
+     "end": 88.817,
+     "cap": "**Mr Lim:** An **adaptation** is an **inherited** feature helping a living thing survive and reproduce. Over many generations, **natural selection** passes helpful traits on — an animal cannot **decide** to adapt!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "types",
+     "start": 89.117,
+     "end": 103.624,
+     "cap": "**Maya:** **Has, Does, Inside**: **structural** = body part it **has** (spines, blubber); **behavioural** = action it **does** (nocturnal, huddling); **physiological** = process **inside** (concentrated urine).",
+     "who": "maya"
+    },
+    {
+     "id": "sort",
+     "start": 103.924,
+     "end": 115.935,
+     "cap": "**Compass:** Quick check! Polar bear blubber? **Structural**! Penguins huddling? **Behavioural**! Camel dry dung, or a cactus opening tiny pores only at night? Inside the body — **physiological**!",
+     "who": "compass"
+    },
+    {
+     "id": "chal",
+     "start": 116.235,
+     "end": 131.787,
+     "cap": "**Monsoon:** Every adaptation beats a **challenge**: **heat** above **40 °C**, **cold** below **−30 °C**, **drought** under **250 mm** of rain a year, and **low oxygen** high up — plus fierce wind and scarce food!",
+     "who": "monsoon"
+    },
+    {
+     "id": "sg",
+     "start": 132.087,
+     "end": 145.185,
+     "cap": "**Atlas:** At Singapore's **Sungei Buloh**, oxygen-poor mud makes mangrove trees grow **pneumatophores** (breathing roots) and **mudskippers** take in oxygen through skin and mouth lining!",
+     "who": "atlas"
+    },
+    {
+     "id": "chain",
+     "start": 145.485,
+     "end": 159.608,
+     "cap": "**Mr Lim:** In exams, always build a chain: **feature → how it works → challenge → survival**. Big ears give a large surface area losing heat from blood, beating **40 °C** heat so the fox **does not overheat**!",
+     "who": "mr_lim"
+    }
+   ]
+  },
+  {
+   "id": "desertplants",
+   "title": "Desert plants & water",
+   "short": "Desert plants",
+   "card": true,
+   "start": 160.508,
+   "end": 242.916,
+   "lines": [
+    {
+     "id": "climate",
+     "start": 162.308,
+     "end": 178.564,
+     "cap": "**Atlas:** Hot deserts like the **Sahara**, **Namib**, and **Sonoran** get under **250 mm** of rain a year, with **40 °C** days and cold clear nights. Not all deserts are hot: the **Gobi** falls below **−20 °C**, and **Antarctica** is Earth's largest desert!",
+     "who": "atlas"
+    },
+    {
+     "id": "jobs",
+     "start": 178.864,
+     "end": 184.923,
+     "cap": "**Maya:** Almost every desert adaptation solves scarce water in three ways: **Get it, Store it, or Save it**!",
+     "who": "maya"
+    },
+    {
+     "id": "saguaro",
+     "start": 185.223,
+     "end": 199.068,
+     "cap": "**Mr Lim:** Meet the **saguaro cactus** of the **Sonoran Desert** — taller than a two-storey house and living **150 years** or more! Its **green stem** photosynthesises, and its **spines are modified leaves**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "save",
+     "start": 199.368,
+     "end": 214.6,
+     "cap": "**Maya:** Broad leaves lose water by **transpiration** via **stomata**. Spines cut surface area, deter animals, and shade the stem; a **waxy cuticle** seals it, and **stomata** open only at night!",
+     "who": "maya"
+    },
+    {
+     "id": "store",
+     "start": 214.9,
+     "end": 229.449,
+     "cap": "**Monsoon:** When rain hits, **wide, shallow roots** grab water fast and the **pleated stem** swells to store hundreds of litres! Plants like **mesquite** grow deep **tap roots** for underground water!",
+     "who": "monsoon"
+    },
+    {
+     "id": "bloom",
+     "start": 229.749,
+     "end": 242.016,
+     "cap": "**Atlas:** Some **ephemeral plants** wait as dormant seeds, then flower and set seed within weeks of rain — a desert bloom! You can even spot desert cacti inside Singapore's dry **Flower Dome**!",
+     "who": "atlas"
+    }
+   ]
+  },
+  {
+   "id": "desertanimals",
+   "title": "Desert animals & myths",
+   "short": "Desert animals",
+   "card": true,
+   "start": 242.916,
+   "end": 326.753,
+   "lines": [
+    {
+     "id": "hump",
+     "start": 244.716,
+     "end": 256.215,
+     "cap": "**Maya:** Time to bust a famous myth! A **one-humped camel's** hump is **a lunchbox, not a water bottle**! It stores **fat** for energy when food is scarce — letting heat escape elsewhere!",
+     "who": "maya"
+    },
+    {
+     "id": "drink",
+     "start": 256.515,
+     "end": 275.629,
+     "cap": "**Mr Lim:** Camels survive losing **25%** of body mass as water! For a **600 kg** camel, **0.25 × 600 = 150 kg** — about **150 litres** — then it can drink **over 100 litres in 10 to 15 minutes**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "sand",
+     "start": 275.929,
+     "end": 291.823,
+     "cap": "**Compass:** Body temperature rises by day (less sweat), and dry dung saves water! **Long eyelashes**, **closable nostrils**, **wide padded feet**, and long legs beat blowing sand and hot ground!",
+     "who": "compass"
+    },
+    {
+     "id": "fox",
+     "start": 292.123,
+     "end": 304.261,
+     "cap": "**Maya:** The Sahara's **fennec fox** combines all three types: huge ears radiate heat, **furry soles** shield against hot sand, it is **nocturnal** — active at night, resting by day — and gets water from food!",
+     "who": "maya"
+    },
+    {
+     "id": "krat",
+     "start": 304.561,
+     "end": 316.465,
+     "cap": "**Mr Lim:** North America's **kangaroo rat** may never drink! It gets water from **seeds** and breaking down food, makes **very concentrated urine**, and seals itself in a cool **burrow** by day!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "beetle",
+     "start": 316.765,
+     "end": 325.853,
+     "cap": "**Atlas:** And in the **Namib Desert**, the **fog-basking beetle** catches sea-fog droplets on its bumpy back and tilts to drink — inspiring human fog-harvesting engineers!",
+     "who": "atlas"
+    }
+   ]
+  },
+  {
+   "id": "polar",
+   "title": "Surviving the cold",
+   "short": "Polar & tundra",
+   "card": true,
+   "start": 326.753,
+   "end": 448.183,
+   "lines": [
+    {
+     "id": "poles",
+     "start": 328.553,
+     "end": 343.423,
+     "cap": "**Atlas:** The **Arctic** is a frozen ocean with winters below **−30 °C**; **Antarctica** is an icy continent where Vostok Station hit **−89.2 °C** in **1983**. Polar bears live north, penguins south!",
+     "who": "atlas"
+    },
+    {
+     "id": "bearskin",
+     "start": 343.723,
+     "end": 358.571,
+     "cap": "**Maya:** A **polar bear** has **black skin** and **translucent** hollow guard hairs scattering light like snow! Not fibre-optic cables: **dense underfur** trapping air and **10 cm blubber** provide **insulation**!",
+     "who": "maya"
+    },
+    {
+     "id": "bearbody",
+     "start": 358.871,
+     "end": 376.257,
+     "cap": "**Mr Lim:** **Insulation** slows heat loss. **Small ears & short tail** shrink surface area; **30 cm paws** grip thin ice. Shrinking Arctic sea ice since **1979** forces bears into longer fasts!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "arcticfox",
+     "start": 376.557,
+     "end": 389.827,
+     "cap": "**Compass:** The **Arctic fox** turns white in winter and brown-grey in summer, wrapping its bushy tail over its face! **Seals** have thick **blubber** and cut blood flow to skin in icy water!",
+     "who": "compass"
+    },
+    {
+     "id": "huddle",
+     "start": 390.127,
+     "end": 407.663,
+     "cap": "**Monsoon:** Male **emperor penguins** guard one egg for **two winter months** without eating! By **huddling** and rotating turns, the centre tops **20 °C**: **−24 °C** to **21 °C** is **45 °C** warmer!",
+     "who": "monsoon"
+    },
+    {
+     "id": "counter",
+     "start": 407.963,
+     "end": 419.376,
+     "cap": "**Mr Lim:** Dense feathers and fat insulate, and **counter-current heat exchange** lets warm blood flowing to cold feet warm the cold blood returning, keeping heat inside the core!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "tundra",
+     "start": 419.676,
+     "end": 431.964,
+     "cap": "**Maya:** Tundra plants like **Arctic willow** and **Arctic poppy** hug the ground out of the wind, flower in a **50 to 60 day** summer, and grow **shallow roots** above **permafrost** — ground frozen for at least two years straight!",
+     "who": "maya"
+    },
+    {
+     "id": "krill",
+     "start": 432.264,
+     "end": 447.283,
+     "cap": "**Atlas:** Antarctic chains rest on **krill** (5–6 cm) eating **phytoplankton**: **phytoplankton → krill → Adélie penguin → leopard seal → orca**! Fewer krill harms penguins, seals, and whales!",
+     "who": "atlas"
+    }
+   ]
+  },
+  {
+   "id": "mountains",
+   "title": "Surviving high altitude",
+   "short": "High altitude",
+   "card": true,
+   "start": 448.183,
+   "end": 574.432,
+   "lines": [
+    {
+     "id": "everest",
+     "start": 449.983,
+     "end": 470.42,
+     "cap": "**Maya:** On **Everest (8,849 m)**, air is STILL **21% oxygen**! **Air pressure** drops — **65%** La Paz, **50%** at 5,500 m, **33%** Everest — so thin air gives less oxygen per breath (**hypoxia**)!",
+     "who": "maya"
+    },
+    {
+     "id": "temp",
+     "start": 470.72,
+     "end": 495.104,
+     "cap": "**Mr Lim:** Temp drops **6.5 °C / 1,000 m** (**Climb a kilometre, lose six and a half**)! **30 °C** → **4,000 m**: **30 − 26 = 4 °C**. **25 °C** → **6,000 m**: **25 − 39 = −14 °C**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "yak",
+     "start": 495.404,
+     "end": 509.719,
+     "cap": "**Compass:** Above **4,000 m** on the Tibetan Plateau, the **yak** beats cold with **shaggy hair**, a **woolly undercoat**, and few sweat glands — and beats thin air with **large lungs and heart**, plus **broad hooves** for steep rock!",
+     "who": "compass"
+    },
+    {
+     "id": "leopard",
+     "start": 510.019,
+     "end": 520.451,
+     "cap": "**Atlas:** The **snow leopard** blends with pale rock, balances and warms its face with a long thick tail, walks on furry snowshoe paws, and warms icy air inside a **large nasal cavity**!",
+     "who": "atlas"
+    },
+    {
+     "id": "cushion",
+     "start": 520.751,
+     "end": 535.108,
+     "cap": "**Maya:** Alpine **cushion plants** (moss campion) form low domes so wind glides over and warm air stays inside, anchored in **scree** by a tap root! **Edelweiss** uses hairy leaves against **UV**!",
+     "who": "maya"
+    },
+    {
+     "id": "sick",
+     "start": 535.408,
+     "end": 552.347,
+     "cap": "**Monsoon:** Above **2,500 m**, fast climbs cause **altitude sickness** (headache, nausea, dizziness — cure: **go down**)! Over weeks, climbers **acclimatise** with extra red blood cells: **Climb high, sleep low**!",
+     "who": "monsoon"
+    },
+    {
+     "id": "people",
+     "start": 552.647,
+     "end": 573.532,
+     "cap": "**Mr Lim:** **Acclimatisation** is temporary! True **inherited** adaptations: **Tibetans & Sherpa** carry the **EPAS1** gene (strong breathing, not thick blood); **Andean** peoples have more **haemoglobin** and large chests!",
+     "who": "mr_lim"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 574.432,
+   "end": 661.664,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 576.232,
+     "end": 581.821,
+     "cap": "**Mr Lim:** Before the quiz — five memory hooks and six classic Adaptations exam traps!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "hooks",
+     "start": 582.121,
+     "end": 592.873,
+     "cap": "**Maya:** **Has, Does, Inside** for the three types! **Get it, Store it, Save it** for deserts! Hump = **lunchbox, not water bottle**! **Climb a kilometre, lose six and a half**! And **Climb high, sleep low**!",
+     "who": "maya"
+    },
+    {
+     "id": "t1",
+     "start": 593.173,
+     "end": 605.141,
+     "cap": "**Compass:** Trap 1: naming a feature alone or writing vague 'to keep warm'! Always link **feature → how it works** (traps air, shrinks surface area) **→ challenge → survival**!",
+     "who": "compass"
+    },
+    {
+     "id": "t2",
+     "start": 605.441,
+     "end": 614.017,
+     "cap": "**Maya:** Trap 2: claiming a camel's hump stores water or cacti have no leaves! The hump stores **fat**, and cactus spines really ARE **modified leaves**!",
+     "who": "maya"
+    },
+    {
+     "id": "t3",
+     "start": 614.317,
+     "end": 622.915,
+     "cap": "**Mr Lim:** Trap 3: confusing **behavioural** and **physiological**! Ask yourself: is it an action (**does**), or a body process (**inside**)?",
+     "who": "mr_lim"
+    },
+    {
+     "id": "t4",
+     "start": 623.215,
+     "end": 632.857,
+     "cap": "**Atlas:** Trap 4: writing 'the animal adapted itself'! Adaptations are **inherited** over generations by **natural selection** — an individual only **acclimatises**!",
+     "who": "atlas"
+    },
+    {
+     "id": "t5",
+     "start": 633.157,
+     "end": 645.189,
+     "cap": "**Monsoon:** Trap 5: putting penguins in the Arctic or polar bears in Antarctica, or saying all deserts are hot! Deserts mean **low rainfall** — like the cold **Gobi** and icy **Antarctica**!",
+     "who": "monsoon"
+    },
+    {
+     "id": "t6",
+     "start": 645.489,
+     "end": 660.764,
+     "cap": "**Compass:** Trap 6: saying Everest has a lower **percentage** of oxygen — it's still **21%**, just lower **pressure** — or dropping the **minus sign** in **25 − 39 = −14 °C**!",
+     "who": "compass"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 661.664,
+   "end": 792.543,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 663.464,
+     "end": 668.904,
+     "cap": "**Maya:** Five quick-fire questions! Say each answer out loud before the timer ring finishes.",
+     "who": "maya"
+    },
+    {
+     "id": "q1",
+     "start": 669.204,
+     "end": 676.692,
+     "cap": "**Compass:** Question 1: Name the **three types** of adaptation, and classify a cactus opening its **stomata** only at night!",
+     "who": "compass"
+    },
+    {
+     "id": "a1",
+     "start": 680.992,
+     "end": 688.693,
+     "cap": "**Maya:** **Structural** (has), **behavioural** (does), and **physiological** (inside) — and night-opening pores are **physiological**!",
+     "who": "maya"
+    },
+    {
+     "id": "q2",
+     "start": 688.993,
+     "end": 693.921,
+     "cap": "**Monsoon:** Question 2: What are **cactus spines** really, and what does a **camel's hump** store?",
+     "who": "monsoon"
+    },
+    {
+     "id": "a2",
+     "start": 698.221,
+     "end": 704.109,
+     "cap": "**Maya:** Spines are **modified leaves** that cut water loss, and the hump stores **fat** for energy — NOT water!",
+     "who": "maya"
+    },
+    {
+     "id": "q3",
+     "start": 704.409,
+     "end": 710.404,
+     "cap": "**Atlas:** Question 3: Why does a **polar bear** look white over **black skin**, and why can't it hunt **emperor penguins**?",
+     "who": "atlas"
+    },
+    {
+     "id": "a3",
+     "start": 714.704,
+     "end": 721.659,
+     "cap": "**Atlas:** **Translucent** hollow guard hairs scatter light like snow; polar bears live in the **Arctic**, emperor penguins in **Antarctica**!",
+     "who": "atlas"
+    },
+    {
+     "id": "q4",
+     "start": 721.959,
+     "end": 734.012,
+     "cap": "**Mr Lim:** Question 4: Sea level is **25 °C**. Using **6.5 °C per 1,000 m**, what temperature do you expect at **6,000 m**?",
+     "who": "mr_lim"
+    },
+    {
+     "id": "a4",
+     "start": 738.312,
+     "end": 752.029,
+     "cap": "**Compass:** **−14 °C**! Six times 6.5 is **39 °C**, and **25 − 39 = −14 °C** — keep that minus sign!",
+     "who": "compass"
+    },
+    {
+     "id": "q5",
+     "start": 752.329,
+     "end": 759.839,
+     "cap": "**Maya:** Question 5: Give the **four-step exam chain** for explaining an adaptation, and the cure for severe **altitude sickness**!",
+     "who": "maya"
+    },
+    {
+     "id": "a5",
+     "start": 764.139,
+     "end": 771.84,
+     "cap": "**Mr Lim:** **Feature → how it works → challenge → survival** — and the cure for severe altitude sickness is to **go down**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "outro",
+     "start": 772.14,
+     "end": 776.641,
+     "cap": "**Mr Lim:** Brilliant work! Now head to **Practise** for the Quick check and skill drills.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "sting1",
+     "start": 776.941,
+     "end": 784.109,
+     "cap": "**Maya:** Here, Monsoon — a **camel-hump lunchbox** labelled **FAT ONLY**, plus a globe pinning polar bears strictly to the North Pole!",
+     "who": "maya"
+    },
+    {
+     "id": "sting2",
+     "start": 784.409,
+     "end": 791.343,
+     "cap": "**Monsoon:** Deal! No water inside the hump — and I promise never to pack polar bears and penguins in the same suitcase again!",
+     "who": "monsoon"
+    }
+   ]
+  }
+ ],
+ "total": 792.543
+}

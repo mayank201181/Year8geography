@@ -1,0 +1,584 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "How and Why Do Populations Change?",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 71.529,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.152,
+     "cap": "Room G3, East Coast International School, Singapore. Year 8 is tackling a four-tap population mystery.",
+     "who": "narr"
+    },
+    {
+     "id": "paradox",
+     "start": 8.452,
+     "end": 18.031,
+     "cap": "**Maya:** Wait! A woman in **Niger** has about **6 children** on average. In **Singapore**, it's **0.97** — fewer than one! Yet **both** populations have grown!",
+     "who": "maya"
+    },
+    {
+     "id": "tub",
+     "start": 18.331,
+     "end": 25.776,
+     "cap": "**Monsoon:** Easy! I brought a bathtub — if Singapore's birth tap drips slowly, I'll rain into the tub until it overflows!",
+     "who": "monsoon"
+    },
+    {
+     "id": "panic",
+     "start": 26.076,
+     "end": 34.161,
+     "cap": "**Compass:** STOP FLOODING ROOM G3! And stop using **births minus deaths** alone — you completely forgot the **migration** taps!",
+     "who": "compass"
+    },
+    {
+     "id": "japan",
+     "start": 34.461,
+     "end": 42.483,
+     "cap": "**Atlas:** Wait until you hear this too: **Japan** has world-class hospitals and lives to **84**, yet its **death rate** is higher than **Niger's**!",
+     "who": "atlas"
+    },
+    {
+     "id": "bide",
+     "start": 42.783,
+     "end": 56.457,
+     "cap": "**Mr Lim:** Populations change in four ways: **(births − deaths) + (immigrants − emigrants)**. Remember **BIDE**: Births and Immigrants fill the tub; Deaths and Emigrants drain it.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "roadmap",
+     "start": 56.757,
+     "end": 64.267,
+     "cap": "**Maya:** Today: **birth rates**, **death rates**, the five-stage **Demographic Transition Model**, **migration**, and **weighing factors** with evidence.",
+     "who": "maya"
+    },
+    {
+     "id": "title",
+     "start": 64.567,
+     "end": 69.729,
+     "cap": "**FIELD TRIP PANIC** — Episode 5: How and Why Do Populations Change?",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "births",
+   "title": "Why birth rates rise and fall",
+   "short": "Birth rates",
+   "card": true,
+   "start": 71.529,
+   "end": 194.603,
+   "lines": [
+    {
+     "id": "defs",
+     "start": 73.329,
+     "end": 86.62,
+     "cap": "**Mr Lim:** **Birth rate** is live births per **1,000 people** per year. **Total fertility rate (TFR)** is average children per woman — **2.1** is **replacement level**, replacing both parents.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "chart",
+     "start": 86.92,
+     "end": 100.573,
+     "cap": "**Maya:** **2023** TFRs: **Niger ≈ 6.0**, **Bangladesh ≈ 2.0**, **UK ≈ 1.4**, **Japan ≈ 1.2**, **Singapore residents 0.97**, **South Korea ≈ 0.72**. Only Niger beats **2.1**!",
+     "who": "maya"
+    },
+    {
+     "id": "asset",
+     "start": 100.873,
+     "end": 113.801,
+     "cap": "**Atlas:** Biology is identical — **economics and society** differ! Where children farm, act as old-age **pensions**, and **infant mortality** is high — plus early marriage and scarce contraception — large families make sense.",
+     "who": "atlas"
+    },
+    {
+     "id": "down",
+     "start": 114.101,
+     "end": 125.685,
+     "cap": "**Maya:** Birth rates fall with **Girls, Pills, Bills, Cities**: **women's education** (often strongest!), cheap **contraception**, high **costs** (housing, tuition), and **urbanisation** — city children cost money.",
+     "who": "maya"
+    },
+    {
+     "id": "rni",
+     "start": 125.985,
+     "end": 138.316,
+     "cap": "**Compass:** Rate of natural increase! Birth rate **45** minus death rate **9** = **36 per 1,000**. Divide by **10** for a percentage: **3.6% per year**!",
+     "who": "compass"
+    },
+    {
+     "id": "gap",
+     "start": 138.616,
+     "end": 153.72,
+     "cap": "**Maya:** Chart check: Singapore (**0.97**) sits **2.1 − 0.97 = 1.13** below replacement. And Niger (**6.0**) ÷ South Korea (**0.72**) is **8.3 times** larger!",
+     "who": "maya"
+    },
+    {
+     "id": "bang",
+     "start": 154.02,
+     "end": 164.452,
+     "cap": "**Atlas:** **Bangladesh** dropped from **6–7** children in the early **1970s** to **~2.0** today via girls' schooling, village health workers with contraception, and fewer child deaths.",
+     "who": "atlas"
+    },
+    {
+     "id": "policy",
+     "start": 164.752,
+     "end": 182.757,
+     "cap": "**Mr Lim:** Policies: **anti-natalist** (**China's One-Child Policy, 1980–2015**) versus **pro-natalist** (Singapore's **Baby Bonus** since **2001**, paid leave, HDB priority) — yet high costs keep Singapore at **0.97**.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "lag",
+     "start": 183.057,
+     "end": 193.703,
+     "cap": "**Monsoon:** And watch the **time lag**! When fewer babies die, families still have many children for a generation until they trust survival — triggering a population boom!",
+     "who": "monsoon"
+    }
+   ]
+  },
+  {
+   "id": "deaths",
+   "title": "Why death rates rise and fall",
+   "short": "Death rates",
+   "card": true,
+   "start": 194.603,
+   "end": 307.627,
+   "lines": [
+    {
+     "id": "paradox",
+     "start": 196.403,
+     "end": 208.264,
+     "cap": "**Maya:** Riddle solved! **Japan** lives to **~84**, yet its crude death rate (**~13 per 1,000**) beats **under 10 in Niger**! Why? Japan is **old**, while the median age in **Niger** is **~15**!",
+     "who": "maya"
+    },
+    {
+     "id": "defs",
+     "start": 208.564,
+     "end": 226.42,
+     "cap": "**Mr Lim:** **Death rate**: deaths per **1,000** per year. **Life expectancy**: average years a newborn may live — **~46** (1950) to **~73** (2023) globally. **Infant mortality**: deaths under age one per **1,000 live births**.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "chain",
+     "start": 226.72,
+     "end": 237.131,
+     "cap": "**Atlas:** Use **cause → process → effect**: **clean water and sewers** stop **cholera** and **typhoid** → fewer children die of diarrhoea → **lower infant mortality** → **higher life expectancy**!",
+     "who": "atlas"
+    },
+    {
+     "id": "vacc",
+     "start": 237.431,
+     "end": 249.249,
+     "cap": "**Maya:** Healthcare lowers deaths too: **vaccines** fight measles, polio, and tetanus — **smallpox** was eradicated in **1980**! Add clinics, **antibiotics**, reliable **food**, housing, and hygiene.",
+     "who": "maya"
+    },
+    {
+     "id": "up",
+     "start": 249.549,
+     "end": 266.317,
+     "cap": "**Monsoon:** What raises deaths? **Conflict**, **pandemics** — **~15 million** WHO excess COVID-19 deaths (**2020–2021**), plus the **1300s Black Death** — **famine**, **disasters**, **lifestyle diseases**, and **ageing**!",
+     "who": "monsoon"
+    },
+    {
+     "id": "sg",
+     "start": 266.617,
+     "end": 281.956,
+     "cap": "**Mr Lim:** **Singapore** moved from crowded **1950s** kampongs to **HDB housing**, piped water, sewers, and free childhood vaccines — cutting infant mortality to **~2 per 1,000** and raising life expectancy to **~83**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "calc",
+     "start": 282.256,
+     "end": 295.397,
+     "cap": "**Compass:** Rate to deaths! Population **5,000,000**, death rate **8 per 1,000**: **5,000,000 ÷ 1,000 = 5,000** lots, times **8** = **40,000 deaths per year**!",
+     "who": "compass"
+    },
+    {
+     "id": "boom",
+     "start": 295.697,
+     "end": 306.727,
+     "cap": "**Atlas:** Globally, **death rates fell first** while birth rates lagged high. That gap drove world population from **~2.5 billion** in **1950** to **8 billion** in **2022**!",
+     "who": "atlas"
+    }
+   ]
+  },
+  {
+   "id": "dtm",
+   "title": "The natural-increase gap & DTM",
+   "short": "DTM Stages 1–5",
+   "card": true,
+   "start": 307.627,
+   "end": 392.084,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 309.427,
+     "end": 320.904,
+     "cap": "**Mr Lim:** Plot birth and death rates together and you get the five-stage **Demographic Transition Model (DTM)** — first described by Warren Thompson in **1929**.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "s1",
+     "start": 321.204,
+     "end": 331.209,
+     "cap": "**Atlas:** **Stage 1 (High stationary)**: birth and death rates are both **high and fluctuating**, keeping total population **low and stable**. No whole countries sit here today.",
+     "who": "atlas"
+    },
+    {
+     "id": "s2",
+     "start": 331.509,
+     "end": 343.797,
+     "cap": "**Maya:** **Stage 2 (Early expanding)**: clean water, vaccines, and food make the **death rate plunge**, while **birth rate stays high**. That wide shaded **natural-increase gap** sparks rapid growth — like **Niger**!",
+     "who": "maya"
+    },
+    {
+     "id": "s3",
+     "start": 344.097,
+     "end": 355.447,
+     "cap": "**Atlas:** **Stage 3 (Late expanding)**: Girls, Pills, Bills, Cities push the **birth rate down rapidly** while deaths stay low. Population still climbs, just slower — like **India** and **Bangladesh**.",
+     "who": "atlas"
+    },
+    {
+     "id": "s4",
+     "start": 355.747,
+     "end": 365.197,
+     "cap": "**Compass:** **Stage 4 (Low stationary)**: both rates sit **low**, so population levels off **high and stable** — think the **UK** and the **USA**.",
+     "who": "compass"
+    },
+    {
+     "id": "s5",
+     "start": 365.497,
+     "end": 378.98,
+     "cap": "**Mr Lim:** **Stage 5 (Declining)**: very low births dip **below** a slightly rising ageing death rate. That **natural decrease** means population slowly falls — like **Japan**, shrinking since **~2010**.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "limits",
+     "start": 379.28,
+     "end": 391.184,
+     "cap": "**Maya:** Mind the DTM's limits! Based on Europe, speeds differ — **UK ~200 years** versus **South Korea** in decades — and crucially, it **ignores migration**! Enter our next tap!",
+     "who": "maya"
+    }
+   ]
+  },
+  {
+   "id": "migration",
+   "title": "Migration: push, pull & journeys",
+   "short": "Migration",
+   "card": true,
+   "start": 392.084,
+   "end": 524.565,
+   "lines": [
+    {
+     "id": "defs",
+     "start": 393.884,
+     "end": 411.719,
+     "cap": "**Mr Lim:** **Migration** is moving to live elsewhere, usually for a year or more. **Immigrants** (**I** = in) move in; **emigrants** (**E** = exit) move out. **Net migration = immigrants − emigrants** — **internal** (one country) or **international** (across borders).",
+     "who": "mr_lim"
+    },
+    {
+     "id": "eq",
+     "start": 412.019,
+     "end": 429.661,
+     "cap": "**Compass:** Test the full equation! **1,200 − 900 = +300** natural increase; **700 − 1,000 = −300** net migration. Total: **+300 + (−300) = 0**! More births than deaths does NOT guarantee growth!",
+     "who": "compass"
+    },
+    {
+     "id": "pushpull",
+     "start": 429.961,
+     "end": 440.329,
+     "cap": "**Atlas:** Every move mixes **push factors** driving people from their **origin**, **pull factors** attracting them to a **destination**, and **obstacles** — **cost, distance, borders and visas, and language**.",
+     "who": "atlas"
+    },
+    {
+     "id": "seep",
+     "start": 440.629,
+     "end": 451.659,
+     "cap": "**Maya:** Group push and pull with **SEEP**: **S**ocial (schools, hospitals, family), **E**conomic (jobs, wages), **E**nvironmental (drought, floods), and **P**olitical (war, persecution, freedom).",
+     "who": "maya"
+    },
+    {
+     "id": "arjun",
+     "start": 451.959,
+     "end": 466.252,
+     "cap": "**Maya:** **Arjun's family**: failed monsoon rains killed crops in rural India (**push**, environmental/economic) → construction job in **Mumbai** (**pull factor**, economic). Same country, so **internal rural-to-urban**!",
+     "who": "maya"
+    },
+    {
+     "id": "vol",
+     "start": 466.552,
+     "end": 484.024,
+     "cap": "**Mr Lim:** **Voluntary economic migrants** move for work: **Singapore's** non-residents were **~30%** in **2024** (Employment Pass, S Pass, Work Permit); **China** had nearly **300 million** rural migrant workers (**2023**)!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "forced",
+     "start": 484.324,
+     "end": 498.191,
+     "cap": "**Atlas:** **Forced migrants** flee to survive: a **refugee** crossed a border escaping war or persecution (**1951 UN Convention**); an **asylum seeker** awaits a decision; an **IDP** stays inside their own country.",
+     "who": "atlas"
+    },
+    {
+     "id": "cases",
+     "start": 498.491,
+     "end": 511.248,
+     "cap": "**Maya:** Examples: nearly **1 million Rohingya** in **Bangladesh** (fled Myanmar **2017**); **Syria's 2011** war (**Turkey** hosts most); and **Ukraine's 2022** invasion into Europe.",
+     "who": "maya"
+    },
+    {
+     "id": "myth",
+     "start": 511.548,
+     "end": 523.665,
+     "cap": "**Compass:** **UNHCR** counted over **100 million** forcibly displaced by **2023** — and **most** stay in their own or a **neighbouring** country, NOT far-off rich nations!",
+     "who": "compass"
+    }
+   ]
+  },
+  {
+   "id": "weighing",
+   "title": "Weighing up the factors",
+   "short": "Weighing factors",
+   "card": true,
+   "start": 524.565,
+   "end": 637.227,
+   "lines": [
+    {
+     "id": "tub",
+     "start": 526.365,
+     "end": 542.451,
+     "cap": "**Mr Lim:** Compare both tubs! **Singapore** (TFR **0.97**) grows via a big **immigrants** tap to **~6.0 million** (**2024**). **Niger** (TFR **~6**) grows fast via **births**. Significance depends on place!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "criteria",
+     "start": 542.751,
+     "end": 553.588,
+     "cap": "**Maya:** Five criteria: **size** (figures!), **speed**, **duration** (shock vs trend), **root cause** — women's education lowers both births and infant deaths — and **place and time**.",
+     "who": "maya"
+    },
+    {
+     "id": "countrya",
+     "start": 553.888,
+     "end": 572.597,
+     "cap": "**Compass:** **Country A** (like Niger): birth rate **45**, death rate **8**, net migration **−1** per 1,000. Natural increase **+37**; total **+36** (**3.6%/yr**). **+37** crushes **−1**!",
+     "who": "compass"
+    },
+    {
+     "id": "world",
+     "start": 572.897,
+     "end": 585.847,
+     "cap": "**Atlas:** Elsewhere: **UK** growth is mostly **net migration**; **Japan** (TFR **~1.2**) has shrunk since **~2010**; **Bangladesh's** girls' schooling and family planning cut TFR from 6–7 to **~2**!",
+     "who": "atlas"
+    },
+    {
+     "id": "peel1",
+     "start": 586.147,
+     "end": 596.045,
+     "cap": "**Mr Lim:** For a 6-mark **'To what extent'** essay on Singapore's migration, write both sides with **PEEL**: **P**oint, **E**vidence, **E**xplain, **L**ink.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "peel2",
+     "start": 596.345,
+     "end": 611.833,
+     "cap": "**Maya:** **Agree PEEL**: Migration drives growth size. Evidence: **2023** TFR **0.97** (below **2.1**) and **~30%** non-residents (**2024**). Explain: with so few births, migrants add most growth.",
+     "who": "maya"
+    },
+    {
+     "id": "peel3",
+     "start": 612.133,
+     "end": 624.336,
+     "cap": "**Atlas:** **Counter PEEL**: Births, deaths, and policy still matter! Most citizens are born locally, ageing raises deaths, low fertility **creates** the need for migrants, and **government policy** controls work passes.",
+     "who": "atlas"
+    },
+    {
+     "id": "concl",
+     "start": 624.636,
+     "end": 636.327,
+     "cap": "**Maya:** Conclude with a clear **judgement** plus what it **depends on**: 'I largely agree — migration leads today, linked to low fertility and work-pass policy.' NEVER write **'all factors are equally important'**!",
+     "who": "maya"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 637.227,
+   "end": 718.208,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 639.027,
+     "end": 644.019,
+     "cap": "**Mr Lim:** Before the quiz — four memory hooks and six classic exam traps to dodge.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "hooks",
+     "start": 644.319,
+     "end": 656.308,
+     "cap": "**Maya:** **BIDE** (Births + Immigrants − Deaths − Emigrants)! **Girls, Pills, Bills, Cities**! **SEEP** for push and pull! And **PEEL** plus a supported judgement!",
+     "who": "maya"
+    },
+    {
+     "id": "t1",
+     "start": 656.608,
+     "end": 665.483,
+     "cap": "**Compass:** Trap 1: using **births − deaths** and forgetting migration, or flipping the sign! Always **immigrants in minus emigrants out**!",
+     "who": "compass"
+    },
+    {
+     "id": "t2",
+     "start": 665.783,
+     "end": 671.713,
+     "cap": "**Maya:** Trap 2: birth and death rates are **out of 1,000**! Always **divide by 10** for a percentage!",
+     "who": "maya"
+    },
+    {
+     "id": "t3",
+     "start": 672.013,
+     "end": 681.336,
+     "cap": "**Atlas:** Trap 3: confusing **TFR** (children per woman) with **birth rate** (per 1,000) — and remember replacement level is **2.1**, not 2.0!",
+     "who": "atlas"
+    },
+    {
+     "id": "t4",
+     "start": 681.636,
+     "end": 692.537,
+     "cap": "**Monsoon:** Trap 4: assuming top hospitals guarantee a low death rate! Check **age structure** — ageing **Japan** (~13) beats young **Niger** (<10)!",
+     "who": "monsoon"
+    },
+    {
+     "id": "t5",
+     "start": 692.837,
+     "end": 705.296,
+     "cap": "**Compass:** Trap 5: calling any migrant a **refugee**! Only people forced across a border by war or persecution are refugees — NOT economic migrants or IDPs!",
+     "who": "compass"
+    },
+    {
+     "id": "t6",
+     "start": 705.596,
+     "end": 717.308,
+     "cap": "**Mr Lim:** Trap 6: writing 'all factors are equally important', or quoting stats without **'about'** and a **year** — like Singapore's **about 0.97 in 2023**!",
+     "who": "mr_lim"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 718.208,
+   "end": 847.06,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 720.008,
+     "end": 725.448,
+     "cap": "**Maya:** Five quick-fire questions! Say each answer out loud before the timer ring finishes.",
+     "who": "maya"
+    },
+    {
+     "id": "q1",
+     "start": 725.748,
+     "end": 734.217,
+     "cap": "**Compass:** Question 1: Birth rate **45**, death rate **9** per 1,000. What is the **rate of natural increase** as a percentage?",
+     "who": "compass"
+    },
+    {
+     "id": "a1",
+     "start": 738.517,
+     "end": 748.309,
+     "cap": "**Maya:** **3.6% per year**! Subtract (**45 − 9 = 36 per 1,000**), then **divide by 10** → **3.6%**!",
+     "who": "maya"
+    },
+    {
+     "id": "q2",
+     "start": 748.609,
+     "end": 759.02,
+     "cap": "**Mr Lim:** Question 2: **1,200 births**, **900 deaths**, **700 immigrants**, **1,000 emigrants**. What is the **total population change**?",
+     "who": "mr_lim"
+    },
+    {
+     "id": "a2",
+     "start": 763.32,
+     "end": 769.976,
+     "cap": "**Compass:** **Zero!** Natural increase **+300** plus net migration **−300** equals **0**!",
+     "who": "compass"
+    },
+    {
+     "id": "q3",
+     "start": 770.276,
+     "end": 776.74,
+     "cap": "**Atlas:** Question 3: Why is **Japan's** crude death rate higher than **Niger's**, and which **DTM stage** is Japan in?",
+     "who": "atlas"
+    },
+    {
+     "id": "a3",
+     "start": 781.04,
+     "end": 787.163,
+     "cap": "**Atlas:** Japan has an **ageing** population, putting it in **Stage 5 (declining)** — deaths outnumber births!",
+     "who": "atlas"
+    },
+    {
+     "id": "q4",
+     "start": 787.463,
+     "end": 795.697,
+     "cap": "**Maya:** Question 4: Name the three forced-migrant terms — fled across a border, awaiting a decision, and displaced **inside** their own country!",
+     "who": "maya"
+    },
+    {
+     "id": "a4",
+     "start": 799.997,
+     "end": 805.501,
+     "cap": "**Mr Lim:** **Refugee**, **asylum seeker**, and **internally displaced person (IDP)**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "q5",
+     "start": 805.801,
+     "end": 815.145,
+     "cap": "**Monsoon:** Question 5: With TFR **0.97**, which tap grows **Singapore** most — and what phrase must your **PEEL** conclusion NEVER use?",
+     "who": "monsoon"
+    },
+    {
+     "id": "a5",
+     "start": 819.445,
+     "end": 827.381,
+     "cap": "**Maya:** **Net migration** (~30% non-residents in 2024) — and NEVER write **'all factors are equally important'**!",
+     "who": "maya"
+    },
+    {
+     "id": "outro",
+     "start": 827.681,
+     "end": 832.183,
+     "cap": "**Mr Lim:** Brilliant work! Now head to **Practise** for the Quick check and skill drills.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "sting1",
+     "start": 832.483,
+     "end": 840.163,
+     "cap": "**Maya:** Before you leave, Monsoon — four labelled rubber bath plugs: **B, I, D, E**. Keep them on the **diagram**, NOT the classroom sink!",
+     "who": "maya"
+    },
+    {
+     "id": "sting2",
+     "start": 840.463,
+     "end": 845.86,
+     "cap": "**Monsoon:** Deal! I'll keep my clouds completely dry indoors — well, until we hit **Extreme Weather**!",
+     "who": "monsoon"
+    }
+   ]
+  }
+ ],
+ "total": 847.06
+}

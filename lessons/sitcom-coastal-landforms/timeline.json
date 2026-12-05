@@ -1,0 +1,577 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Coastal Processes & Landforms",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 54.867,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.533,
+     "cap": "Room G3, East Coast International School, Singapore. Five minutes before East Coast Park fieldwork.",
+     "who": "narr"
+    },
+    {
+     "id": "splash",
+     "start": 7.833,
+     "end": 14.959,
+     "cap": "**Monsoon:** Behold! One desk fan plus a bucket of seawater — maximum wave chaos right here in Room G3!",
+     "who": "monsoon"
+    },
+    {
+     "id": "panic",
+     "start": 15.259,
+     "end": 22.875,
+     "cap": "**Compass:** STOP SPLASHING! Worse — your beach sketch draws the **backwash** going sideways and forgets the **prevailing-wind arrow**!",
+     "who": "compass"
+    },
+    {
+     "id": "atlas",
+     "start": 23.175,
+     "end": 29.66,
+     "cap": "**Atlas:** Dry my globe! The coast is a battleground between land and sea — from **Swanage** and **Old Harry Rocks** to Singapore.",
+     "who": "atlas"
+    },
+    {
+     "id": "maya",
+     "start": 29.96,
+     "end": 38.024,
+     "cap": "**Maya:** Three linked processes shape every coast: **erosion** wearing rock away, **transportation** moving sediment, and **deposition** dropping it.",
+     "who": "maya"
+    },
+    {
+     "id": "lim",
+     "start": 38.324,
+     "end": 47.497,
+     "cap": "**Mr Lim:** Bucket down, Monsoon. Today: **headlands and bays**, **caves to stumps**, **longshore drift**, **spits and tombolos**, and **coastal defences**.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "title",
+     "start": 47.797,
+     "end": 53.067,
+     "cap": "**FIELD TRIP PANIC** — Episode 12: Coastal Processes & Landforms.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "headlands",
+   "title": "Headlands, bays & erosion",
+   "short": "Headlands & bays",
+   "card": true,
+   "start": 54.867,
+   "end": 170.9,
+   "lines": [
+    {
+     "id": "diff",
+     "start": 56.667,
+     "end": 68.229,
+     "cap": "**Atlas:** Along the coast near **Swanage** in Dorset, the same waves hit the whole coast — yet it juts out, curves in, and juts out again. That's **differential erosion**: different rocks eroding at different rates!",
+     "who": "atlas"
+    },
+    {
+     "id": "haas1",
+     "start": 68.529,
+     "end": 81.841,
+     "cap": "**Monsoon:** Waves erode in **four ways** — **HAAS**! **Hydraulic action** forces air and water into cracks until pressure breaks rock off; **abrasion** scrapes the cliff with sand and pebbles like sandpaper.",
+     "who": "monsoon"
+    },
+    {
+     "id": "haas2",
+     "start": 82.141,
+     "end": 91.464,
+     "cap": "**Maya:** **Attrition** is pebbles knocking into **each other**, getting smaller and rounder — not hitting the cliff! And **solution**, or corrosion, slowly dissolves chalk and limestone.",
+     "who": "maya"
+    },
+    {
+     "id": "rocks",
+     "start": 91.764,
+     "end": 103.199,
+     "cap": "**Mr Lim:** **Hard, resistant rocks** like chalk, limestone, and granite erode slowly into steep **headlands**. **Soft rocks** like clay and sand wear back quickly into curved **bays**.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "disc",
+     "start": 103.499,
+     "end": 118.261,
+     "cap": "**Compass:** On a **discordant coast**, rock bands meet the sea at **right angles**, making headlands and bays. On a **concordant coast**, bands run **parallel** — breaking through the hard front scoops out a rounded **cove**, like **Lulworth Cove**.",
+     "who": "compass"
+    },
+    {
+     "id": "swan",
+     "start": 118.561,
+     "end": 130.103,
+     "cap": "**Atlas:** At Swanage, rock bands run west to east: north to south you pass **Studland Bay** (soft sands), **Handfast Point** (chalk), **Swanage Bay** (soft Wealden clays), and **Durlston Head** (limestone).",
+     "who": "atlas"
+    },
+    {
+     "id": "refract",
+     "start": 130.403,
+     "end": 139.683,
+     "cap": "**Monsoon:** Once a headland sticks out, waves **refract** — bend — around it, focusing energy on the headland while sheltered bays collect sandy beaches.",
+     "who": "monsoon"
+    },
+    {
+     "id": "calc",
+     "start": 139.983,
+     "end": 155.535,
+     "cap": "**Maya:** Maths check: clay eroding at **0.8 m/yr** retreats **400 m** in 500 years; chalk at **0.05 m/yr** retreats just **25 m** — setting the bay **375 m** behind the headland!",
+     "who": "maya"
+    },
+    {
+     "id": "exam",
+     "start": 155.835,
+     "end": 170.0,
+     "cap": "**Mr Lim:** For 4 marks, explain **why**: discordant rock bands, soft rock eroded quickly by hydraulic action and abrasion into a bay, hard rock resisting as a headland, plus **Swanage Bay** and **Handfast Point**.",
+     "who": "mr_lim"
+    }
+   ]
+  },
+  {
+   "id": "caves",
+   "title": "Cliffs, caves, arches & stacks",
+   "short": "Caves to stumps",
+   "card": true,
+   "start": 170.9,
+   "end": 260.095,
+   "lines": [
+    {
+     "id": "notch",
+     "start": 172.7,
+     "end": 182.492,
+     "cap": "**Mr Lim:** Waves hit a cliff's foot between high and low tide. Hydraulic action and abrasion carve a **wave-cut notch**, leaving a heavy **overhang** above.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "weath",
+     "start": 182.792,
+     "end": 193.501,
+     "cap": "**Maya:** Above, **weathering** breaks rock down **in place** — like **freeze–thaw**, where freezing water expands by **9%** and prises cracks open. **Erosion** wears rock away and **removes** it!",
+     "who": "maya"
+    },
+    {
+     "id": "plat",
+     "start": 193.801,
+     "end": 204.447,
+     "cap": "**Monsoon:** The overhang **collapses**, waves wash the rubble away, and the cliff **retreats** inland — leaving a gently sloping rocky **wave-cut platform** exposed at low tide.",
+     "who": "monsoon"
+    },
+    {
+     "id": "age",
+     "start": 204.747,
+     "end": 217.077,
+     "cap": "**Maya:** If a platform is **200 m** wide and the cliff retreated at **0.4 m per year**, time equals **200 ÷ 0.4 = 500 years** — a rough estimate.",
+     "who": "maya"
+    },
+    {
+     "id": "seq1",
+     "start": 217.377,
+     "end": 227.553,
+     "cap": "**Atlas:** On a headland, hydraulic action widens a **crack** into a **cave**, then abrasion and hydraulic action erode right through to form an **arch** — like limestone **Durdle Door** in Dorset!",
+     "who": "atlas"
+    },
+    {
+     "id": "seq2",
+     "start": 227.853,
+     "end": 238.776,
+     "cap": "**Maya:** Waves undercut the arch's base while **weathering** weakens the **roof from above** until it collapses! That leaves an isolated pillar called a **stack**, like chalk **Old Harry** at Handfast Point.",
+     "who": "maya"
+    },
+    {
+     "id": "stump",
+     "start": 239.076,
+     "end": 250.639,
+     "cap": "**Atlas:** Undercut that stack and it collapses into a low **stump** covered at high tide — like **Old Harry's Wife** in **1896**! Famous stacks also include the **Needles** and Australia's **Twelve Apostles**.",
+     "who": "atlas"
+    },
+    {
+     "id": "mnem",
+     "start": 250.939,
+     "end": 259.195,
+     "cap": "**Compass:** Remember the phrase **Can Cats Always Stay Seated?**: **Crack → Cave → Arch → Stack → Stump** — and name the **process** at every stage!",
+     "who": "compass"
+    }
+   ]
+  },
+  {
+   "id": "drift",
+   "title": "Transport & longshore drift",
+   "short": "Longshore drift",
+   "card": true,
+   "start": 260.095,
+   "end": 343.805,
+   "lines": [
+    {
+     "id": "trans",
+     "start": 261.895,
+     "end": 276.956,
+     "cap": "**Mr Lim:** Four transport processes — **Tractor, Skip, Swim, Sugar**: **traction** rolls boulders, **saltation** bounces pebbles, **suspension** carries fine silt, and **solution** carries dissolved minerals. Storm waves shift bigger loads!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "groyne",
+     "start": 277.256,
+     "end": 287.325,
+     "cap": "**Compass:** Wooden fences called **groynes** run down beaches into the sea, with sand piled high on one side and low on the other. Why does sand drift sideways?",
+     "who": "compass"
+    },
+    {
+     "id": "zigzag",
+     "start": 287.625,
+     "end": 297.588,
+     "cap": "**Maya:** The **prevailing wind** — the most common wind — pushes waves in at an **angle**. **Swash** washes sand up at that angle; **gravity** pulls **backwash** **straight back down** at right angles!",
+     "who": "maya"
+    },
+    {
+     "id": "dir",
+     "start": 297.888,
+     "end": 310.389,
+     "cap": "**Compass:** Repeat thousands of waves a day and sand **zig-zags** along the coast — **longshore drift**! **Swash follows the wind; backwash follows gravity**, so drift ALWAYS follows the **swash**!",
+     "who": "compass"
+    },
+    {
+     "id": "west",
+     "start": 310.689,
+     "end": 320.012,
+     "cap": "**Maya:** On a south-facing beach with a south-west wind, sand piles on the **west** side of each groyne — blocked arriving from the west, so drift moves **west to east**!",
+     "who": "maya"
+    },
+    {
+     "id": "pebble",
+     "start": 320.312,
+     "end": 332.173,
+     "cap": "**Mr Lim:** In fieldwork, Wei Ling's ten painted **tracer pebbles** move an average of **36 m** in **3 hours** — a rate of **36 ÷ 3 = 12 m per hour**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "hold",
+     "start": 332.473,
+     "end": 342.905,
+     "cap": "**Atlas:** Yorkshire's soft boulder-clay **Holderness coast** erodes roughly **1.5–2 m a year**. North-east waves drive longshore drift **southwards** to **Spurn Head** at the Humber estuary.",
+     "who": "atlas"
+    }
+   ]
+  },
+  {
+   "id": "deposition",
+   "title": "Beaches, spits, bars & tombolos",
+   "short": "Spits & bars",
+   "card": true,
+   "start": 343.805,
+   "end": 448.808,
+   "lines": [
+    {
+     "id": "energy",
+     "start": 345.605,
+     "end": 357.659,
+     "cap": "**Mr Lim:** **Deposition** happens when waves **lose energy** — in sheltered bays, calmer or deeper water at coast bends or estuaries, with constructive waves, or large sediment supply.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "waves",
+     "start": 357.959,
+     "end": 370.524,
+     "cap": "**Monsoon:** **Constructive waves** are low — **6 to 8 a minute** — with **strong swash** that **builds beaches**. **Destructive waves** are high — **10 to 14 a minute** — with **strong backwash** that **erodes** beaches and cliffs!",
+     "who": "monsoon"
+    },
+    {
+     "id": "beach",
+     "start": 370.824,
+     "end": 382.088,
+     "cap": "**Maya:** A **beach** stores sand and shingle between low tide and storm waves. **Sandy beaches** slope gently; **shingle beaches** are steeper because water drains fast through pebbles, weakening backwash.",
+     "who": "maya"
+    },
+    {
+     "id": "spit1",
+     "start": 382.388,
+     "end": 394.292,
+     "cap": "**Atlas:** Where the coast turns inland at a river mouth, longshore drift carries sediment straight into calmer, deeper water. Waves lose energy and deposit a **spit** — like **Spurn Head**, roughly **5 km** long!",
+     "who": "atlas"
+    },
+    {
+     "id": "spit2",
+     "start": 394.592,
+     "end": 408.48,
+     "cap": "**Compass:** Shifting winds curve the tip into a **hooked end**; sheltered mud behind grows a **salt marsh**; the **river current** stops it crossing the estuary — and a **December 2013** storm surge breached Spurn Head's neck!",
+     "who": "compass"
+    },
+    {
+     "id": "grow",
+     "start": 408.78,
+     "end": 425.825,
+     "cap": "**Maya:** Map maths: a spit grew from **1.2 km** (1900) to **1.8 km** (2020) — **0.6 km**, or **600 m**, in **120 years**: **600 ÷ 120 = 5 m per year**!",
+     "who": "maya"
+    },
+    {
+     "id": "bar",
+     "start": 426.125,
+     "end": 434.915,
+     "cap": "**Atlas:** When a spit grows right across a bay joining two headlands, it forms a **bar** trapping a **lagoon** — like **Slapton Sands** and freshwater **Slapton Ley** in Devon!",
+     "who": "atlas"
+    },
+    {
+     "id": "tomb",
+     "start": 435.215,
+     "end": 447.908,
+     "cap": "**Maya:** A ridge linking an **island to the mainland** is a **tombolo**! Dorset's **Chesil Beach** runs roughly **29 km** to the **Isle of Portland**, trapping **Fleet Lagoon** behind, with pebbles sorted largest at Portland!",
+     "who": "maya"
+    }
+   ]
+  },
+  {
+   "id": "manage",
+   "title": "Managing the coast",
+   "short": "Coastal defence",
+   "card": true,
+   "start": 448.808,
+   "end": 592.895,
+   "lines": [
+    {
+     "id": "why",
+     "start": 450.608,
+     "end": 461.701,
+     "cap": "**Atlas:** Global sea level rose roughly **20 cm** (1901–2018) and is speeding up! Planners choose **hold the line**, **advance the line**, **managed retreat**, or **do nothing**.",
+     "who": "atlas"
+    },
+    {
+     "id": "hard1",
+     "start": 462.001,
+     "end": 480.22,
+     "cap": "**Mr Lim:** **Hard engineering** resists the sea with artificial structures. Curved concrete **sea walls** reflect waves (roughly **£5,000–£10,000/m**) yet scour beaches; **rock armour** boulders absorb energy (roughly **£1,000–£3,000/m**).",
+     "who": "mr_lim"
+    },
+    {
+     "id": "hard2",
+     "start": 480.52,
+     "end": 495.923,
+     "cap": "**Compass:** Timber **groynes** (roughly **£5,000–£10,000 each**) trap drift sand — widening one beach while **starving beaches further along**! **Gabions**, wire rock cages, cost a few hundred pounds a metre but rust quickly.",
+     "who": "compass"
+    },
+    {
+     "id": "soft",
+     "start": 496.223,
+     "end": 512.457,
+     "cap": "**Maya:** **Soft engineering** works **with** nature — not doing nothing! **Beach nourishment** adds sand (roughly **£2,000–£5,000/m**, repeated — like the Dutch **Sand Motor**); **dune regeneration** plants marram grass; **managed retreat** creates wave-absorbing salt marsh.",
+     "who": "maya"
+    },
+    {
+     "id": "cba",
+     "start": 512.757,
+     "end": 532.171,
+     "cap": "**Mr Lim:** **Benefit–cost ratio = value protected ÷ cost** (above **1** means worth it economically). **500 m** of sea wall at **£6,000/m** costs **£3 million**; protecting **£12 million** gives a ratio of **4** — still weigh maintenance and beach scour!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "mapp",
+     "start": 532.471,
+     "end": 544.759,
+     "cap": "**Monsoon:** At **Mappleton** on Holderness in **1991**, about **£2 million** of rock groynes and armour saved the village and road — yet starved southward drift and sped up cliff erosion just **south**!",
+     "who": "monsoon"
+    },
+    {
+     "id": "sg1",
+     "start": 545.059,
+     "end": 560.589,
+     "cap": "**Atlas:** Around **70% or more** of **Singapore's** coast has **sea walls** and **rock revetments**. **East Coast Park** sits on **reclaimed land** (expanding Singapore roughly a quarter since the 1960s, new land ≥ **4 m** above sea level) with offshore **breakwaters**.",
+     "who": "atlas"
+    },
+    {
+     "id": "sg2",
+     "start": 560.889,
+     "end": 579.748,
+     "cap": "**Mr Lim:** Sea level here could rise up to about **1 m by 2100**, costing **S$100 billion or more** over a century. **PUB** leads since **2020** — a **polder** at **Pulau Tekong**, studying **Long Island**, plus **mangroves** at **Sungei Buloh** and **Pulau Ubin**.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "eval",
+     "start": 580.048,
+     "end": 591.995,
+     "cap": "**Maya:** In a 6-mark **evaluate** answer, weigh BOTH hard and soft methods with rough costs and examples — then judge by what's protected, like Singapore blending hard walls with natural mangroves!",
+     "who": "maya"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 592.895,
+   "end": 668.543,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 594.695,
+     "end": 600.881,
+     "cap": "**Mr Lim:** Before East Coast Park fieldwork — four memory hooks and six classic coastal exam traps.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "hooks",
+     "start": 601.181,
+     "end": 611.464,
+     "cap": "**Maya:** **HAAS** for erosion! **Can Cats Always Stay Seated?** for Crack to Stump! **Tractor, Skip, Swim, Sugar** for transport! And **Swash follows wind; backwash follows gravity**!",
+     "who": "maya"
+    },
+    {
+     "id": "t1",
+     "start": 611.764,
+     "end": 620.809,
+     "cap": "**Maya:** Trap 1: swapping **abrasion** (scraping the cliff) with **attrition** (pebbles hitting each other), or confusing **weathering** (in place) with **erosion** (removes rock)!",
+     "who": "maya"
+    },
+    {
+     "id": "t2",
+     "start": 621.109,
+     "end": 630.901,
+     "cap": "**Compass:** Trap 2: drawing **backwash at an angle**, forgetting the **prevailing-wind arrow**, or saying drift follows backwash. Backwash goes **straight down**!",
+     "who": "compass"
+    },
+    {
+     "id": "t3",
+     "start": 631.201,
+     "end": 639.927,
+     "cap": "**Atlas:** Trap 3: skipping the **arch** stage, or saying waves erode an arch roof from on top. Waves erode the base; **weathering** weakens the roof from above!",
+     "who": "atlas"
+    },
+    {
+     "id": "t4",
+     "start": 640.227,
+     "end": 648.909,
+     "cap": "**Monsoon:** Trap 4: writing 'the sand stops' instead of waves **losing energy** — or saying a river builds a spit instead of **longshore drift**!",
+     "who": "monsoon"
+    },
+    {
+     "id": "t5",
+     "start": 649.209,
+     "end": 657.785,
+     "cap": "**Atlas:** Trap 5: calling **Chesil Beach** a spit! It links the **Isle of Portland** to Dorset, so it's a **tombolo** — and always name processes at every step!",
+     "who": "atlas"
+    },
+    {
+     "id": "t6",
+     "start": 658.085,
+     "end": 667.643,
+     "cap": "**Mr Lim:** Trap 6: calling **soft engineering** 'doing nothing', giving only one side in an **evaluate** answer, or quoting costs without saying **roughly**!",
+     "who": "mr_lim"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 668.543,
+   "end": 800.083,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 670.343,
+     "end": 675.783,
+     "cap": "**Maya:** Five quick-fire questions! Say each answer out loud before the timer ring finishes.",
+     "who": "maya"
+    },
+    {
+     "id": "q1",
+     "start": 676.083,
+     "end": 682.163,
+     "cap": "**Monsoon:** Question 1: Name the **four marine erosion processes** — and which one is pebbles hitting **each other**?",
+     "who": "monsoon"
+    },
+    {
+     "id": "a1",
+     "start": 686.463,
+     "end": 693.332,
+     "cap": "**Maya:** **Hydraulic action, abrasion, attrition, solution** (HAAS) — **attrition** is pebbles knocking into each other!",
+     "who": "maya"
+    },
+    {
+     "id": "q2",
+     "start": 693.632,
+     "end": 699.477,
+     "cap": "**Atlas:** Question 2: Give the **five headland erosion stages** in order, and why an **arch roof** collapses!",
+     "who": "atlas"
+    },
+    {
+     "id": "a2",
+     "start": 703.777,
+     "end": 709.601,
+     "cap": "**Atlas:** **Crack → Cave → Arch → Stack → Stump** — waves erode the base while **weathering** weakens the roof from above!",
+     "who": "atlas"
+    },
+    {
+     "id": "q3",
+     "start": 709.901,
+     "end": 719.949,
+     "cap": "**Compass:** Question 3: Sand piles on the **west** side of every groyne on a south-facing beach. Which way is **drift** moving, and which way does **backwash** flow?",
+     "who": "compass"
+    },
+    {
+     "id": "a3",
+     "start": 724.249,
+     "end": 730.436,
+     "cap": "**Compass:** **West to east** (trapped on the updrift side) — and backwash drains **straight back down** under **gravity**!",
+     "who": "compass"
+    },
+    {
+     "id": "q4",
+     "start": 730.736,
+     "end": 736.88,
+     "cap": "**Mr Lim:** Question 4: Distinguish a **spit**, a **bar**, and a **tombolo** — with one named example each!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "a4",
+     "start": 741.18,
+     "end": 749.116,
+     "cap": "**Maya:** **Spit** sticks out from one end (**Spurn Head**); **bar** crosses a bay (**Slapton Sands**); **tombolo** joins an island to mainland (**Chesil Beach**)!",
+     "who": "maya"
+    },
+    {
+     "id": "q5",
+     "start": 749.416,
+     "end": 757.885,
+     "cap": "**Maya:** Question 5: **£1 million** of rock armour protects **£3.5 million** of property. What's the **benefit–cost ratio**?",
+     "who": "maya"
+    },
+    {
+     "id": "a5",
+     "start": 762.185,
+     "end": 774.175,
+     "cap": "**Mr Lim:** **3.5**! **3.5 million ÷ 1 million = 3.5** — above 1, so economically worthwhile, though still weigh environmental impacts!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "outro",
+     "start": 774.475,
+     "end": 779.616,
+     "cap": "**Mr Lim:** Brilliant work! Now head to **Practise** for the Quick check and coastal skill drills.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "sting1",
+     "start": 779.916,
+     "end": 788.535,
+     "cap": "**Maya:** Before the bus to East Coast Park, Monsoon — here's your **Constructive Wave** badge: **6 to 8 gentle waves a minute**, zero classroom flooding!",
+     "who": "maya"
+    },
+    {
+     "id": "sting2",
+     "start": 788.835,
+     "end": 798.883,
+     "cap": "**Monsoon:** Gentle constructive waves?! Fine — I'll save my destructive waves for eroding cliffs, and Compass, look: I even labelled the **prevailing-wind arrow**!",
+     "who": "monsoon"
+    }
+   ]
+  }
+ ],
+ "total": 800.083
+}

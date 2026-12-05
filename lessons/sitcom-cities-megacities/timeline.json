@@ -1,0 +1,563 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Cities & Megacities",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 62.547,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.149,
+     "cap": "Room G3, East Coast International School, Singapore. Compass has brought a giant tape measure.",
+     "who": "narr"
+    },
+    {
+     "id": "st_davids",
+     "start": 7.449,
+     "end": 15.961,
+     "cap": "**Compass:** Scandal! **St Davids** in Wales has under **2,000 people**, yet it's officially a **city** — while huge suburbs of **Dhaka** aren't!",
+     "who": "compass"
+    },
+    {
+     "id": "dhaka",
+     "start": 16.261,
+     "end": 27.056,
+     "cap": "**Maya:** Relax, Compass! The UK monarch granted St Davids city status. **Denmark** calls **200** people urban; **Japan** needs tens of thousands — rules vary by country!",
+     "who": "maya"
+    },
+    {
+     "id": "heat",
+     "start": 27.356,
+     "end": 34.161,
+     "cap": "**Monsoon:** Watch me act out city life! Concrete heat! Traffic smog! Wait — why is anyone moving into cities?!",
+     "who": "monsoon"
+    },
+    {
+     "id": "half",
+     "start": 34.461,
+     "end": 45.384,
+     "cap": "**Atlas:** Because opportunities pull people in! Around **2007–2008**, the world crossed **50% urban** — reaching about **57%** in **2023**.",
+     "who": "atlas"
+    },
+    {
+     "id": "lim",
+     "start": 45.684,
+     "end": 55.86,
+     "cap": "**Mr Lim:** Put the tape measure away, Compass. Today we master **settlement hierarchies**, **urbanisation**, **land-use zones**, **megacities**, and **why cities grow**.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "title",
+     "start": 56.16,
+     "end": 60.747,
+     "cap": "**FIELD TRIP PANIC** — Episode 15: Cities & Megacities.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "hierarchy",
+   "title": "What is a city? & Urbanisation",
+   "short": "Hierarchy & % urban",
+   "card": true,
+   "start": 62.547,
+   "end": 185.939,
+   "lines": [
+    {
+     "id": "def",
+     "start": 64.347,
+     "end": 74.843,
+     "cap": "**Mr Lim:** A **settlement** is any place people live, from farmhouses to cities of 30 million. Because rules differ worldwide, always ask **which definition** is used.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "pyramid",
+     "start": 75.143,
+     "end": 87.196,
+     "cap": "**Maya:** We rank places in a **settlement hierarchy** pyramid: **hamlet, village, town, city, conurbation** — merged cities — and **megacity** (10 million+): **Happy Villagers Take City Coaches Mostly**.",
+     "who": "maya"
+    },
+    {
+     "id": "why_pyr",
+     "start": 87.496,
+     "end": 103.005,
+     "cap": "**Compass:** Going up, population and **high-order services** — like hospitals and universities — rise. Each needs a bigger **threshold population** (minimum customers), widening its **sphere of influence** (travel area), with **fewer** settlements!",
+     "who": "compass"
+    },
+    {
+     "id": "urban",
+     "start": 103.305,
+     "end": 114.719,
+     "cap": "**Atlas:** **Urban** means built-up towns and cities; **rural** means lower-density farming countryside. **Urbanisation** is a rising **proportion** of people in urban areas — not just cities getting bigger!",
+     "who": "atlas"
+    },
+    {
+     "id": "calc",
+     "start": 115.019,
+     "end": 132.683,
+     "cap": "**Mr Lim:** Formula: **% urban = urban ÷ total × 100**. If **Country A** has **28 million** urban out of **50 million**, **28 ÷ 50 = 0.56**, times 100 equals **56%** urban!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "sg",
+     "start": 132.983,
+     "end": 149.089,
+     "cap": "**Maya:** **Singapore** is a **city-state** — one city is the whole country — so it counts as **100% urban** (~**6 million**, 2024, on **735 km²**), even with reservoirs, **Pulau Ubin**, and **Lim Chu Kang** farms!",
+     "who": "maya"
+    },
+    {
+     "id": "world",
+     "start": 149.389,
+     "end": 163.256,
+     "cap": "**Atlas:** World urban share climbed from **30%** (1950), past **50%** (2007–2008), to about **57%** (2023), with the UN projecting **68%** by **2050**.",
+     "who": "atlas"
+    },
+    {
+     "id": "pp",
+     "start": 163.556,
+     "end": 185.039,
+     "cap": "**Compass:** Exam trap! From **30%** to **57%**, subtract **57 − 30**: that's **27 percentage points**, NOT 27%! Twenty-seven percent of 30 is about 8; as a % change, **27 ÷ 30 × 100 = 90%**!",
+     "who": "compass"
+    }
+   ]
+  },
+  {
+   "id": "citylife",
+   "title": "City life & land-use zones",
+   "short": "City life & zones",
+   "card": true,
+   "start": 185.939,
+   "end": 302.333,
+   "lines": [
+    {
+     "id": "why_in",
+     "start": 187.739,
+     "end": 201.712,
+     "cap": "**Maya:** To sort city impacts, use **SEE**: **Social, Economic, Environmental**. Opportunities include **jobs, higher wages**, hospitals, universities, culture, and transit like **Singapore's MRT** and **Tokyo's rail network**.",
+     "who": "maya"
+    },
+    {
+     "id": "chal",
+     "start": 202.012,
+     "end": 217.415,
+     "cap": "**Monsoon:** Challenges include **congestion**, high rents, **inequality**, and **Delhi's winter smog** causing asthma. **UN-Habitat** counts over **1 billion** people in **informal settlements** (slums), plus the warmer **urban heat island** at night!",
+     "who": "monsoon"
+    },
+    {
+     "id": "model",
+     "start": 217.715,
+     "end": 232.84,
+     "cap": "**Mr Lim:** In **1925**, **Ernest Burgess** studied **Chicago** to build a concentric-ring **urban land-use model** — a simplified guide, not a map: **CBD, inner city, suburbs, rural–urban fringe** (**Cats In Smart Raincoats**).",
+     "who": "mr_lim"
+    },
+    {
+     "id": "cbd",
+     "start": 233.14,
+     "end": 244.063,
+     "cap": "**Compass:** The **CBD** (**Central Business District**) is the most accessible centre, so land is priciest — offices, shops, and banks build **upwards**, with very few homes!",
+     "who": "compass"
+    },
+    {
+     "id": "out",
+     "start": 244.363,
+     "end": 257.973,
+     "cap": "**Maya:** Moving outwards, **land values and density fall**, buildings get **newer**, and **green space grows**: dense older **inner city** being regenerated, **suburbs** with gardens, then **rural–urban fringe** retail parks, airports, and fields.",
+     "who": "maya"
+    },
+    {
+     "id": "transect",
+     "start": 258.273,
+     "end": 276.172,
+     "cap": "**Atlas:** Look at Wei Ling's straight-line **transect**: **0 km** 30-storey towers (**CBD**); **2 km** old terraces and a converted factory (**inner city**); **6 km** houses with gardens (**suburbs**); **12 km** retail park, golf course, and fields (**fringe**).",
+     "who": "atlas"
+    },
+    {
+     "id": "sg_bend",
+     "start": 276.472,
+     "end": 291.789,
+     "cap": "**Mr Lim:** Real cities bend the rings. **Singapore's** CBD sits at **Raffles Place** and **Marina Bay**, while planned **HDB new towns** (**Tampines, Jurong, Punggol**) create local town centres instead of neat rings!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "peel",
+     "start": 292.089,
+     "end": 301.433,
+     "cap": "**Maya:** For a 4-mark **explain** answer, use **PEEL** — state a point, develop it using **because** or **therefore**, and add a named example like **Delhi's winter smog**!",
+     "who": "maya"
+    }
+   ]
+  },
+  {
+   "id": "megacities",
+   "title": "Megacities around the world",
+   "short": "Megacities",
+   "card": true,
+   "start": 302.333,
+   "end": 448.425,
+   "lines": [
+    {
+     "id": "def",
+     "start": 304.133,
+     "end": 316.72,
+     "cap": "**Atlas:** A **megacity** is an urban area with **10 million or more** people. UN 2018 figures counted about **10** (1990), about **33** (2018), and projected **43** by **2030**.",
+     "who": "atlas"
+    },
+    {
+     "id": "pct",
+     "start": 317.02,
+     "end": 338.268,
+     "cap": "**Mr Lim:** For **% increase** from 10 to 33: **(new − old) ÷ old × 100** → **23 ÷ 10 × 100 = 230%**! From 33 to 43: **10 ÷ 33 × 100 ≈ 30%**. Always divide by **old**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "chart",
+     "start": 338.568,
+     "end": 360.243,
+     "cap": "**Maya:** All nine largest **2018** **urban agglomerations** — continuous built-up areas — sit well above the **10 million** line: **Tokyo 37.5**, **Delhi 28.5**, **Shanghai 25.6**, **São Paulo 21.7**, **Mexico City 21.6**, **Cairo 20.1**, **Mumbai 20.0**, **Beijing 19.6**, **Dhaka 19.6 million**!",
+     "who": "maya"
+    },
+    {
+     "id": "diff",
+     "start": 360.543,
+     "end": 373.94,
+     "cap": "**Compass:** Bar-chart check: how many more people in **Tokyo** than **Cairo** (2018)? **37.5 − 20.1 = 17.4 million** — never drop the unit!",
+     "who": "compass"
+    },
+    {
+     "id": "where",
+     "start": 374.24,
+     "end": 387.957,
+     "cap": "**Atlas:** Most megacities sit in **Asia** — roughly **20 of 33** in 2018, including Osaka, Karachi, Manila, and Jakarta — plus Latin America, Africa (**Cairo, Lagos, Kinshasa**), North America, and Europe.",
+     "who": "atlas"
+    },
+    {
+     "id": "types",
+     "start": 388.257,
+     "end": 408.865,
+     "cap": "**Mr Lim:** **High-income countries (HICs)** like **Tokyo**, Osaka, and New York grow slowly — Tokyo may shrink as Japan ages. **LIC and NEE** (newly emerging economy) megacities like **Delhi, Dhaka, Lagos, and Kinshasa** boom, with Delhi projected to pass Tokyo around **2028**.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "why_fast",
+     "start": 409.165,
+     "end": 422.157,
+     "cap": "**Maya:** Fast growth needs three engines: a **large rural population**, a **young population** having babies, and **cumulative causation** — businesses attract jobs, jobs attract migrants, drawing even more businesses!",
+     "who": "maya"
+    },
+    {
+     "id": "bounds",
+     "start": 422.457,
+     "end": 436.217,
+     "cap": "**Compass:** Which is biggest? Boundaries change rankings! A **2025 UN report** put **Jakarta** first (~**40 million**), **Dhaka** second, **Tokyo** third. Always quote **about, year, and source**!",
+     "who": "compass"
+    },
+    {
+     "id": "worldcity",
+     "start": 436.517,
+     "end": 447.525,
+     "cap": "**Atlas:** Big does not mean most important: **London** (~**9 million**) and **Singapore** (~**6 million**) are not megacities, yet both are major **world cities** for global finance and trade.",
+     "who": "atlas"
+    }
+   ]
+  },
+  {
+   "id": "growth",
+   "title": "Why cities grow: Push, pull & births",
+   "short": "Push, pull & growth",
+   "card": true,
+   "start": 448.425,
+   "end": 543.592,
+   "lines": [
+    {
+     "id": "dhaka_q",
+     "start": 450.225,
+     "end": 460.7,
+     "cap": "**Maya:** If nobody moved into **Dhaka** tomorrow, would it stop growing? **No!** Cities grow by **rural–urban migration** from the countryside AND **natural increase**, when births exceed deaths.",
+     "who": "maya"
+    },
+    {
+     "id": "link",
+     "start": 461.0,
+     "end": 470.899,
+     "cap": "**Atlas:** Most migrants are **young adults** who start families in the city, so migration sparks **natural increase**! They also send news and money home, triggering **chain migration**.",
+     "who": "atlas"
+    },
+    {
+     "id": "pushpull",
+     "start": 471.199,
+     "end": 483.849,
+     "cap": "**Mr Lim:** **PUSH = Problems where you are; PULL = Promises of where you're going**. Push belongs to rural areas; pull belongs to cities — with **travel cost** and **leaving family** as obstacles.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "push_ex",
+     "start": 484.149,
+     "end": 497.035,
+     "cap": "**Monsoon:** Rural **push factors**: few jobs, low-paid farming, **drought, floods, crop failure, river erosion** in Bangladesh, worn-out soil, poor healthcare, few schools, farm machines, and conflict.",
+     "who": "monsoon"
+    },
+    {
+     "id": "pull_ex",
+     "start": 497.335,
+     "end": 509.111,
+     "cap": "**Maya:** City **pull factors**: more jobs and higher pay — like **Dhaka's garment industry** and informal work — schools, universities, hospitals, electricity, piped water, internet, family, and the **bright lights**.",
+     "who": "maya"
+    },
+    {
+     "id": "perceive",
+     "start": 509.411,
+     "end": 520.504,
+     "cap": "**Compass:** Watch out: pull factors are often **perceived** — migrants hope for better, yet many first meet unemployment, low-paid informal work, and **informal settlements**.",
+     "who": "compass"
+    },
+    {
+     "id": "math",
+     "start": 520.804,
+     "end": 542.692,
+     "cap": "**Mr Lim:** Calculation: a city grows by **500,000**; **300,000** are migrants. **Natural increase** is **500,000 − 300,000 = 200,000** (40%); migration is **300,000 ÷ 500,000 × 100 = 60%**!",
+     "who": "mr_lim"
+    }
+   ]
+  },
+  {
+   "id": "rates",
+   "title": "HICs, LICs/NEEs & Counter-urbanisation",
+   "short": "Rates & S-curve",
+   "card": true,
+   "start": 543.592,
+   "end": 635.665,
+   "lines": [
+    {
+     "id": "scurve",
+     "start": 545.392,
+     "end": 554.011,
+     "cap": "**Atlas:** Urbanisation over time forms an **S-curve**: a low rural start, a **steep surge** into cities, then a **high plateau** once most people are urban.",
+     "who": "atlas"
+    },
+    {
+     "id": "countries",
+     "start": 554.311,
+     "end": 571.889,
+     "cap": "**Mr Lim:** Around **2023**: **Niger** (LIC) **17%**, **India** (NEE) **36%**, **Nigeria** (NEE) **54%**, **China** (NEE) **65%**, **UK** (HIC) **84%**, **Japan** (HIC) **92%**, and **Singapore 100%**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "hic_lic",
+     "start": 572.189,
+     "end": 588.168,
+     "cap": "**Maya:** **HICs** like the UK urbanised in the **19th-century Industrial Revolution**, so growth is slow now. **LICs and NEEs** start lower and are urbanising **fastest** today, especially across **Asia and Africa**!",
+     "who": "maya"
+    },
+    {
+     "id": "counter",
+     "start": 588.468,
+     "end": 600.799,
+     "cap": "**Compass:** In HICs, some move the **other way** — from big cities to towns and villages! That's **counter-urbanisation**, clear in the **UK** since the **1960s–70s**.",
+     "who": "compass"
+    },
+    {
+     "id": "why_cnt",
+     "start": 601.099,
+     "end": 613.344,
+     "cap": "**Monsoon:** High house prices, congestion, and pollution push people out — while cars, better roads, broadband, **remote working** after **COVID-19**, and retirement let them live in the countryside!",
+     "who": "monsoon"
+    },
+    {
+     "id": "sg_case",
+     "start": 613.644,
+     "end": 621.281,
+     "cap": "**Atlas:** **Singapore** is unique: with no countryside to leave, population changes only through **natural increase** and **international migration**.",
+     "who": "atlas"
+    },
+    {
+     "id": "exam4",
+     "start": 621.581,
+     "end": 634.765,
+     "cap": "**Mr Lim:** For a 4-mark **explain** answer on rapid LIC city growth, pair **rural–urban migration** (push and pull) with **natural increase** (young migrants), link them, and name **Dhaka** or **Lagos**!",
+     "who": "mr_lim"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 635.665,
+   "end": 718.609,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 637.465,
+     "end": 641.881,
+     "cap": "**Mr Lim:** Before the quiz — four memory hooks and six classic exam traps.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "hooks",
+     "start": 642.181,
+     "end": 652.912,
+     "cap": "**Maya:** **Happy Villagers Take City Coaches Mostly**! **Cats In Smart Raincoats**! **PUSH = Problems, PULL = Promises**! And **SEE** — Social, Economic, Environmental!",
+     "who": "maya"
+    },
+    {
+     "id": "t1",
+     "start": 653.212,
+     "end": 669.553,
+     "cap": "**Compass:** Trap 1: using **%** instead of **percentage points** (**30% → 57% = 27 percentage points**!) — or flipping **% urban**: urban always goes on top (**urban ÷ total × 100**).",
+     "who": "compass"
+    },
+    {
+     "id": "t2",
+     "start": 669.853,
+     "end": 678.92,
+     "cap": "**Maya:** Trap 2: dividing by the **new** value in percentage change! Always divide by **old**: **(new − old) ÷ old × 100**.",
+     "who": "maya"
+    },
+    {
+     "id": "t3",
+     "start": 679.22,
+     "end": 689.545,
+     "cap": "**Atlas:** Trap 3: quoting city sizes with no **about, year, or source** — or calling **London** (~9m) or **Singapore** (~6m) a megacity. Threshold: **10 million**!",
+     "who": "atlas"
+    },
+    {
+     "id": "t4",
+     "start": 689.845,
+     "end": 699.189,
+     "cap": "**Mr Lim:** Trap 4: claiming most people live in the **CBD** (very few homes!) — or treating Burgess's rings as an exact map of every city.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "t5",
+     "start": 699.489,
+     "end": 708.172,
+     "cap": "**Monsoon:** Trap 5: putting a **push** factor in the city or a **pull** factor in the countryside — or listing them without explaining **why** people move!",
+     "who": "monsoon"
+    },
+    {
+     "id": "t6",
+     "start": 708.472,
+     "end": 717.709,
+     "cap": "**Maya:** Trap 6: forgetting **natural increase** when explaining rapid growth, or thinking urbanisation just means bigger cities — it's a rising **proportion**!",
+     "who": "maya"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 718.609,
+   "end": 843.472,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 720.409,
+     "end": 725.849,
+     "cap": "**Maya:** Five quick-fire questions! Say each answer out loud before the timer ring finishes.",
+     "who": "maya"
+    },
+    {
+     "id": "q1",
+     "start": 726.149,
+     "end": 733.104,
+     "cap": "**Mr Lim:** Question 1: **14 million** urban people out of **40 million** total. What is the **% urban**?",
+     "who": "mr_lim"
+    },
+    {
+     "id": "a1",
+     "start": 737.404,
+     "end": 745.575,
+     "cap": "**Maya:** **35%**! **14 ÷ 40 = 0.35**, times 100 equals **35%**!",
+     "who": "maya"
+    },
+    {
+     "id": "q2",
+     "start": 745.875,
+     "end": 752.893,
+     "cap": "**Compass:** Question 2: Name the **four urban zones** centre outwards — and which has the **highest land values**?",
+     "who": "compass"
+    },
+    {
+     "id": "a2",
+     "start": 757.193,
+     "end": 765.833,
+     "cap": "**Compass:** **CBD, inner city, suburbs, rural–urban fringe** — and the **CBD** has the highest land values!",
+     "who": "compass"
+    },
+    {
+     "id": "q3",
+     "start": 766.133,
+     "end": 771.552,
+     "cap": "**Atlas:** Question 3: What is the minimum population for a **megacity**, and which **continent** has most?",
+     "who": "atlas"
+    },
+    {
+     "id": "a3",
+     "start": 775.852,
+     "end": 781.313,
+     "cap": "**Atlas:** **10 million or more**, and **Asia** — roughly **20 of 33** in UN 2018 estimates!",
+     "who": "atlas"
+    },
+    {
+     "id": "q4",
+     "start": 781.613,
+     "end": 788.355,
+     "cap": "**Monsoon:** Question 4: Name the **two linked drivers** of fast city growth — and why does the first spark the second?",
+     "who": "monsoon"
+    },
+    {
+     "id": "a4",
+     "start": 792.655,
+     "end": 799.631,
+     "cap": "**Maya:** **Rural–urban migration** and **natural increase** — migrants are mostly **young adults** who start families in the city!",
+     "who": "maya"
+    },
+    {
+     "id": "q5",
+     "start": 799.931,
+     "end": 814.096,
+     "cap": "**Mr Lim:** Question 5: World urban share rises from **57%** (2023) to **68%** (2050) — how many **percentage points**, and what do we call moving **out** of HIC cities?",
+     "who": "mr_lim"
+    },
+    {
+     "id": "a5",
+     "start": 818.396,
+     "end": 824.135,
+     "cap": "**Compass:** **11 percentage points** (**68 − 57**), and **counter-urbanisation**!",
+     "who": "compass"
+    },
+    {
+     "id": "outro",
+     "start": 824.435,
+     "end": 828.936,
+     "cap": "**Mr Lim:** Brilliant work! Now head to **Practise** for the Quick check and skill drills.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "sting1",
+     "start": 829.236,
+     "end": 834.527,
+     "cap": "**Maya:** Before you pack that tape measure, Compass — here's a rubber **'About · Source · Year'** boundary stamp!",
+     "who": "maya"
+    },
+    {
+     "id": "sting2",
+     "start": 834.827,
+     "end": 842.272,
+     "cap": "**Compass:** A boundary stamp?! Goodbye St Davids panic — now Tokyo and Jakarta can share my map table in peace!",
+     "who": "compass"
+    }
+   ]
+  }
+ ],
+ "total": 843.472
+}

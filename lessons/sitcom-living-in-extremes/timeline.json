@@ -1,0 +1,556 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Living & Travelling in Extremes",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 50.792,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.491,
+     "cap": "Room G3, East Coast International School, Singapore. Year 8's Extreme Environments Exhibition.",
+     "who": "narr"
+    },
+    {
+     "id": "ice",
+     "start": 7.791,
+     "end": 16.111,
+     "cap": "**Monsoon:** Frozen ground is hard as concrete, so I put my warm toy cabin straight onto ice cubes — wait, why is it sinking and cracking?!",
+     "who": "monsoon"
+    },
+    {
+     "id": "cotton",
+     "start": 16.411,
+     "end": 23.429,
+     "cap": "**Compass:** Stop! You're wearing sweaty **cotton** for a polar trek — with no map, no compass, and zero risk assessment!",
+     "who": "compass"
+    },
+    {
+     "id": "dizzy",
+     "start": 23.729,
+     "end": 31.089,
+     "cap": "**Atlas:** I'm dizzy! Monsoon claimed **Antarctica** has polar bears, permanent towns, and no rules — when it's Earth's largest **desert**!",
+     "who": "atlas"
+    },
+    {
+     "id": "maya",
+     "start": 31.389,
+     "end": 36.061,
+     "cap": "**Maya:** Lift that house on **piles**, swap cotton for **three layers**, and check the real data.",
+     "who": "maya"
+    },
+    {
+     "id": "lim",
+     "start": 36.361,
+     "end": 43.081,
+     "cap": "**Mr Lim:** Spot on. Today: **permafrost**, **adaptations**, **Everest**, **Antarctica**, and **expedition planning**.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "title",
+     "start": 43.381,
+     "end": 48.992,
+     "cap": "**FIELD TRIP PANIC** — Episode 10: Living & Travelling in Extreme Environments.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "living",
+   "title": "Difficulties & permafrost",
+   "short": "Life & permafrost",
+   "card": true,
+   "start": 50.792,
+   "end": 147.068,
+   "lines": [
+    {
+     "id": "def",
+     "start": 52.592,
+     "end": 72.411,
+     "cap": "**Mr Lim:** An **extreme environment** pushes survival to its limits: hot deserts get **under 250 mm** rain yearly; Antarctica's **Vostok** hit **−89.2 °C** (1983); **Everest** (**8,849 m**) has **one-third** sea-level oxygen.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "six",
+     "start": 72.711,
+     "end": 86.428,
+     "cap": "**Atlas:** Six difficulties: **temperature**, **water**, **food**, **building**, **isolation**, and **health** — **heatstroke**, **hypothermia** (core below **35 °C**), frostbite, and **altitude sickness** above **2,500 m**.",
+     "who": "atlas"
+    },
+    {
+     "id": "perma",
+     "start": 86.728,
+     "end": 95.347,
+     "cap": "**Maya:** **Permafrost** stays frozen for at least **two years**. A warm **20 °C** house melts the ice glue into mud — so it **sinks unevenly and cracks**!",
+     "who": "maya"
+    },
+    {
+     "id": "piles",
+     "start": 95.647,
+     "end": 108.276,
+     "cap": "**Mr Lim:** In **Iqaluit**, **Nunavut** (Arctic Canada), buildings stand on deep **piles** below the summer-thawing **active layer**. Cold air flows underneath, and pipes run above ground in insulated boxes.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "alaska",
+     "start": 108.576,
+     "end": 119.392,
+     "cap": "**Compass:** Same trick on the **1,287 km Trans-Alaska Pipeline**: raised on supports so warm oil won't thaw permafrost!",
+     "who": "compass"
+    },
+    {
+     "id": "diurnal",
+     "start": 119.692,
+     "end": 135.009,
+     "cap": "**Monsoon:** Hot deserts swing wildly! **41 °C** at 3 p.m. to **17 °C** at 5 a.m. is a **diurnal (daily) range** of **24 °C** — clear, dry skies heat ground fast by day and lose heat fast at night!",
+     "who": "monsoon"
+    },
+    {
+     "id": "arctic",
+     "start": 135.309,
+     "end": 146.168,
+     "cap": "**Maya:** Negative trap! Between **−12 °C** and **−31 °C**, the range is **−12 − (−31) = −12 + 31 = 19 °C** — NOT 43 °C!",
+     "who": "maya"
+    }
+   ]
+  },
+  {
+   "id": "adapt",
+   "title": "Indigenous & modern adaptations",
+   "short": "Adaptations",
+   "card": true,
+   "start": 147.068,
+   "end": 227.131,
+   "lines": [
+    {
+     "id": "myth",
+     "start": 148.868,
+     "end": 156.313,
+     "cap": "**Atlas:** Never call **indigenous** life primitive! It's skilled, low-energy knowledge built over generations by working **with** the environment.",
+     "who": "atlas"
+    },
+    {
+     "id": "inuit",
+     "start": 156.613,
+     "end": 172.827,
+     "cap": "**Mr Lim:** Arctic **Inuit** (Canada, Greenland, Alaska) hunted seals, caribou, and fish, wore layered caribou-skin and sealskin, and built temporary **snow-block igloos**. Most now live in towns with snowmobiles while keeping hunting skills.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "desert",
+     "start": 173.127,
+     "end": 185.628,
+     "cap": "**Maya:** **Bedouin** and **Tuareg** (Arabia and Sahara) are **nomadic** herders moving camels and goats between oases. Loose robes trap an **air buffer**; Tuareg men wear the **tagelmust** veil against sun and sand.",
+     "who": "maya"
+    },
+    {
+     "id": "sherpa",
+     "start": 185.928,
+     "end": 194.589,
+     "cap": "**Atlas:** Nepal's **Sherpa** (Khumbu valley) adapted over generations to thin air — growing potatoes and barley, herding yaks, and working as mountain guides.",
+     "who": "atlas"
+    },
+    {
+     "id": "desal",
+     "start": 194.889,
+     "end": 208.116,
+     "cap": "**Mr Lim:** Modern **desalination** removes salt from seawater via fine **reverse-osmosis** membranes — vital in **Saudi Arabia**, the **UAE**, and one of **Singapore's Four National Taps**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "tech",
+     "start": 208.416,
+     "end": 219.531,
+     "cap": "**Compass:** Plus **air-conditioning** in **Dubai** (highs over **40 °C**), Arctic **triple glazing** and piles, **satellite phones**, **air ambulances**, and imported food!",
+     "who": "compass"
+    },
+    {
+     "id": "trade",
+     "start": 219.831,
+     "end": 226.231,
+     "cap": "**Maya:** The trade-off? Technology lets more people live in extremes, but costs huge **energy and money** — and can fail.",
+     "who": "maya"
+    }
+   ]
+  },
+  {
+   "id": "everest",
+   "title": "Extreme tourism on Everest",
+   "short": "Everest tourism",
+   "card": true,
+   "start": 227.131,
+   "end": 350.053,
+   "lines": [
+    {
+     "id": "why",
+     "start": 228.931,
+     "end": 241.368,
+     "cap": "**Monsoon:** Why visit extremes? For **challenge** (Everest), **Erg Chebbi** dunes (Morocco), **polar bears** (**Svalbard**), or **northern lights** (**Tromsø**, Lapland) — made easier by cheaper flights and better kit!",
+     "who": "monsoon"
+    },
+    {
+     "id": "route",
+     "start": 241.668,
+     "end": 258.82,
+     "cap": "**Atlas:** **Everest** (**8,849 m**, 2020) lies in **Sagarmatha National Park** (UNESCO 1979). Visitors fly **Kathmandu** to **Lukla**, trekking via **Namche Bazaar** to **Base Camp** (~5,360 m) — only climbers go higher!",
+     "who": "atlas"
+    },
+    {
+     "id": "numbers",
+     "start": 259.12,
+     "end": 278.597,
+     "cap": "**Mr Lim:** Judge impacts by **numbers × behaviour**. Nepal issued **480** foreign permits (spring **2023**), fees rising from **US$11,000** to **US$15,000** (Sep **2025**) — yet tens of thousands of **trekkers** drive most teahouse spending AND trail wear!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "seese",
+     "start": 278.897,
+     "end": 296.668,
+     "cap": "**Maya:** Split impacts with **SEE**! **Social**: Sherpa jobs and schools or clinics (Hillary's Himalayan Trust) versus deadly avalanches (**16 Nepali guides** died in **2014**). **Economic**: teahouse income versus **leakage** to outside firms and drops after **2015** and **COVID-19**.",
+     "who": "maya"
+    },
+    {
+     "id": "seeenv",
+     "start": 296.968,
+     "end": 308.659,
+     "cap": "**Monsoon:** **Environmental**: park fees fund clean-ups, versus litter, human waste, eroded trails, and fuel demand — freezing cold slows bacteria so waste barely rots!",
+     "who": "monsoon"
+    },
+    {
+     "id": "cap",
+     "start": 308.959,
+     "end": 319.177,
+     "cap": "**Compass:** **Carrying capacity** is the maximum visitors a place can take before damage or a spoiled experience — just like the **May 2019** summit queue!",
+     "who": "compass"
+    },
+    {
+     "id": "rules",
+     "start": 319.477,
+     "end": 340.832,
+     "cap": "**Mr Lim:** Since **2014**, climbers risk a **US$4,000** deposit unless each brings down **8 kg** of rubbish: **420 × 8 = 3,360 kg = 3.36 tonnes**! A **2019** clean-up cleared **11 tonnes**, and since **2024** climbers pack out **poo bags**.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "weigh",
+     "start": 341.132,
+     "end": 349.153,
+     "cap": "**Maya:** Extreme tourism isn't simply good or bad — one tourist creates a porter's job AND leaves a footprint. Always weigh **both sides**!",
+     "who": "maya"
+    }
+   ]
+  },
+  {
+   "id": "antarctica",
+   "title": "Positive tourism in Antarctica?",
+   "short": "Antarctica",
+   "card": true,
+   "start": 350.053,
+   "end": 468.816,
+   "lines": [
+    {
+     "id": "fact",
+     "start": 351.853,
+     "end": 363.736,
+     "cap": "**Atlas:** **Antarctica** covers **14 million km²**, **98% ice** — coldest, windiest, driest continent, with **no indigenous** or permanent residents, only temporary scientists.",
+     "who": "atlas"
+    },
+    {
+     "id": "treaty",
+     "start": 364.036,
+     "end": 382.276,
+     "cap": "**Mr Lim:** The **Antarctic Treaty** — signed **1959** (12 nations), in force **1961**, now **50+** — keeps it for **peace and science** and freezes claims. The **1991 Madrid Protocol** (in force **1998**) bans **mining** and mandates protection.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "chart",
+     "start": 382.576,
+     "end": 401.563,
+     "cap": "**Maya:** Tourist ships (**Nov–Mar**) from **Ushuaia**, Argentina grew from **46,000** (2007–08) to **74,000** (2019–20), **105,000** (2022–23), and **122,000** (2023–24)! **48,000 ÷ 74,000 × 100 ≈ 65%** increase!",
+     "who": "maya"
+    },
+    {
+     "id": "iaato",
+     "start": 401.863,
+     "end": 419.527,
+     "cap": "**Compass:** Operators self-regulate via **IAATO** (founded **1991**)! Remember **100 – 500 – 20 – 5**: max **100** ashore, ships over **500** cruise only, **1 guide per 20**, stay **5 m** from wildlife!",
+     "who": "compass"
+    },
+    {
+     "id": "groups",
+     "start": 419.827,
+     "end": 434.291,
+     "cap": "**Compass:** A **380-passenger** ship is under 500, so it can land. **380 ÷ 100 = 3.8** — round **UP** to **4 landing groups**, with **100 ÷ 20 = 5 guides** per full group!",
+     "who": "compass"
+    },
+    {
+     "id": "bio",
+     "start": 434.591,
+     "end": 445.172,
+     "cap": "**Mr Lim:** **Biosecurity** stops alien seeds and diseases entering: scrub and disinfect boots, vacuum bags, **no food** ashore, and only one ship per site.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "pos",
+     "start": 445.472,
+     "end": 456.352,
+     "cap": "**Atlas:** Why call it **positive**? The **ambassador effect** turns visitors into champions for Antarctica — and **Port Lockroy**, a restored British base and post office, funds heritage conservation.",
+     "who": "atlas"
+    },
+    {
+     "id": "judge",
+     "start": 456.652,
+     "end": 467.916,
+     "cap": "**Maya:** Concerns remain: **carbon emissions** from flights and ships, **fuel spills** (heavy fuel oil banned since **2011**), **bird flu**, rising numbers, and **voluntary** IAATO rules!",
+     "who": "maya"
+    }
+   ]
+  },
+  {
+   "id": "expedition",
+   "title": "Planning a safe expedition",
+   "short": "Expedition plan",
+   "card": true,
+   "start": 468.816,
+   "end": 596.795,
+   "lines": [
+    {
+     "id": "season",
+     "start": 470.616,
+     "end": 489.667,
+     "cap": "**Mr Lim:** Step 1: safest **season** — Himalayas **Oct–Nov** or **Mar–May**, Antarctica **Nov–Mar**, Sahara **Oct–Apr**. Above **3,000 m**, build in **acclimatisation**: sleep max **500 m** higher nightly, rest every **3–4 days**.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "alt",
+     "start": 489.967,
+     "end": 508.953,
+     "cap": "**Maya:** Temperature falls **6.5 °C per 1,000 m**! If **Kathmandu** (1,400 m) is **20 °C**, climbing **4,000 m** to **Base Camp** (5,400 m) drops **4 × 6.5 = 26 °C** → **20 − 26 = −6 °C**!",
+     "who": "maya"
+    },
+    {
+     "id": "cotton",
+     "start": 509.253,
+     "end": 519.493,
+     "cap": "**Compass:** Step 2: kit! **'Cotton kills'** — wet cotton traps sweat, and water conducts heat **25 times faster** than air, chilling you towards **hypothermia**!",
+     "who": "compass"
+    },
+    {
+     "id": "layers",
+     "start": 519.793,
+     "end": 533.553,
+     "cap": "**Monsoon:** Wear **three layers** — **Wick, Warm, Weather**! Wool or synthetic **base** wicks sweat, fleece or down **mid** traps warm air, waterproof **shell** blocks rain. Remember **COLD**: Clean, no Overheating, Loose and Layers, Dry!",
+     "who": "monsoon"
+    },
+    {
+     "id": "kit",
+     "start": 533.853,
+     "end": 549.149,
+     "cap": "**Compass:** Pack hat, gloves, and mitts; goggles and **SPF 50** (UV snow blindness); **map, compass, and GPS** (cold drains batteries); **satellite phone** or beacon; water tabs, first aid, and head torch!",
+     "who": "compass"
+    },
+    {
+     "id": "risk",
+     "start": 549.449,
+     "end": 566.964,
+     "cap": "**Mr Lim:** Step 3: **risk = likelihood × severity** (1–5), plus controls! Altitude sickness **3 × 5 = 15** (ascend slowly, descend if ill), hypothermia **12**, whiteout **10**, dehydration **9**, sunburn **8**.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "food",
+     "start": 567.264,
+     "end": 585.653,
+     "cap": "**Maya:** Step 4: polar sledgers burn **5,000–6,000 kcal/day**, and **1 L water = 1 kg**. Four students on a **5-day** desert trek (**4 L** drink + **1 L** cook = **5 L**) need **5 × 4 × 5 = 100 L = 100 kg** — use oases, vehicles, or camels!",
+     "who": "maya"
+    },
+    {
+     "id": "lnt",
+     "start": 585.953,
+     "end": 595.895,
+     "cap": "**Atlas:** Step 5: **Leave No Trace** — seven principles: plan ahead, durable surfaces, pack waste out, leave what you find, minimise fires, respect wildlife, and be considerate.",
+     "who": "atlas"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 596.795,
+   "end": 687.44,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 598.595,
+     "end": 603.032,
+     "cap": "**Mr Lim:** Four memory hooks and six classic exam traps before the quiz.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "hooks",
+     "start": 603.332,
+     "end": 614.98,
+     "cap": "**Maya:** **COLD** (Clean, no Overheating, Loose and Layers, Dry)! **Wick, Warm, Weather**! **SEE** (Social, Economic, Environmental)! And **100 – 500 – 20 – 5** for IAATO!",
+     "who": "maya"
+    },
+    {
+     "id": "t1",
+     "start": 615.28,
+     "end": 625.243,
+     "cap": "**Atlas:** Trap 1: confusing the **Arctic** (frozen ocean, Inuit people) with **Antarctica** (ice continent, NO permanent residents — and Earth's largest desert)!",
+     "who": "atlas"
+    },
+    {
+     "id": "t2",
+     "start": 625.543,
+     "end": 638.215,
+     "cap": "**Mr Lim:** Trap 2: wrong treaty dates! **Antarctic Treaty**: signed **1959**, in force **1961**; **Madrid Protocol**: agreed **1991**, in force **1998**.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "t3",
+     "start": 638.515,
+     "end": 647.645,
+     "cap": "**Maya:** Trap 3: writing vague 'tourism brings money'! Label **SEE** (+ or −), name **who** earns it (Sherpa jobs), and mention **leakage**!",
+     "who": "maya"
+    },
+    {
+     "id": "t4",
+     "start": 647.945,
+     "end": 662.239,
+     "cap": "**Monsoon:** Trap 4: botching negative ranges or dropping **units**! **−12 °C** to **−31 °C** is **19 °C** (not 43 °C) — always write **°C, kg, L, or %**!",
+     "who": "monsoon"
+    },
+    {
+     "id": "t5",
+     "start": 662.539,
+     "end": 678.304,
+     "cap": "**Compass:** Trap 5: forgetting to **round UP** groups (**380 ÷ 100 = 3.8 → 4 groups**), or claiming higher altitude is warmer — it falls **6.5 °C per 1,000 m**!",
+     "who": "compass"
+    },
+    {
+     "id": "t6",
+     "start": 678.604,
+     "end": 686.54,
+     "cap": "**Mr Lim:** Trap 6: giving only one side on **evaluate** or **to what extent** — weigh **both sides**, then make a justified judgement!",
+     "who": "mr_lim"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 687.44,
+   "end": 819.919,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 689.24,
+     "end": 694.211,
+     "cap": "**Maya:** Five quick-fire questions! Say each answer out loud before the ring finishes.",
+     "who": "maya"
+    },
+    {
+     "id": "q1",
+     "start": 694.511,
+     "end": 699.929,
+     "cap": "**Maya:** Question 1: Why are Arctic houses in **Iqaluit** raised on **piles** above permafrost?",
+     "who": "maya"
+    },
+    {
+     "id": "a1",
+     "start": 704.229,
+     "end": 712.293,
+     "cap": "**Mr Lim:** Heat melts permafrost into mud so buildings **sink and crack**; **piles** leave a **cold air gap** so ground stays frozen!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "q2",
+     "start": 712.593,
+     "end": 716.412,
+     "cap": "**Atlas:** Question 2: On Everest, define **leakage** and **carrying capacity**!",
+     "who": "atlas"
+    },
+    {
+     "id": "a2",
+     "start": 720.712,
+     "end": 729.075,
+     "cap": "**Maya:** **Leakage** is money flowing out to outside firms; **carrying capacity** is max visitors before damage or a spoiled experience!",
+     "who": "maya"
+    },
+    {
+     "id": "q3",
+     "start": 729.375,
+     "end": 738.996,
+     "cap": "**Compass:** Question 3: When was the **Antarctic Treaty** signed and in force — and how many groups does a **380-passenger** ship need under IAATO?",
+     "who": "compass"
+    },
+    {
+     "id": "a3",
+     "start": 743.296,
+     "end": 753.131,
+     "cap": "**Atlas:** Signed **1959**, in force **1961** — and **380 ÷ 100 = 3.8**, rounded **UP** to **4 landing groups**!",
+     "who": "atlas"
+    },
+    {
+     "id": "q4",
+     "start": 753.431,
+     "end": 765.825,
+     "cap": "**Monsoon:** Question 4: **Kathmandu** (1,400 m) is **20 °C**. Using **6.5 °C per 1,000 m**, estimate **Base Camp** (5,400 m)!",
+     "who": "monsoon"
+    },
+    {
+     "id": "a4",
+     "start": 770.125,
+     "end": 780.323,
+     "cap": "**Mr Lim:** **−6 °C**! Climb is 4,000 m → **4 × 6.5 = 26 °C** drop → **20 − 26 = −6 °C**!",
+     "who": "mr_lim"
+    },
+    {
+     "id": "q5",
+     "start": 780.623,
+     "end": 787.279,
+     "cap": "**Mr Lim:** Question 5: Name the **three layers** ('Wick, Warm, Weather') — and why does **'cotton kills'** apply?",
+     "who": "mr_lim"
+    },
+    {
+     "id": "a5",
+     "start": 791.579,
+     "end": 798.427,
+     "cap": "**Maya:** **Base** (wicks), **Mid** (traps warm air), **Shell** (blocks weather) — wet cotton chills your body towards **hypothermia**!",
+     "who": "maya"
+    },
+    {
+     "id": "outro",
+     "start": 798.727,
+     "end": 803.228,
+     "cap": "**Mr Lim:** Brilliant work! Now head to **Practise** for the Quick check and skill drills.",
+     "who": "mr_lim"
+    },
+    {
+     "id": "sting1",
+     "start": 803.528,
+     "end": 810.611,
+     "cap": "**Maya:** Monsoon, I swapped your soggy cotton T-shirt for a **three-layer shell** — and lifted your toy cabin onto **toothpick piles**!",
+     "who": "maya"
+    },
+    {
+     "id": "sting2",
+     "start": 810.911,
+     "end": 818.719,
+     "cap": "**Monsoon:** Toothpick piles AND a waterproof shell?! Finally — I can dramatise an Arctic blizzard without sinking Room G3!",
+     "who": "monsoon"
+    }
+   ]
+  }
+ ],
+ "total": 819.919
+}
