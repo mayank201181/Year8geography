@@ -93,7 +93,7 @@ scene('planning', S => {
   );
 
   /* ---------- 7. Bottom-Up Community Upgrading ('bottomup') ---------- */
-  const botCard = geoCard(d.fg, '**Bottom-up Community Upgrading (vs Demolition)**\n• **Makoko** residents & **NGOs** plan safe water, toilets, schools & secure homes\n• **World Bank** project upgraded drains, roads & street lighting\n• **Cheaper & fairer** — keeps communities together, though small scale without state funding', { w: 680, size: 24, tab: 'BOTTOM-UP SOLUTIONS', tabCol: '#15803D', stroke: GEO.emerald, boldFill: '#FFE45C' });
+  const botCard = geoCard(d.fg, '**Bottom-up Community Upgrading (vs Demolition)**\n• **Makoko** residents & **NGOs** plan safe water, toilets, schools & secure homes\n• **World Bank**-backed project upgraded drains, roads & lighting in other low-income areas\n• **Cheaper & fairer** — keeps communities together, though small scale without state funding', { w: 680, size: 24, tab: 'BOTTOM-UP SOLUTIONS', tabCol: '#15803D', stroke: GEO.emerald, boldFill: '#FFE45C' });
 
   /* shots */
   d.shot(0, { set: 'field', cast: { mr_lim: { x: 205, y: 495, s: 0.94, mood: 'happy', clip: 1 } } })
