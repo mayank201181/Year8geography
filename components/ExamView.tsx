@@ -65,24 +65,24 @@ function topicCount(paper: ExamPaper): number {
 
 const TIPS = [
   {
-    icon: "✏️",
-    title: "Show your working on paper",
-    text: "Keep scrap paper and a pencil beside you. Writing each step makes slips easy to spot — and in a real exam, method earns marks even when the final answer is wrong.",
+    icon: "🌍",
+    title: "Name specific case studies",
+    text: "Strengthen extended answers with named places, real figures and concrete examples rather than general statements.",
   },
   {
-    icon: "📏",
-    title: "Check units and rounding",
-    text: "Before you type, re-read the question: cm or cm²? To 1 decimal place or 3 significant figures? A fraction or a decimal?",
+    icon: "🗺️",
+    title: "Read command words and data",
+    text: "Check whether the question asks you to describe (what the map/graph shows) or explain (why it happens), and quote units or figures accurately.",
   },
   {
     icon: "⏭️",
     title: "Skip and come back",
-    text: "Stuck for more than a couple of minutes? Jump ahead with the numbered buttons and return later with fresh eyes. Easy marks first.",
+    text: "Stuck on a question? Move on with the numbered buttons, gather the shorter marks first, and return later with fresh eyes.",
   },
   {
-    icon: "🔍",
-    title: "Estimate, then check",
-    text: "A quick estimate tells you whether an answer is sensible. Leave five minutes at the end to look back over everything.",
+    icon: "🔗",
+    title: "Build chains of reasoning",
+    text: "Use connectives like 'this leads to', 'as a result' and 'consequently' to link physical processes to human impacts, then check your answers.",
   },
 ];
 
