@@ -8,6 +8,7 @@ export interface SitcomInfo {
   dek: string;
   minutes: number;
   chapters: number;
+  youtubeId?: string;
 }
 
 export const SITCOMS: Record<string, SitcomInfo> = {
@@ -17,7 +18,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Geographer's Toolkit",
     "dek": "Compass panics over a missing map key, Atlas gets dizzy over latitude and longitude, and Room G3 masters grid references, scale, graphs, and exam data — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "_CfNOSLWLvQ"
   },
   "population-distribution": {
     "href": "/lessons/sitcom-population-distribution.html",
@@ -25,7 +27,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Where Do People Live?",
     "dek": "Monsoon tries to butter Earth evenly, Compass guards the choropleth key, and Room G3 unpacks world population distribution, density, physical and human factors, and real case studies — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "ZXkb45Lb8Ow"
   },
   "population-growth": {
     "href": "/lessons/sitcom-population-growth.html",
@@ -33,7 +36,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "How Has the World's Population Grown?",
     "dek": "Monsoon lines up straight-line balloons for the Day of Eight Billion, Compass guards the divide-by-ten rule, and Room G3 unpacks the J-curve, birth and death rates, the Demographic Transition Model, and future projections — seven scenes.",
     "minutes": 14,
-    "chapters": 7
+    "chapters": 7,
+    "youtubeId": "Zkb9XJ0zbeQ"
   },
   "demography": {
     "href": "/lessons/sitcom-demography.html",
@@ -41,7 +45,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Studying Demography",
     "dek": "Maya cracks Singapore's Census 2020 mystery, Monsoon threatens a rainy headcount, and Room G3 masters sampling, class surveys, population pyramids, and the dependency ratio — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "BFdYqKXPabs"
   },
   "population-change": {
     "href": "/lessons/sitcom-population-change.html",
@@ -49,7 +54,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "How and Why Do Populations Change?",
     "dek": "Monsoon tries to flood a classroom bathtub, Compass guards all four population taps, and Room G3 unpacks birth rates, death rates, the five-stage Demographic Transition Model, migration, and PEEL evaluation — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "8lbXuA157Ek"
   },
   "population-problems": {
     "href": "/lessons/sitcom-population-problems.html",
@@ -57,7 +63,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Over-population, Under-population & Policies",
     "dek": "Monsoon declares Singapore over-populated, Atlas brings out a giant pizza, and Room G3 unpacks optimum population, ageing and youthful countries, pro- and anti-natalist policies, and China's One-Child Policy debate — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "DKGYlV2lJuc"
   },
   "extreme-climates": {
     "href": "/lessons/sitcom-extreme-climates.html",
@@ -65,7 +72,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Extreme Environments & Their Climates",
     "dek": "Monsoon packs an umbrella for Antarctica, Compass spots a sneaky rainfall scale, and Room G3 unpacks deserts, polar ice, mountain rain shadows, and climate graphs — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "XYGTR6xAVpQ"
   },
   "extreme-weather": {
     "href": "/lessons/sitcom-extreme-weather.html",
@@ -73,7 +81,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Extreme Weather & Forecasting",
     "dek": "Monsoon tries to spin up a Category 5 typhoon over Changi, Arjun tapes a thermometer to a sunny wall, and Room G3 masters tropical storms, instruments, synoptic charts, and the 3 Ps — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "R6flhlCWYCY"
   },
   "adaptations": {
     "href": "/lessons/sitcom-adaptations.html",
@@ -81,7 +90,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Plant & Animal Adaptations",
     "dek": "Monsoon mixes up camel humps and polar bears, Atlas splits the poles apart, and Room G3 masters desert, polar, tundra, and mountain adaptations — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "LCjiGyzFEbM"
   },
   "living-in-extremes": {
     "href": "/lessons/sitcom-living-in-extremes.html",
@@ -89,7 +99,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Living & Travelling in Extreme Environments",
     "dek": "Monsoon tries to build a heated cabin on ice cubes in a cotton T-shirt, Compass guards the IAATO rules, and Room G3 masters permafrost, indigenous adaptations, Everest and Antarctic tourism, and expedition planning — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "ue0RjMjeVQ0"
   },
   "coastal-erosion": {
     "href": "/lessons/sitcom-coastal-erosion.html",
@@ -97,7 +108,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Waves, Weathering & Erosion",
     "dek": "Monsoon floods Room G3 testing destructive waves, Compass panics over missing fetch checks, and Year 8 masters coasts, waves, weathering, erosion, and mass movement — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "6RQX29KCCbM"
   },
   "coastal-landforms": {
     "href": "/lessons/sitcom-coastal-landforms.html",
@@ -105,7 +117,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Coastal Processes & Landforms",
     "dek": "Monsoon brings a bucket of seawater into Room G3, Compass panics over a backwards longshore-drift sketch, and the class masters headlands, arches, spits, and holding the line from Dorset to Singapore — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "DYHqJbpB71c"
   },
   "coral-reefs": {
     "href": "/lessons/sitcom-coral-reefs.html",
@@ -113,7 +126,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Coral Reefs & Their Threats",
     "dek": "Monsoon tries to water the coral plants, Maya unpacks the polyp-and-algae partnership, and Room G3 traces how reefs grow, why they matter, and what threatens them — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "jqrCOAP-yMs"
   },
   "protecting-reefs": {
     "href": "/lessons/sitcom-protecting-reefs.html",
@@ -121,7 +135,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Protecting Coral Reefs: The Great Barrier Reef",
     "dek": "Monsoon tries to ban every boat from the Great Barrier Reef, Compass panics over unlabelled zone colours, and Room G3 unpacks Marine Park zoning, local versus global threats, and Singapore's Sisters' Islands — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "3qf1IwSjfq8"
   },
   "cities-megacities": {
     "href": "/lessons/sitcom-cities-megacities.html",
@@ -129,7 +144,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Cities & Megacities",
     "dek": "Compass brandishes a tape measure over St Davids, Monsoon dramatises Delhi's winter smog, and Room G3 unpacks urbanisation, land-use rings, megacities, push and pull factors, and counter-urbanisation — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "d30BTY46_3c"
   },
   "lagos": {
     "href": "/lessons/sitcom-lagos.html",
@@ -137,7 +153,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Lagos: A Growing Megacity",
     "dek": "Monsoon mislabels Nigeria's capital, Compass panics over a five-million population mystery, and Room G3 explores Lagos's rapid growth, challenges, and urban solutions — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "9ZzOrendCGU"
   },
   "sustainable-cities": {
     "href": "/lessons/sitcom-sustainable-cities.html",
@@ -145,6 +162,7 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Sustainable Cities of the Future",
     "dek": "Room G3 enters the inter-class eco-city competition: Monsoon wants desert fountains, Compass guards the rubric, and Maya, Atlas and Mr Lim test sustainability across Singapore, Las Vegas, Curitiba, Copenhagen, Vauban and Masdar — seven scenes.",
     "minutes": 14,
-    "chapters": 7
+    "chapters": 7,
+    "youtubeId": "R5cWiQZRd5M"
   }
 };
